@@ -1,0 +1,3531 @@
+{
+  "date": "2026-12-27",
+  "purpose": "Second source comparison, independent of the earlier selection of reading spans.",
+  "coordinates": "One-based PDF pages and inclusive line numbers in the extracted original. Source lines run continuously from page 1. Page lines restart at 1. Raw offsets, where present, are page-local Unicode positions, zero-based with exclusive end.",
+  "cleaning": "Count the returned passages after NFKC normalization, whitespace cleanup, PDF and blank-line denoising and removal of recurring JSTOR download notices. SHA-256 of the normalized passage uses UTF-8. Count selected passages separately from title searches and preview lines used for navigation. Partial display of long outputs can make these input estimates conservative.",
+  "budget_basis": "4,000 estimated output tokens per admitted source carried forward for continuity with the earlier pass. The alert compares expenditure with four times this historical allowance.",
+  "sources": {
+    "O": {
+      "title": "Edward Coke — The Selected Writings and Speeches of Sir Edward Coke (Vol. I, ed. Steve Sheppard, 2003)",
+      "language": "English text and commentary, including Latin and Law French in the edition",
+      "pdf": "The selected writings and speeches of Sir Edward Coke (Coke, Edward, Sir, 1552-1634, Sheppard etc.).pdf",
+      "pdf_sha256": "4a4d38677bf194d7eb7ba66ae00037db58590c6cf9db8f990ae8157f77ffac1d",
+      "pages": 620,
+      "lines": 24952,
+      "output_budget": 4000,
+      "identity": "Original input hash matches historical manifest",
+      "reference": "references/common-law-method.md"
+    },
+    "H": {
+      "title": "Wesley Newcomb Hohfeld — Some Fundamental Legal Conceptions as Applied in Judicial Reasoning (1913 article, 23 Yale Law Journal 16–59)",
+      "language": "English",
+      "pdf": "Some Fundamental Legal Conceptions as Applied in Judicial Reasoning.pdf",
+      "pdf_sha256": "fc6b12d0eae7523fc5e1f6fa8a070c7c39751f34668be5ffc3105a2418813b83",
+      "pages": 45,
+      "lines": 2089,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/hohfeld-toolkit.md"
+    },
+    "D": {
+      "title": "Neil Duxbury — The Nature and Authority of Precedent (2008)",
+      "language": "English",
+      "pdf": "Nature and authority precedent (Neil Duxbury.pdf",
+      "pdf_sha256": "609c5415b94c43333173453cebba554159b796d90e1103bd4c2cf2cdf5dffb76",
+      "pages": 206,
+      "lines": 8648,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/precedent-method.md"
+    },
+    "E": {
+      "title": "Terence Anderson, David Schum and William Twining — Analysis of Evidence (2nd ed. 2005)",
+      "language": "English",
+      "pdf": "Analysis of evidence (Terence Anderson, David Schum etc.).pdf",
+      "pdf_sha256": "9e07d672cb95038fb2ae9434121c91ca11d98dc11de8795981d3457568a8e54b",
+      "pages": 435,
+      "lines": 18679,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/reference-analysis-of-evidence.md"
+    },
+    "W": {
+      "title": "Douglas Walton, Chris Reed and Fabrizio Macagno — Argumentation Schemes (2008)",
+      "language": "English",
+      "pdf": "Argumentation Schemes (Douglas Walton, Professor Christopher Reed etc.).pdf",
+      "pdf_sha256": "d010348014e8b80fa561b68e5fac732cce0b3905fb0b1d522dd6fd2578a69634",
+      "pages": 453,
+      "lines": 18968,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/reference-argumentation-schemes.md"
+    },
+    "I": {
+      "title": "Thomas Littleton and Edward Coke — The First Part of the Institutes of the Law of England (Vol. II, Book III, 18th ed. 1823, reprint 1985)",
+      "language": "English text and commentary, including Latin and Law French in the edition",
+      "pdf": "The First Part of the Institutes of the Law of England (2 Volumes) (Unknown).pdf",
+      "pdf_sha256": "5efa19d5f8e75bed82b4962f04ae826f9cc847a62a7ce9891329aaf36f3829e5",
+      "pages": 790,
+      "lines": 62026,
+      "output_budget": 4000,
+      "identity": "Original input hash matches historical manifest",
+      "reference": "references/reference-coke-institutes.md"
+    },
+    "M": {
+      "title": "Neil MacCormick — Rhetoric and the Rule of Law (2005)",
+      "language": "English",
+      "pdf": "Rhetoric and the Rule of Law A Theory of Legal Reasoning (Law, State, and Practical Reason) (MacCormick, Sir Neil).pdf",
+      "pdf_sha256": "f65b13725c0d278e97ef49ed0c00a5e865d99522e99ac0f5a81dcd62445d8fd6",
+      "pages": 302,
+      "lines": 13047,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/reference-maccormick-rhetoric.md"
+    },
+    "P": {
+      "title": "Henry Prakken — Logical Tools for Modelling Legal Argument (1997)",
+      "language": "English",
+      "pdf": "Logical tools for modelling legal argument  a study of defeasible reasoning in law (Prakken, Henry).pdf",
+      "pdf_sha256": "6456cffe502dc568565d7cf9c2814b265fa8c80b73622d2a118a9d813c162a04",
+      "pages": 336,
+      "lines": 17097,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/reference-prakken-defeasible-argument.md"
+    },
+    "T": {
+      "title": "Stephen E. Toulmin — The Uses of Argument (updated ed. 2003)",
+      "language": "English",
+      "pdf": "Uses of Argument (Stephen Edelston Toulmin).pdf",
+      "pdf_sha256": "59c6fdbc72c17f0426cc1612b3fde3c71404def93501866d87f969749f7f4a3f",
+      "pages": 259,
+      "lines": 10669,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash",
+      "reference": "references/reference-toulmin-uses-of-argument.md"
+    }
+  },
+  "reads": [
+    {
+      "source": "O",
+      "start": 174,
+      "end": 215,
+      "tokens": 210,
+      "reason": "Locate the selected reports within all thirteen Parts of the supplied volume, separating later advertised works.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        42
+      ],
+      "normalized_sha256": "b5b78619b0edc175c1ed436528e27a7343f1a5d78179d986168614795bcb2b69"
+    },
+    {
+      "source": "O",
+      "start": 216,
+      "end": 280,
+      "tokens": 365,
+      "reason": "Locate the selected reports within all thirteen Parts of the supplied volume, separating later advertised works.",
+      "pdf_page": 10,
+      "page_lines": [
+        1,
+        65
+      ],
+      "normalized_sha256": "07928c58ee2ee61998df7ce0aaa2438673dc23d0755c7465016cd4297a25c215"
+    },
+    {
+      "source": "O",
+      "start": 281,
+      "end": 335,
+      "tokens": 315,
+      "reason": "Locate the selected reports within all thirteen Parts of the supplied volume, separating later advertised works.",
+      "pdf_page": 11,
+      "page_lines": [
+        1,
+        55
+      ],
+      "normalized_sha256": "5c4371f35ba175573093ade469b42368a9e2d34cffb9ed6a4f22bfb538bf055f"
+    },
+    {
+      "source": "O",
+      "start": 336,
+      "end": 398,
+      "tokens": 318,
+      "reason": "Locate the selected reports within all thirteen Parts of the supplied volume, separating later advertised works.",
+      "pdf_page": 12,
+      "page_lines": [
+        1,
+        63
+      ],
+      "normalized_sha256": "f4da66ee25a0edd03be67b547452587be73b2936e9690b8295fcc246e7b2319b"
+    },
+    {
+      "source": "O",
+      "start": 399,
+      "end": 465,
+      "tokens": 299,
+      "reason": "Locate the selected reports within all thirteen Parts of the supplied volume, separating later advertised works.",
+      "pdf_page": 13,
+      "page_lines": [
+        1,
+        67
+      ],
+      "normalized_sha256": "600fd7d10df43df13d893b2f06e2ec28ae0006e4131f2a96d4fbaffaab9d3160"
+    },
+    {
+      "source": "O",
+      "start": 466,
+      "end": 514,
+      "tokens": 265,
+      "reason": "Locate the selected reports within all thirteen Parts of the supplied volume, separating later advertised works.",
+      "pdf_page": 14,
+      "page_lines": [
+        1,
+        49
+      ],
+      "normalized_sha256": "38390a59aaca4c22b3a3dabda310988976875fa873bcf9bec1507521899c3afa"
+    },
+    {
+      "source": "O",
+      "start": 5821,
+      "end": 5854,
+      "tokens": 616,
+      "reason": "Test illiteracy against an independent covenant defect and recover the limits of statutory equality in creditor distribution.",
+      "pdf_page": 135,
+      "page_lines": [
+        6,
+        39
+      ],
+      "normalized_sha256": "b678d5babed32e11765ade9b77f251990531b30c60cab9f3b3e76bdf4c5ea0f2"
+    },
+    {
+      "source": "O",
+      "start": 5855,
+      "end": 5893,
+      "tokens": 642,
+      "reason": "Test illiteracy against an independent covenant defect and recover the limits of statutory equality in creditor distribution.",
+      "pdf_page": 136,
+      "page_lines": [
+        1,
+        39
+      ],
+      "normalized_sha256": "a2ac9b60995a21c4a80cac05dd5d9231eed49bd0111ee4264c2f04f04e82462c"
+    },
+    {
+      "source": "O",
+      "start": 5966,
+      "end": 6002,
+      "tokens": 642,
+      "reason": "Test illiteracy against an independent covenant defect and recover the limits of statutory equality in creditor distribution.",
+      "pdf_page": 139,
+      "page_lines": [
+        1,
+        37
+      ],
+      "normalized_sha256": "918192b95e019be55f4881761b1f19411a1a97f76aea32419cd85de9ebf7706f"
+    },
+    {
+      "source": "O",
+      "start": 6003,
+      "end": 6043,
+      "tokens": 622,
+      "reason": "Test illiteracy against an independent covenant defect and recover the limits of statutory equality in creditor distribution.",
+      "pdf_page": 140,
+      "page_lines": [
+        1,
+        41
+      ],
+      "normalized_sha256": "3f581cc37d6eb6c007586baba95ab4a1edb0e4b05c71d19b56c67f28a61790cd"
+    },
+    {
+      "source": "O",
+      "start": 10085,
+      "end": 10105,
+      "tokens": 298,
+      "reason": "Check Jentleman on jurisdiction and Aldred on the limiting example for nuisance.",
+      "pdf_page": 249,
+      "page_lines": [
+        13,
+        33
+      ],
+      "normalized_sha256": "6535c14914c09154ce4e2d82fd711e5550d486d5033d04a9875a6c7b1ee5e944"
+    },
+    {
+      "source": "O",
+      "start": 10106,
+      "end": 10132,
+      "tokens": 473,
+      "reason": "Check Jentleman on jurisdiction and Aldred on the limiting example for nuisance.",
+      "pdf_page": 250,
+      "page_lines": [
+        1,
+        27
+      ],
+      "normalized_sha256": "544db18f13ed382d5e7f1311825da8ce90d3905afb487f2caea92dada35350e2"
+    },
+    {
+      "source": "O",
+      "start": 10147,
+      "end": 10168,
+      "tokens": 367,
+      "reason": "Check Jentleman on jurisdiction and Aldred on the limiting example for nuisance.",
+      "pdf_page": 251,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "5538d147786820f1a1275090455bdc2de388e690ecf42980a78393cac44a6650"
+    },
+    {
+      "source": "O",
+      "start": 16209,
+      "end": 16228,
+      "tokens": 507,
+      "reason": "Check Jentleman on jurisdiction and Aldred on the limiting example for nuisance.",
+      "pdf_page": 402,
+      "page_lines": [
+        18,
+        37
+      ],
+      "normalized_sha256": "b8b1f15fec0be8995b47b0f341651d08c5e07db576917f4745678cb4a7b16bcd"
+    },
+    {
+      "source": "O",
+      "start": 16278,
+      "end": 16308,
+      "tokens": 577,
+      "reason": "Check Jentleman on jurisdiction and Aldred on the limiting example for nuisance.",
+      "pdf_page": 404,
+      "page_lines": [
+        7,
+        37
+      ],
+      "normalized_sha256": "20f11de6dc78b8028dcdf231220140f3f4574c30c670a82e374c450507875af3"
+    },
+    {
+      "source": "O",
+      "start": 16311,
+      "end": 16321,
+      "tokens": 178,
+      "reason": "Check Jentleman on jurisdiction and Aldred on the limiting example for nuisance.",
+      "pdf_page": 405,
+      "page_lines": [
+        1,
+        11
+      ],
+      "normalized_sha256": "efd38cab5add258fbdfcdd63082bae3f78d73fb41bbadee972b6c082fcb91fde"
+    },
+    {
+      "source": "O",
+      "start": 16322,
+      "end": 16331,
+      "tokens": 186,
+      "reason": "Recover why prohibition and consultation can concern distinct issues within one dispute, and the actual Aldred pleading.",
+      "pdf_page": 405,
+      "page_lines": [
+        12,
+        21
+      ],
+      "normalized_sha256": "c414754d31f27c28bf0b79d8bc3cb1b4fd3715580bdd45f586c7e99a47e029d9"
+    },
+    {
+      "source": "O",
+      "start": 23984,
+      "end": 24005,
+      "tokens": 378,
+      "reason": "Recover why prohibition and consultation can concern distinct issues within one dispute, and the actual Aldred pleading.",
+      "pdf_page": 595,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "afaa8bdd1a0b5090d22490cfb25f792265408d1f7f132f1030b39a3c000b32de"
+    },
+    {
+      "source": "O",
+      "start": 24131,
+      "end": 24155,
+      "tokens": 425,
+      "reason": "Recover why prohibition and consultation can concern distinct issues within one dispute, and the actual Aldred pleading.",
+      "pdf_page": 599,
+      "page_lines": [
+        1,
+        25
+      ],
+      "normalized_sha256": "2eef3442954475cb3d46a9ad3d97421a405a565bf5f43712210fb0714627710e"
+    },
+    {
+      "source": "O",
+      "start": 24361,
+      "end": 24383,
+      "tokens": 409,
+      "reason": "Recover why prohibition and consultation can concern distinct issues within one dispute, and the actual Aldred pleading.",
+      "pdf_page": 605,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "1b5828162cf80a63fdc24b6cff59093f80bf19d410765cb68030cd14ed2d857e"
+    },
+    {
+      "source": "O",
+      "start": 24550,
+      "end": 24568,
+      "tokens": 283,
+      "reason": "Recover why prohibition and consultation can concern distinct issues within one dispute, and the actual Aldred pleading.",
+      "pdf_page": 610,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "523e4f5a4a7ffb74cfef3305a0738b2f503b5f2ad73894f19ac387435b3f544b"
+    },
+    {
+      "source": "O",
+      "start": 24636,
+      "end": 24661,
+      "tokens": 439,
+      "reason": "Check the late debate, Manser obligor and writ addressee against the actual record and the forum objection.",
+      "pdf_page": 612,
+      "page_lines": [
+        12,
+        37
+      ],
+      "normalized_sha256": "1d0ed4d598a9c46841da6aae8408cd29a0d8aa51ac49dcd76c49d583467156d9"
+    },
+    {
+      "source": "O",
+      "start": 5800,
+      "end": 5815,
+      "tokens": 298,
+      "reason": "Check the late debate, Manser obligor and writ addressee against the actual record and the forum objection.",
+      "pdf_page": 134,
+      "page_lines": [
+        19,
+        34
+      ],
+      "normalized_sha256": "5b95912716d9694017e3de03bd68426ae6e89c94d5b6efc7f8324b52f0307706"
+    },
+    {
+      "source": "O",
+      "start": 10133,
+      "end": 10138,
+      "tokens": 124,
+      "reason": "Check the late debate, Manser obligor and writ addressee against the actual record and the forum objection.",
+      "pdf_page": 250,
+      "page_lines": [
+        28,
+        33
+      ],
+      "normalized_sha256": "70287746e5731098510e9d1c7b7679df0b08e00f4ce002eb5858eb0bb11be271"
+    },
+    {
+      "source": "O",
+      "start": 23927,
+      "end": 23946,
+      "tokens": 359,
+      "reason": "Check the late debate, Manser obligor and writ addressee against the actual record and the forum objection.",
+      "pdf_page": 593,
+      "page_lines": [
+        18,
+        37
+      ],
+      "normalized_sha256": "22a3cb67196b6d6def5fcb56dfb2b67840dab76595ce907ccc8cd0d2792c57f4"
+    },
+    {
+      "source": "O",
+      "start": 5870,
+      "end": 5890,
+      "tokens": 374,
+      "reason": "verification",
+      "pdf_page": 136,
+      "page_lines": [
+        16,
+        36
+      ],
+      "normalized_sha256": "564f2c3b9a549ad8e5d9206f58e1036d1120827a133063cc4f237186b87e40e9",
+      "question": "What did the pleading omit and did the form of the averment matter?",
+      "resolution": "The affirmative allegation failed to say how the enjoyment was protected, and the release was not tied to the lands. A negative averment would have been assessed differently."
+    },
+    {
+      "source": "O",
+      "start": 24107,
+      "end": 24130,
+      "tokens": 427,
+      "reason": "Distinguish arguments conceded, opponents in the tithe debate and contest over title in the assignment.",
+      "pdf_page": 598,
+      "page_lines": [
+        15,
+        38
+      ],
+      "normalized_sha256": "4d5312f804f3e6ae77ce543759dca4f65310f55aae785beeec00b4d80fb73bb2"
+    },
+    {
+      "source": "O",
+      "start": 24527,
+      "end": 24548,
+      "tokens": 341,
+      "reason": "Distinguish arguments conceded, opponents in the tithe debate and contest over title in the assignment.",
+      "pdf_page": 609,
+      "page_lines": [
+        16,
+        37
+      ],
+      "normalized_sha256": "2e212378abf05461e32cbb370dfdaca20da83be53cf39bf2f1adbb4d01cb6f50"
+    },
+    {
+      "source": "O",
+      "start": 5909,
+      "end": 5928,
+      "tokens": 357,
+      "reason": "Distinguish arguments conceded, opponents in the tithe debate and contest over title in the assignment.",
+      "pdf_page": 137,
+      "page_lines": [
+        16,
+        35
+      ],
+      "normalized_sha256": "4cfc81f45aa53008d61bfbd7bf7b916f460e968834eea666826b8ad360e1370e"
+    },
+    {
+      "source": "H",
+      "start": 258,
+      "end": 285,
+      "tokens": 392,
+      "reason": "Examine the three analytical transitions in the first installment and the exact point of a generic atom in pleading.",
+      "pdf_page": 7,
+      "page_lines": [
+        2,
+        29
+      ],
+      "normalized_sha256": "a682980668294a8c1bc10eacedf9f4c6cba46bec9edcee16981b81cd49443c6b"
+    },
+    {
+      "source": "H",
+      "start": 351,
+      "end": 379,
+      "tokens": 352,
+      "reason": "Examine the three analytical transitions in the first installment and the exact point of a generic atom in pleading.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "46da49d2ed50ff8f3aacc998a0bb7c4f3d8adbff70d1abb08039e2df7fed5f64"
+    },
+    {
+      "source": "H",
+      "start": 396,
+      "end": 422,
+      "tokens": 347,
+      "reason": "Examine the three analytical transitions in the first installment and the exact point of a generic atom in pleading.",
+      "pdf_page": 10,
+      "page_lines": [
+        2,
+        28
+      ],
+      "normalized_sha256": "db0fc6caa233a78e55ab43b496bc4300ff1d295296ad7097447dae23168352e5"
+    },
+    {
+      "source": "H",
+      "start": 532,
+      "end": 557,
+      "tokens": 360,
+      "reason": "Examine the three analytical transitions in the first installment and the exact point of a generic atom in pleading.",
+      "pdf_page": 13,
+      "page_lines": [
+        1,
+        26
+      ],
+      "normalized_sha256": "4daeb05040c09b4b05d8075b2da77775a633ed200da879b1666d18b988e23871"
+    },
+    {
+      "source": "H",
+      "start": 623,
+      "end": 647,
+      "tokens": 395,
+      "reason": "Examine the three analytical transitions in the first installment and the exact point of a generic atom in pleading.",
+      "pdf_page": 15,
+      "page_lines": [
+        2,
+        26
+      ],
+      "normalized_sha256": "6dfcf597de890bfd53c4ad6c488555362ae6786fcd6dc3b4ee4aa2efbf5cf272"
+    },
+    {
+      "source": "H",
+      "start": 673,
+      "end": 693,
+      "tokens": 231,
+      "reason": "Examine the three analytical transitions in the first installment and the exact point of a generic atom in pleading.",
+      "pdf_page": 16,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "b1da3c5af51c8a33a1ddf36d93f9eca9e08c22c40929215b58cdaa018c4ee3a0"
+    },
+    {
+      "source": "H",
+      "start": 1142,
+      "end": 1174,
+      "tokens": 437,
+      "reason": "Trace voluntary waiver and the position of an invitee, commercial caller or litigant before the corresponding change.",
+      "pdf_page": 26,
+      "page_lines": [
+        1,
+        33
+      ],
+      "normalized_sha256": "be2f7c387bbe381e729644db4a57251e71b1be15f267518228f3757e7c413e45"
+    },
+    {
+      "source": "H",
+      "start": 1189,
+      "end": 1209,
+      "tokens": 252,
+      "reason": "Trace voluntary waiver and the position of an invitee, commercial caller or litigant before the corresponding change.",
+      "pdf_page": 27,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "f96f85507d579d045d48ef9e6fa187338d96fcebc8895ff4c1d1d88a32613b7e"
+    },
+    {
+      "source": "H",
+      "start": 1237,
+      "end": 1260,
+      "tokens": 331,
+      "reason": "Trace voluntary waiver and the position of an invitee, commercial caller or litigant before the corresponding change.",
+      "pdf_page": 28,
+      "page_lines": [
+        1,
+        24
+      ],
+      "normalized_sha256": "ad13deb783262ef9678d3d1ed39930e43f1204abbec52f45297b438cafa4efdb"
+    },
+    {
+      "source": "H",
+      "start": 1764,
+      "end": 1793,
+      "tokens": 432,
+      "reason": "Trace voluntary waiver and the position of an invitee, commercial caller or litigant before the corresponding change.",
+      "pdf_page": 39,
+      "page_lines": [
+        1,
+        30
+      ],
+      "normalized_sha256": "1a1d657c1fd738dbe6836261ea38523c4603333af73d60d940b83612de39d881"
+    },
+    {
+      "source": "H",
+      "start": 1860,
+      "end": 1881,
+      "tokens": 295,
+      "reason": "Trace voluntary waiver and the position of an invitee, commercial caller or litigant before the corresponding change.",
+      "pdf_page": 41,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "54d6501c8ac83ae63d31b681e88af1e42e6224d78392ad384652574b3c3e1b38"
+    },
+    {
+      "source": "H",
+      "start": 2053,
+      "end": 2069,
+      "tokens": 218,
+      "reason": "Trace voluntary waiver and the position of an invitee, commercial caller or litigant before the corresponding change.",
+      "pdf_page": 45,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "884f5d7928d62a87e18598051e3bc0281df1cf59a964322852bb4282b341e04f"
+    },
+    {
+      "source": "H",
+      "start": 1093,
+      "end": 1130,
+      "tokens": 552,
+      "reason": "Check the examples where one word points to a special grant, a privilege, an immunity or a beneficial liability.",
+      "pdf_page": 25,
+      "page_lines": [
+        1,
+        38
+      ],
+      "normalized_sha256": "2f0daee37966f0725b7a02795a255893b1e4a02165702b4457d6ffd46d1fe129"
+    },
+    {
+      "source": "H",
+      "start": 1810,
+      "end": 1836,
+      "tokens": 373,
+      "reason": "Check the examples where one word points to a special grant, a privilege, an immunity or a beneficial liability.",
+      "pdf_page": 40,
+      "page_lines": [
+        1,
+        27
+      ],
+      "normalized_sha256": "e64e624496a23c25085eaa82ae26d72351cfd2310007b654f06570d9c7f0082c"
+    },
+    {
+      "source": "H",
+      "start": 2006,
+      "end": 2031,
+      "tokens": 375,
+      "reason": "Check the examples where one word points to a special grant, a privilege, an immunity or a beneficial liability.",
+      "pdf_page": 44,
+      "page_lines": [
+        1,
+        26
+      ],
+      "normalized_sha256": "75fe31beb6397a97fe9161d62f9b62a03fea19bbc83c8bde7b7e38e215006685"
+    },
+    {
+      "source": "H",
+      "start": 2070,
+      "end": 2086,
+      "tokens": 213,
+      "reason": "Check the examples where one word points to a special grant, a privilege, an immunity or a beneficial liability.",
+      "pdf_page": 45,
+      "page_lines": [
+        18,
+        34
+      ],
+      "normalized_sha256": "64fd2280adaadf499ae5d26e5b722cb102d99f653dc136d76c7525ecad9e2b87"
+    },
+    {
+      "source": "D",
+      "start": 46,
+      "end": 102,
+      "tokens": 206,
+      "reason": "Recover the five chapters and the distinction between a court’s reasons and reasons to follow.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        57
+      ],
+      "normalized_sha256": "04e6677dbf0cd266959077cd9f37b23b11eef586f4c954c3c805fac3ea71bf02"
+    },
+    {
+      "source": "D",
+      "start": 103,
+      "end": 115,
+      "tokens": 36,
+      "reason": "Recover the five chapters and the distinction between a court’s reasons and reasons to follow.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        13
+      ],
+      "normalized_sha256": "98f8a43a7ebbd0babb35ef768b28003d4d97321eb8dfb95906e6f91b874f7f42"
+    },
+    {
+      "source": "D",
+      "start": 448,
+      "end": 467,
+      "tokens": 373,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 20,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "bc12e48a7f1d7ffb78eb3e60319921091251ede7d413acd5d8f9349951c78bfe"
+    },
+    {
+      "source": "D",
+      "start": 539,
+      "end": 558,
+      "tokens": 349,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 22,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "0106797240475bb7460b47352b5f4c62b56829118293859cee010f548346bebc"
+    },
+    {
+      "source": "D",
+      "start": 1630,
+      "end": 1644,
+      "tokens": 244,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 48,
+      "page_lines": [
+        1,
+        15
+      ],
+      "normalized_sha256": "3f15323dcd74e69f8bcc33f74b170fd03fc3b556038106699411f1f9be358cd9"
+    },
+    {
+      "source": "D",
+      "start": 1674,
+      "end": 1691,
+      "tokens": 323,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 49,
+      "page_lines": [
+        14,
+        31
+      ],
+      "normalized_sha256": "da343a0f00a3310d760e605b12a89e84e28a31294c2457053f73958b23094b4b"
+    },
+    {
+      "source": "D",
+      "start": 1750,
+      "end": 1768,
+      "tokens": 334,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 51,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "68d045fac32a26d68f0f5a35e1e3c552d5814a94d23439d3ca78222af48c7c6f"
+    },
+    {
+      "source": "D",
+      "start": 3368,
+      "end": 3388,
+      "tokens": 367,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 88,
+      "page_lines": [
+        10,
+        30
+      ],
+      "normalized_sha256": "b365a9fc7134c7f94ecdc0586c5716681d67fa0b503d562a3f44c37f9881d371"
+    },
+    {
+      "source": "D",
+      "start": 3401,
+      "end": 3425,
+      "tokens": 433,
+      "reason": "Separate a hypothetical guide and an actual precedent. Test the relation between records, reasons and a divided judgment.",
+      "pdf_page": 89,
+      "page_lines": [
+        1,
+        25
+      ],
+      "normalized_sha256": "a6738ba0fab5b39923cdd4d6ee63989a4b8930b8fc91b6ced307fc1c211efe24"
+    },
+    {
+      "source": "D",
+      "start": 3426,
+      "end": 3431,
+      "tokens": 99,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 89,
+      "page_lines": [
+        26,
+        31
+      ],
+      "normalized_sha256": "38af303e469da33e9adc630427764840413f9cd72ce880e6e8100004d9e8453b"
+    },
+    {
+      "source": "D",
+      "start": 5390,
+      "end": 5413,
+      "tokens": 496,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 136,
+      "page_lines": [
+        17,
+        40
+      ],
+      "normalized_sha256": "6183320fc6abc4fdbdc5f6d007bee14d3bdadd0bad3010e73a10b090c3c6f1b1"
+    },
+    {
+      "source": "D",
+      "start": 5416,
+      "end": 5430,
+      "tokens": 255,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 137,
+      "page_lines": [
+        1,
+        15
+      ],
+      "normalized_sha256": "82fd55e049e61112457ee56c35f35074a0142f3081f0dc2b9bc95acc50b959b7"
+    },
+    {
+      "source": "D",
+      "start": 5512,
+      "end": 5533,
+      "tokens": 389,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 139,
+      "page_lines": [
+        8,
+        29
+      ],
+      "normalized_sha256": "3c1370d272c3a74508d5ca46c569dad01b2202cd37831b53e9b5d9ada71a1907"
+    },
+    {
+      "source": "D",
+      "start": 7129,
+      "end": 7148,
+      "tokens": 369,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 177,
+      "page_lines": [
+        12,
+        31
+      ],
+      "normalized_sha256": "b6d268f6090e6653c1ee8df7a1ee628b56b83fd75f328dcdbbc606fa15c645c2"
+    },
+    {
+      "source": "D",
+      "start": 7161,
+      "end": 7183,
+      "tokens": 418,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 178,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "6f79ba0cb944121cd096fcb0ee4e7656d35510f0a45909d05a9f6ead7aedce80"
+    },
+    {
+      "source": "D",
+      "start": 8062,
+      "end": 8079,
+      "tokens": 309,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 199,
+      "page_lines": [
+        1,
+        18
+      ],
+      "normalized_sha256": "9a4c88eb4cd8b0d5db758c6b0fda2657982e171cf9bf762d04c885ca8c64ca7a"
+    },
+    {
+      "source": "D",
+      "start": 8102,
+      "end": 8113,
+      "tokens": 186,
+      "reason": "Locate constraints on correcting error, the beneficiary of reliance and the concluding qualification.",
+      "pdf_page": 200,
+      "page_lines": [
+        1,
+        12
+      ],
+      "normalized_sha256": "191f35a08c8ffbccb8b1eebbeedd3629e38a62c9eebd7973438d8e66b497ebaa"
+    },
+    {
+      "source": "D",
+      "start": 5461,
+      "end": 5494,
+      "tokens": 590,
+      "reason": "Recover the competing P1 and P2 constructions and the conditions under which predictability can fail as a defense.",
+      "pdf_page": 138,
+      "page_lines": [
+        1,
+        34
+      ],
+      "normalized_sha256": "2518bca086e9e721530649fee98f71eef365ac0f51c3a9a322a9f5e8dfd68101"
+    },
+    {
+      "source": "D",
+      "start": 5505,
+      "end": 5511,
+      "tokens": 132,
+      "reason": "Recover the competing P1 and P2 constructions and the conditions under which predictability can fail as a defense.",
+      "pdf_page": 139,
+      "page_lines": [
+        1,
+        7
+      ],
+      "normalized_sha256": "0cc79e1e8421b779b509262f02f2b37c752903ea818e9d57974dc8fd6696648e"
+    },
+    {
+      "source": "D",
+      "start": 496,
+      "end": 511,
+      "tokens": 281,
+      "reason": "Recover the competing P1 and P2 constructions and the conditions under which predictability can fail as a defense.",
+      "pdf_page": 21,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "a22561c43787bd4436bdd3d24878cd73fbd074b3dd452f4d1cae0eed09bc87bd"
+    },
+    {
+      "source": "D",
+      "start": 7190,
+      "end": 7204,
+      "tokens": 271,
+      "reason": "Recover the competing P1 and P2 constructions and the conditions under which predictability can fail as a defense.",
+      "pdf_page": 178,
+      "page_lines": [
+        30,
+        44
+      ],
+      "normalized_sha256": "198c48e9b38b7d194c9a9171b21f02ef8e0fc9794740f87d1d3b25af02aadecd"
+    },
+    {
+      "source": "D",
+      "start": 7205,
+      "end": 7227,
+      "tokens": 388,
+      "reason": "Recover the competing P1 and P2 constructions and the conditions under which predictability can fail as a defense.",
+      "pdf_page": 179,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "e954c47a3da6c6d108e1f94befdc3969f68f1f78ca6411ed4d24488724a98f2e"
+    },
+    {
+      "source": "E",
+      "start": 133,
+      "end": 182,
+      "tokens": 178,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 11,
+      "page_lines": [
+        1,
+        50
+      ],
+      "normalized_sha256": "235eb97763e4115c8d6685085418ceb5208bd527b7667a7b01ef1eee2041d748"
+    },
+    {
+      "source": "E",
+      "start": 183,
+      "end": 209,
+      "tokens": 99,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 13,
+      "page_lines": [
+        1,
+        27
+      ],
+      "normalized_sha256": "5dd26d12d2d80f03c8f33992ab16124a4f232785dde3f661c2fb9a9e1410b6c1"
+    },
+    {
+      "source": "E",
+      "start": 310,
+      "end": 361,
+      "tokens": 187,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 14,
+      "page_lines": [
+        41,
+        92
+      ],
+      "normalized_sha256": "e2446d0505c0846c6d365bc7b05e6994fded6930af90d1086f6eaf762e54a7ac"
+    },
+    {
+      "source": "E",
+      "start": 414,
+      "end": 484,
+      "tokens": 237,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 15,
+      "page_lines": [
+        39,
+        109
+      ],
+      "normalized_sha256": "d6c347376aba46c157167d7b1b24734c12b97c5a362227ce8b2e090a3b9d2482"
+    },
+    {
+      "source": "E",
+      "start": 498,
+      "end": 544,
+      "tokens": 162,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 16,
+      "page_lines": [
+        12,
+        58
+      ],
+      "normalized_sha256": "9ad07a12703d014c5b85996de32d2ede4a7870c9cabcedde1fb42de64a01b576"
+    },
+    {
+      "source": "E",
+      "start": 656,
+      "end": 710,
+      "tokens": 248,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 17,
+      "page_lines": [
+        57,
+        111
+      ],
+      "normalized_sha256": "f63448a39a73caa76aab3f966b5ca1d00b72ff2219bd66bed0166557caad4766"
+    },
+    {
+      "source": "E",
+      "start": 711,
+      "end": 775,
+      "tokens": 211,
+      "reason": "Trace numbered chapters, worked disputes and trial exercises.",
+      "pdf_page": 18,
+      "page_lines": [
+        1,
+        65
+      ],
+      "normalized_sha256": "933b5d17c40af98a1a6d262dd7174eb1db0a082c9e9c8f7cdfa0b116ccb78981"
+    },
+    {
+      "source": "E",
+      "start": 1472,
+      "end": 1493,
+      "tokens": 425,
+      "reason": "Is reversal of a familiar inference meaningful, and what changes when switching chart, chronology and trial preparations?",
+      "pdf_page": 36,
+      "page_lines": [
+        8,
+        29
+      ],
+      "normalized_sha256": "4f21f0c338355394f53d68b971e9e65cba473c11b50ab70dfb31c976df1e6686"
+    },
+    {
+      "source": "E",
+      "start": 4146,
+      "end": 4163,
+      "tokens": 345,
+      "reason": "Is reversal of a familiar inference meaningful, and what changes when switching chart, chronology and trial preparations?",
+      "pdf_page": 100,
+      "page_lines": [
+        7,
+        24
+      ],
+      "normalized_sha256": "331fa8bfac9731fad7ba87d100d5879c46f16a4a44886d79fecfc2757020db68"
+    },
+    {
+      "source": "E",
+      "start": 5471,
+      "end": 5498,
+      "tokens": 552,
+      "reason": "Is reversal of a familiar inference meaningful, and what changes when switching chart, chronology and trial preparations?",
+      "pdf_page": 133,
+      "page_lines": [
+        11,
+        38
+      ],
+      "normalized_sha256": "a6c8bd505f96c3977cc91beaf935f4f06b1edc940677192e517a5abef6bd061f"
+    },
+    {
+      "source": "E",
+      "start": 6115,
+      "end": 6140,
+      "tokens": 422,
+      "reason": "Is reversal of a familiar inference meaningful, and what changes when switching chart, chronology and trial preparations?",
+      "pdf_page": 149,
+      "page_lines": [
+        1,
+        26
+      ],
+      "normalized_sha256": "54aacc2c742f106f65acdacc5983091ce4cce7418e2ef044dbe1e2ed684a94d5"
+    },
+    {
+      "source": "E",
+      "start": 6747,
+      "end": 6766,
+      "tokens": 396,
+      "reason": "Is reversal of a familiar inference meaningful, and what changes when switching chart, chronology and trial preparations?",
+      "pdf_page": 164,
+      "page_lines": [
+        9,
+        28
+      ],
+      "normalized_sha256": "d9a6247d9cb5ebc4807ecb0c917855d134e395d1f0183cb53525f0b42cf2b78d"
+    },
+    {
+      "source": "E",
+      "start": 7713,
+      "end": 7734,
+      "tokens": 438,
+      "reason": "Is reversal of a familiar inference meaningful, and what changes when switching chart, chronology and trial preparations?",
+      "pdf_page": 185,
+      "page_lines": [
+        6,
+        27
+      ],
+      "normalized_sha256": "7948d9995d2abb62710b53ec0ab59b017a0e54c21c1c77b8c4a9bab1029ee748"
+    },
+    {
+      "source": "E",
+      "start": 8557,
+      "end": 8572,
+      "tokens": 257,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 204,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "451824bc6d2dcc4d22db370278e0fdd3e9bee252c36554c158ce665c17133b60"
+    },
+    {
+      "source": "E",
+      "start": 10771,
+      "end": 10796,
+      "tokens": 450,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 253,
+      "page_lines": [
+        3,
+        28
+      ],
+      "normalized_sha256": "35708663a2dba349070fe8e346d590ae55d3137062aa9316fbf855b0930f1635"
+    },
+    {
+      "source": "E",
+      "start": 10900,
+      "end": 10919,
+      "tokens": 327,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 256,
+      "page_lines": [
+        2,
+        21
+      ],
+      "normalized_sha256": "70168247e47f9a264027a19fa88c16d6b366cd52941cff0b375d16692beab1a4"
+    },
+    {
+      "source": "E",
+      "start": 11492,
+      "end": 11510,
+      "tokens": 315,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 269,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "95dc787b404bd4c2abeb816bf0292d308716665cd3aaa4fe8e1dcc2feba65943"
+    },
+    {
+      "source": "E",
+      "start": 12569,
+      "end": 12587,
+      "tokens": 374,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 294,
+      "page_lines": [
+        19,
+        37
+      ],
+      "normalized_sha256": "ab82f87959218eb2e8fddc2dd8b77568dbcb98b63564408be99b197acdc7451c"
+    },
+    {
+      "source": "E",
+      "start": 13013,
+      "end": 13034,
+      "tokens": 426,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 305,
+      "page_lines": [
+        4,
+        25
+      ],
+      "normalized_sha256": "18e0fb199a704d407da1060aa20edbdf625e748c5375cb37735bfa8f8d705e91"
+    },
+    {
+      "source": "E",
+      "start": 14356,
+      "end": 14371,
+      "tokens": 304,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 337,
+      "page_lines": [
+        11,
+        26
+      ],
+      "normalized_sha256": "60e7448d25b48bf1e4b47363fc1a3e642065bcec7e3b4fc610c80a385b74e7f2"
+    },
+    {
+      "source": "E",
+      "start": 14975,
+      "end": 14992,
+      "tokens": 337,
+      "reason": "Identify omitted divisions between an advocate’s account and evidential tests, between weight judgment and exclusion, and trial book use.",
+      "pdf_page": 352,
+      "page_lines": [
+        2,
+        19
+      ],
+      "normalized_sha256": "384aa2004e9d765a88d6ed3c77f490323a919b0416f48b254a781f75e84c14a3"
+    },
+    {
+      "source": "E",
+      "start": 14372,
+      "end": 14387,
+      "tokens": 320,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 337,
+      "page_lines": [
+        27,
+        42
+      ],
+      "normalized_sha256": "76949c5fc364bd182827859279468f375bdf0e59bbb75c987458ce428bc7b4a1"
+    },
+    {
+      "source": "E",
+      "start": 14389,
+      "end": 14399,
+      "tokens": 155,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 338,
+      "page_lines": [
+        1,
+        11
+      ],
+      "normalized_sha256": "51d7cd215e3c9a1b0417fd35820ca222c7558567cc9385cfdfbb4c6cfb2bfabc"
+    },
+    {
+      "source": "E",
+      "start": 14993,
+      "end": 15005,
+      "tokens": 247,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 352,
+      "page_lines": [
+        20,
+        32
+      ],
+      "normalized_sha256": "604301b7b872babdb35360102003339b408f997ca39166a562817d4c7a24d45e"
+    },
+    {
+      "source": "E",
+      "start": 11417,
+      "end": 11430,
+      "tokens": 248,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 267,
+      "page_lines": [
+        13,
+        26
+      ],
+      "normalized_sha256": "b40dc6ab7e09f2e429c4d41c69a6418995f37bf423ec87b7e26d5245083991e5"
+    },
+    {
+      "source": "E",
+      "start": 11511,
+      "end": 11522,
+      "tokens": 218,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 269,
+      "page_lines": [
+        20,
+        31
+      ],
+      "normalized_sha256": "47b39eba59b4fd96e185ebad98d7b70fced56f5d0d1886ab9e54bd9b9ecee2b2"
+    },
+    {
+      "source": "E",
+      "start": 10840,
+      "end": 10852,
+      "tokens": 209,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 254,
+      "page_lines": [
+        29,
+        41
+      ],
+      "normalized_sha256": "4758ca145d40f09ac2690150883e52218cae034e001d70b2079ccd6d6a4dc523"
+    },
+    {
+      "source": "E",
+      "start": 10856,
+      "end": 10874,
+      "tokens": 291,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 255,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "8f95219b2878350b4ddc863c5ab83de4845e4e6e796df35777f1787612d8d17c"
+    },
+    {
+      "source": "E",
+      "start": 12595,
+      "end": 12611,
+      "tokens": 316,
+      "reason": "Verify outcome of the contested proffer, record updates, filing and opposing readings, and why the authors offer multiple probability conceptions.",
+      "pdf_page": 295,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "ecd1e7fb9edd06f1d5d60d0cb1b843885ef572c95df940fcc70af6d0216beb63"
+    },
+    {
+      "source": "W",
+      "start": 99,
+      "end": 178,
+      "tokens": 385,
+      "reason": "Identify how the survey, scheme inventory, classification and examples relate.",
+      "pdf_page": 4,
+      "page_lines": [
+        1,
+        80
+      ],
+      "normalized_sha256": "09bc6bece495aab03c758b8453c38c379c1c6af5fac702fe1ed09580b923e573"
+    },
+    {
+      "source": "W",
+      "start": 179,
+      "end": 225,
+      "tokens": 225,
+      "reason": "Identify how the survey, scheme inventory, classification and examples relate.",
+      "pdf_page": 5,
+      "page_lines": [
+        1,
+        47
+      ],
+      "normalized_sha256": "0e44214f7d27fc74f06809eeae5a1f79c56af5d50e70a5ec83bd60aad4db3149"
+    },
+    {
+      "source": "W",
+      "start": 356,
+      "end": 415,
+      "tokens": 281,
+      "reason": "Identify how the survey, scheme inventory, classification and examples relate.",
+      "pdf_page": 7,
+      "page_lines": [
+        17,
+        76
+      ],
+      "normalized_sha256": "7f00e40c0f32111fa2d4c201f129395af93f7e5a934e9006883ca1f741c012a8"
+    },
+    {
+      "source": "W",
+      "start": 48,
+      "end": 98,
+      "tokens": 248,
+      "reason": "Identify chapters 1 and 2 and any limits on the scope of the inventory.",
+      "pdf_page": 3,
+      "page_lines": [
+        1,
+        51
+      ],
+      "normalized_sha256": "20cad77d1553f3c28ce312e828bb331541f28aa226370b4e6d6e39bf697c8474"
+    },
+    {
+      "source": "W",
+      "start": 1068,
+      "end": 1081,
+      "tokens": 216,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 26,
+      "page_lines": [
+        6,
+        19
+      ],
+      "normalized_sha256": "f73c5140e872096452c3c248726ee4e708f81fe8fff896b9f4f2d1428a4397f5"
+    },
+    {
+      "source": "W",
+      "start": 2665,
+      "end": 2677,
+      "tokens": 197,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 66,
+      "page_lines": [
+        8,
+        20
+      ],
+      "normalized_sha256": "81434c1beedb9ea4cbe553371071c1e008f1b13e5f2048426b8e219e36708ecb"
+    },
+    {
+      "source": "W",
+      "start": 5087,
+      "end": 5105,
+      "tokens": 335,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 125,
+      "page_lines": [
+        8,
+        26
+      ],
+      "normalized_sha256": "57bae2cf03a60569c879e5defab4d971d9676b10735738687378fd538b3fb77b"
+    },
+    {
+      "source": "W",
+      "start": 6681,
+      "end": 6700,
+      "tokens": 325,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 166,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "b6d635e006b4e1a935e61e059663cbca525bcfbe16f0c8d480266a457d6fa76d"
+    },
+    {
+      "source": "W",
+      "start": 7576,
+      "end": 7598,
+      "tokens": 417,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 189,
+      "page_lines": [
+        3,
+        25
+      ],
+      "normalized_sha256": "fa71075d3d87e4fa1aaea5d932e04be86bef99b3be9886a35c12b6a08fafa84c"
+    },
+    {
+      "source": "W",
+      "start": 8949,
+      "end": 8965,
+      "tokens": 294,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 224,
+      "page_lines": [
+        11,
+        27
+      ],
+      "normalized_sha256": "761e68520ddbec4a355517c4f1700c4ceb9853469836fe3c8c2092aaab63571c"
+    },
+    {
+      "source": "W",
+      "start": 11161,
+      "end": 11180,
+      "tokens": 343,
+      "reason": "Test which kind of question requires evidential support and compare analogy, slope, bias, causation, reconstruction and rebuttal.",
+      "pdf_page": 282,
+      "page_lines": [
+        4,
+        23
+      ],
+      "normalized_sha256": "a2c36e82146e58a4fb192fc5de0330cc3f75fb4f3ca1dbd6993879b5ec5e0a29"
+    },
+    {
+      "source": "W",
+      "start": 11583,
+      "end": 11597,
+      "tokens": 85,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 293,
+      "page_lines": [
+        2,
+        16
+      ],
+      "normalized_sha256": "298535a60d37606d122e9af9050b27eca4b9686854cfb0ab39b8275de99417e8"
+    },
+    {
+      "source": "W",
+      "start": 13893,
+      "end": 13918,
+      "tokens": 359,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 347,
+      "page_lines": [
+        12,
+        37
+      ],
+      "normalized_sha256": "666c3777d97c5cf542085e805bb3d1433a92a4cc5f3c1d0f97a5e92f2ef16c0b"
+    },
+    {
+      "source": "W",
+      "start": 13920,
+      "end": 13941,
+      "tokens": 311,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 348,
+      "page_lines": [
+        2,
+        23
+      ],
+      "normalized_sha256": "dbad76779459193a12a6aa38d9e1f45d3608359e1bdaa1fe35864efe61bb4de7"
+    },
+    {
+      "source": "W",
+      "start": 14743,
+      "end": 14762,
+      "tokens": 333,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 370,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "24f854f9e31f974f4cbe53a120900f6990d9fe2b0e600948ba7092f058e878d9"
+    },
+    {
+      "source": "W",
+      "start": 15230,
+      "end": 15254,
+      "tokens": 276,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 383,
+      "page_lines": [
+        1,
+        25
+      ],
+      "normalized_sha256": "d1bccb79fda9721c1e81544f2a135607aa6614425f9021e207388331b4288fa9"
+    },
+    {
+      "source": "W",
+      "start": 15273,
+      "end": 15304,
+      "tokens": 545,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 384,
+      "page_lines": [
+        2,
+        33
+      ],
+      "normalized_sha256": "3305e5cc7d54d65b18c4a7cba1b0e0b3bf95f0a2483f86f158a1e77ff3722acb"
+    },
+    {
+      "source": "W",
+      "start": 16906,
+      "end": 16925,
+      "tokens": 328,
+      "reason": "Compare compendium scopes with the historical account, overlapping classifications, Carneades mapping and software conclusion.",
+      "pdf_page": 424,
+      "page_lines": [
+        6,
+        25
+      ],
+      "normalized_sha256": "a61552ad6b0cbd9a9c29f76e2353e3ab87a25052581b77cb11fa9983add52399"
+    },
+    {
+      "source": "W",
+      "start": 1082,
+      "end": 1098,
+      "tokens": 296,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 26,
+      "page_lines": [
+        20,
+        36
+      ],
+      "normalized_sha256": "01241c52d197809c0a089f034b9ab61b1862c7bb32281857fc0a0b76b1beae7c"
+    },
+    {
+      "source": "W",
+      "start": 2678,
+      "end": 2692,
+      "tokens": 253,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 66,
+      "page_lines": [
+        21,
+        35
+      ],
+      "normalized_sha256": "b5b905fc5c7ade3c21b4a168b8ca28559338c8b042ee3297d10798b58ff102ce"
+    },
+    {
+      "source": "W",
+      "start": 7616,
+      "end": 7636,
+      "tokens": 343,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 190,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "58e524daad4c9d9465e58a1e54f8f76cdf718aacd57967114ec51ccf503de7dd"
+    },
+    {
+      "source": "W",
+      "start": 8998,
+      "end": 9016,
+      "tokens": 326,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 225,
+      "page_lines": [
+        20,
+        38
+      ],
+      "normalized_sha256": "b87bc5ad08c068a13b9044b4c4c5732d11bea0834f811ddb94c265a7cc5e1d69"
+    },
+    {
+      "source": "W",
+      "start": 15305,
+      "end": 15314,
+      "tokens": 71,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 384,
+      "page_lines": [
+        34,
+        43
+      ],
+      "normalized_sha256": "bdcead175d29da1c3f2ae8ba9cfe99a23f1da5c260e0a3100a1e5db8fcc9532b"
+    },
+    {
+      "source": "W",
+      "start": 15315,
+      "end": 15330,
+      "tokens": 229,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 385,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "1844693ec1672e9512fb3d834b3e5f790ca12aef3a432bfccf322d9afa5b1ed5"
+    },
+    {
+      "source": "W",
+      "start": 16930,
+      "end": 16940,
+      "tokens": 196,
+      "reason": "Check dialogue and argument assumptions with a worked expert claim and the explicit distinction between matching and attribution.",
+      "pdf_page": 425,
+      "page_lines": [
+        2,
+        12
+      ],
+      "normalized_sha256": "154563c69012f3deb3c1a0b8becb53af30d983b51f5aa9b164b886c38156554d"
+    },
+    {
+      "source": "W",
+      "start": 13995,
+      "end": 14017,
+      "tokens": 265,
+      "reason": "See exactly which slope depends on a constraint, a chain of changing commitments, or a classification, and how the rule is obtained.",
+      "pdf_page": 350,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "03d2b46f5ebfc5de7970b494f15c8682d8e227787de5dddfcbb7f7b2433a0da5"
+    },
+    {
+      "source": "W",
+      "start": 14034,
+      "end": 14062,
+      "tokens": 353,
+      "reason": "See exactly which slope depends on a constraint, a chain of changing commitments, or a classification, and how the rule is obtained.",
+      "pdf_page": 351,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "badee31ff63c7b158bdc50c209c72814bf78402816b5bcd6b64a0d5b90bcff3f"
+    },
+    {
+      "source": "W",
+      "start": 14072,
+      "end": 14087,
+      "tokens": 152,
+      "reason": "See exactly which slope depends on a constraint, a chain of changing commitments, or a classification, and how the rule is obtained.",
+      "pdf_page": 352,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "a7fd441b7872b10b916f5fc6c7f55ec7d2b6c14fb29202a1560ba87dd0c456da"
+    },
+    {
+      "source": "W",
+      "start": 14103,
+      "end": 14117,
+      "tokens": 160,
+      "reason": "See exactly which slope depends on a constraint, a chain of changing commitments, or a classification, and how the rule is obtained.",
+      "pdf_page": 353,
+      "page_lines": [
+        1,
+        15
+      ],
+      "normalized_sha256": "6cf57460529dd89e5d6994d44947e8f0500dfa91bf96b05678e2a20ceb0bfe41"
+    },
+    {
+      "source": "I",
+      "start": 61772,
+      "end": 61809,
+      "tokens": 180,
+      "reason": "Identify Book III in the concluding contents and compare the routes to an estate by descent, custom and joint purchase.",
+      "pdf_page": 777,
+      "page_lines": [
+        30,
+        67
+      ],
+      "normalized_sha256": "2ab1c25a3e052d688ab4413bfdc53cddbf91a2a1f50763a6bead3e7b607da6c8"
+    },
+    {
+      "source": "I",
+      "start": 61813,
+      "end": 61881,
+      "tokens": 387,
+      "reason": "Identify Book III in the concluding contents and compare the routes to an estate by descent, custom and joint purchase.",
+      "pdf_page": 778,
+      "page_lines": [
+        1,
+        69
+      ],
+      "normalized_sha256": "846b1bf393469fd7aaaf2aa404fc634b70c82f5bc51f6d1c7ad61ceb28d5ccd1"
+    },
+    {
+      "source": "I",
+      "start": 61882,
+      "end": 61907,
+      "tokens": 290,
+      "reason": "Identify Book III in the concluding contents and compare the routes to an estate by descent, custom and joint purchase.",
+      "pdf_page": 779,
+      "page_lines": [
+        1,
+        26
+      ],
+      "normalized_sha256": "e630a64ccb63089b9358baa1862da6eeacba6e03e2d621a6f72828fe49af620a"
+    },
+    {
+      "source": "I",
+      "start": 844,
+      "end": 863,
+      "tokens": 255,
+      "reason": "Identify Book III in the concluding contents and compare the routes to an estate by descent, custom and joint purchase.",
+      "pdf_page": 19,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "40e101ae6e2d64be7d1b585ebf1f5355a2f625209b8fdaca94b14bbc863bcf8a"
+    },
+    {
+      "source": "I",
+      "start": 3816,
+      "end": 3849,
+      "tokens": 346,
+      "reason": "Identify Book III in the concluding contents and compare the routes to an estate by descent, custom and joint purchase.",
+      "pdf_page": 54,
+      "page_lines": [
+        1,
+        34
+      ],
+      "normalized_sha256": "a6e9f8c42f05f8bc2bda8d27a51dd9b0130abe659346ba18f6392e209f409115"
+    },
+    {
+      "source": "I",
+      "start": 4845,
+      "end": 4876,
+      "tokens": 340,
+      "reason": "Identify Book III in the concluding contents and compare the routes to an estate by descent, custom and joint purchase.",
+      "pdf_page": 68,
+      "page_lines": [
+        13,
+        44
+      ],
+      "normalized_sha256": "71f5c74820883a4f03e8d709c077baaa038d5cf4b5a499f3595ee1da71bf4006"
+    },
+    {
+      "source": "I",
+      "start": 6831,
+      "end": 6872,
+      "tokens": 464,
+      "reason": "Test unity of possession next to descent involving a life estate, and the conditions for claim, release and confirmation.",
+      "pdf_page": 91,
+      "page_lines": [
+        1,
+        42
+      ],
+      "normalized_sha256": "b1b01609524b14fcd244f77fcbc1b379a7dcb4c86b52dfabbf75a54ed8a66bc8"
+    },
+    {
+      "source": "I",
+      "start": 12748,
+      "end": 12770,
+      "tokens": 258,
+      "reason": "Test unity of possession next to descent involving a life estate, and the conditions for claim, release and confirmation.",
+      "pdf_page": 165,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "4b02d151e790e4c6336a2fd15e376bdca78b4641306335e0309fdacd901209c9"
+    },
+    {
+      "source": "I",
+      "start": 21576,
+      "end": 21614,
+      "tokens": 345,
+      "reason": "Test unity of possession next to descent involving a life estate, and the conditions for claim, release and confirmation.",
+      "pdf_page": 272,
+      "page_lines": [
+        1,
+        39
+      ],
+      "normalized_sha256": "04fc9ea183794f17294cfd7e0e5d2c06079da0bb38434ddedc43f94945181aaf"
+    },
+    {
+      "source": "I",
+      "start": 24933,
+      "end": 24967,
+      "tokens": 423,
+      "reason": "Test unity of possession next to descent involving a life estate, and the conditions for claim, release and confirmation.",
+      "pdf_page": 315,
+      "page_lines": [
+        1,
+        35
+      ],
+      "normalized_sha256": "31dd0d4bc12256464306bf76372a9a156e8c24d27e93eca57334a3f034a22c63"
+    },
+    {
+      "source": "I",
+      "start": 28017,
+      "end": 28040,
+      "tokens": 237,
+      "reason": "Test unity of possession next to descent involving a life estate, and the conditions for claim, release and confirmation.",
+      "pdf_page": 354,
+      "page_lines": [
+        3,
+        26
+      ],
+      "normalized_sha256": "b264cd80760a05ab8a25bc0b90f00299dc3f3bd71e6db1355e02c5f85a04d9dc"
+    },
+    {
+      "source": "I",
+      "start": 38593,
+      "end": 38624,
+      "tokens": 371,
+      "reason": "Test unity of possession next to descent involving a life estate, and the conditions for claim, release and confirmation.",
+      "pdf_page": 486,
+      "page_lines": [
+        1,
+        32
+      ],
+      "normalized_sha256": "b012876a919bebf5a49c2a66519273ddea2458e6174e063aed192bef2d82b232"
+    },
+    {
+      "source": "I",
+      "start": 41826,
+      "end": 41859,
+      "tokens": 370,
+      "reason": "Check effect of incomplete assent, dispossession, a lesser interest and successive descents on the late chapters’ remedies.",
+      "pdf_page": 525,
+      "page_lines": [
+        1,
+        34
+      ],
+      "normalized_sha256": "e705b7eb6f394cef5898bfeb07accfbf34b07e0934007b14e82cc45fe2b2b2db"
+    },
+    {
+      "source": "I",
+      "start": 44208,
+      "end": 44243,
+      "tokens": 304,
+      "reason": "Check effect of incomplete assent, dispossession, a lesser interest and successive descents on the late chapters’ remedies.",
+      "pdf_page": 558,
+      "page_lines": [
+        16,
+        51
+      ],
+      "normalized_sha256": "e80db123c3072562a2ab807c55902893250bfae511ea337a8c6b2c463d0b400c"
+    },
+    {
+      "source": "I",
+      "start": 51228,
+      "end": 51263,
+      "tokens": 368,
+      "reason": "Check effect of incomplete assent, dispossession, a lesser interest and successive descents on the late chapters’ remedies.",
+      "pdf_page": 650,
+      "page_lines": [
+        1,
+        36
+      ],
+      "normalized_sha256": "8173c94babb5a84a1d430d454aa1fb047926afd108354dd63f8d695f96c20b8d"
+    },
+    {
+      "source": "I",
+      "start": 51521,
+      "end": 51547,
+      "tokens": 352,
+      "reason": "Check effect of incomplete assent, dispossession, a lesser interest and successive descents on the late chapters’ remedies.",
+      "pdf_page": 653,
+      "page_lines": [
+        9,
+        35
+      ],
+      "normalized_sha256": "c484838a0f54136c96ce5e3b3ed6fe302e36236130b747cf335aac8f31897ce2"
+    },
+    {
+      "source": "I",
+      "start": 56305,
+      "end": 56335,
+      "tokens": 385,
+      "reason": "Check effect of incomplete assent, dispossession, a lesser interest and successive descents on the late chapters’ remedies.",
+      "pdf_page": 711,
+      "page_lines": [
+        10,
+        40
+      ],
+      "normalized_sha256": "83a362559d80368e9cbdb5cc1dbe4830377e4b2785756de0143cae057f483242"
+    },
+    {
+      "source": "I",
+      "start": 56353,
+      "end": 56393,
+      "tokens": 515,
+      "reason": "Check effect of incomplete assent, dispossession, a lesser interest and successive descents on the late chapters’ remedies.",
+      "pdf_page": 712,
+      "page_lines": [
+        1,
+        41
+      ],
+      "normalized_sha256": "26d57ee8f93d1be3fd9901ff25befbc6e8d366c517c30eb6db078dc8c0d70377"
+    },
+    {
+      "source": "I",
+      "start": 38575,
+      "end": 38592,
+      "tokens": 231,
+      "reason": "Check adjoining qualifications on paragraph numbering, type of earlier grant, statutory qualification, pleading restrictions and what a later claimant may rely on.",
+      "pdf_page": 485,
+      "page_lines": [
+        33,
+        50
+      ],
+      "normalized_sha256": "83a3a215aab6b6835e78d085566f80a26ca3538d0fb910e529964be7fc660e6d"
+    },
+    {
+      "source": "I",
+      "start": 41860,
+      "end": 41878,
+      "tokens": 207,
+      "reason": "Check adjoining qualifications on paragraph numbering, type of earlier grant, statutory qualification, pleading restrictions and what a later claimant may rely on.",
+      "pdf_page": 525,
+      "page_lines": [
+        35,
+        53
+      ],
+      "normalized_sha256": "d6d1be7e780c0458fd15cba8c5e237daa9d89e7579bd9cf1d9bb90532efe16c6"
+    },
+    {
+      "source": "I",
+      "start": 44244,
+      "end": 44263,
+      "tokens": 271,
+      "reason": "Check adjoining qualifications on paragraph numbering, type of earlier grant, statutory qualification, pleading restrictions and what a later claimant may rely on.",
+      "pdf_page": 558,
+      "page_lines": [
+        52,
+        71
+      ],
+      "normalized_sha256": "ae9d1d3b87ea0d3dd2b82361ae62891b308e5e8cb5e1fd7e68366354fd680cc4"
+    },
+    {
+      "source": "I",
+      "start": 51271,
+      "end": 51293,
+      "tokens": 280,
+      "reason": "Check adjoining qualifications on paragraph numbering, type of earlier grant, statutory qualification, pleading restrictions and what a later claimant may rely on.",
+      "pdf_page": 650,
+      "page_lines": [
+        44,
+        66
+      ],
+      "normalized_sha256": "4667efb21e6a61a97a9aebc3a932389c567cdb23fa9563afb34c1ee24e53bf75"
+    },
+    {
+      "source": "I",
+      "start": 24985,
+      "end": 25008,
+      "tokens": 298,
+      "reason": "Check adjoining qualifications on paragraph numbering, type of earlier grant, statutory qualification, pleading restrictions and what a later claimant may rely on.",
+      "pdf_page": 316,
+      "page_lines": [
+        1,
+        24
+      ],
+      "normalized_sha256": "4e17e9aabb107292f017fd9aa35b1996dd79815515a5566af8fb4ba4f97eb24b"
+    },
+    {
+      "source": "I",
+      "start": 12771,
+      "end": 12793,
+      "tokens": 240,
+      "reason": "Check adjoining qualifications on paragraph numbering, type of earlier grant, statutory qualification, pleading restrictions and what a later claimant may rely on.",
+      "pdf_page": 165,
+      "page_lines": [
+        24,
+        46
+      ],
+      "normalized_sha256": "5847173b867a57cfb754409fbc50a8040b70097b807a0e5d0cf9c4548514894d"
+    },
+    {
+      "source": "I",
+      "start": 38543,
+      "end": 38574,
+      "tokens": 376,
+      "reason": "Confirm the entered states of the donor example and the scope of the abbot illustration before extracting either rule.",
+      "pdf_page": 485,
+      "page_lines": [
+        1,
+        32
+      ],
+      "normalized_sha256": "f632afce9ef99c05ea3d725ce7a1f20b3721872f015d8eb8b488462f6b848b8e"
+    },
+    {
+      "source": "I",
+      "start": 44264,
+      "end": 44269,
+      "tokens": 66,
+      "reason": "Confirm the entered states of the donor example and the scope of the abbot illustration before extracting either rule.",
+      "pdf_page": 558,
+      "page_lines": [
+        72,
+        77
+      ],
+      "normalized_sha256": "adc85afa765df5acdcad40987f9f9c257e3c4e4d86cd301fd7a15a63a5acf9f7"
+    },
+    {
+      "source": "I",
+      "start": 44270,
+      "end": 44285,
+      "tokens": 187,
+      "reason": "Confirm the entered states of the donor example and the scope of the abbot illustration before extracting either rule.",
+      "pdf_page": 559,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "d2ce4e0c822fb809422eedd024f93e1052e2892a2cb88b0eb365331dd5964037"
+    },
+    {
+      "source": "I",
+      "start": 56394,
+      "end": 56406,
+      "tokens": 78,
+      "reason": "Confirm the entered states of the donor example and the scope of the abbot illustration before extracting either rule.",
+      "pdf_page": 712,
+      "page_lines": [
+        42,
+        54
+      ],
+      "normalized_sha256": "55d6cc9453a5c3ee8ff0f1b923fcde81341dbbae5196c3a57bfedd35dc5182e0"
+    },
+    {
+      "source": "M",
+      "start": 579,
+      "end": 592,
+      "tokens": 283,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 21,
+      "page_lines": [
+        9,
+        22
+      ],
+      "normalized_sha256": "9d33c92e65cd14ec81a688eba40ce98f32b440b5a9c9ad35fd8a4d5eb64224ca"
+    },
+    {
+      "source": "M",
+      "start": 1514,
+      "end": 1527,
+      "tokens": 275,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 42,
+      "page_lines": [
+        17,
+        30
+      ],
+      "normalized_sha256": "c2041538311d61d0308c973ef3c2f7317d14e0e7c1ef3c4664a8c242358fdda1"
+    },
+    {
+      "source": "M",
+      "start": 2273,
+      "end": 2286,
+      "tokens": 256,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 60,
+      "page_lines": [
+        5,
+        18
+      ],
+      "normalized_sha256": "b23f029d1211465e85f943678dd88104105c4d6b61f27c70eb1f56d084cc9b3d"
+    },
+    {
+      "source": "M",
+      "start": 3316,
+      "end": 3334,
+      "tokens": 386,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 84,
+      "page_lines": [
+        17,
+        35
+      ],
+      "normalized_sha256": "930e6d02b0d07a837513d57d30ea230007ebaa1a096631e0a255c8081dd799b0"
+    },
+    {
+      "source": "M",
+      "start": 4144,
+      "end": 4161,
+      "tokens": 347,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 104,
+      "page_lines": [
+        4,
+        21
+      ],
+      "normalized_sha256": "7c7a8468d913322f10cdc9b6be10e07f27520b48a622317baef794d89056acd9"
+    },
+    {
+      "source": "M",
+      "start": 5233,
+      "end": 5249,
+      "tokens": 332,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 129,
+      "page_lines": [
+        7,
+        23
+      ],
+      "normalized_sha256": "8435d15f05dfe5ea8658787c489a6f972d7c553082f3ade43c968c739a6ca88b"
+    },
+    {
+      "source": "M",
+      "start": 6252,
+      "end": 6266,
+      "tokens": 257,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 152,
+      "page_lines": [
+        14,
+        28
+      ],
+      "normalized_sha256": "75fb0eec55a8da1efb65b6a9236629a3df4c0d29df9e8f173e356c92ca23c3a8"
+    },
+    {
+      "source": "M",
+      "start": 6977,
+      "end": 6990,
+      "tokens": 293,
+      "reason": "Recover the legal argument from institutional authority to a particular rule, checking examples where purely formal or factual readings fail.",
+      "pdf_page": 169,
+      "page_lines": [
+        5,
+        18
+      ],
+      "normalized_sha256": "872d80aa3fa2875628940d268d2fb3c7eb0897a2559954e2277ea7de2c1b8f7a"
+    },
+    {
+      "source": "M",
+      "start": 8016,
+      "end": 8031,
+      "tokens": 323,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 193,
+      "page_lines": [
+        7,
+        22
+      ],
+      "normalized_sha256": "d090d3279dcba55d017eaa7d7ea13f9e7169ad61a56df1aa983d239d8a9bcbb9"
+    },
+    {
+      "source": "M",
+      "start": 8776,
+      "end": 8791,
+      "tokens": 322,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 210,
+      "page_lines": [
+        9,
+        24
+      ],
+      "normalized_sha256": "c21c3bb3c15295752a6b5d2b809fcab934e97e6bc6b157652b3b511022f635a7"
+    },
+    {
+      "source": "M",
+      "start": 9261,
+      "end": 9277,
+      "tokens": 326,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 221,
+      "page_lines": [
+        5,
+        21
+      ],
+      "normalized_sha256": "3f35498183a147b9410dd2163ba98b78baf11b62910167636860a2dd587fb0f3"
+    },
+    {
+      "source": "M",
+      "start": 10130,
+      "end": 10147,
+      "tokens": 348,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 241,
+      "page_lines": [
+        3,
+        20
+      ],
+      "normalized_sha256": "8cd61cd668be4f883c28a6dda9e747e2920bc274392c8ee2b6e73269f3d05127"
+    },
+    {
+      "source": "M",
+      "start": 10901,
+      "end": 10918,
+      "tokens": 364,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 259,
+      "page_lines": [
+        16,
+        33
+      ],
+      "normalized_sha256": "5baa8c56ed2e599f642fbb24c6184c6ebbee9771dfb0d2f8d0c97c0ba0fd4337"
+    },
+    {
+      "source": "M",
+      "start": 11202,
+      "end": 11219,
+      "tokens": 358,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 266,
+      "page_lines": [
+        6,
+        23
+      ],
+      "normalized_sha256": "cbd639772c4acbcd9ac7e3e94005d43b787dae3bf9cba82894cbdf8fc8938e48"
+    },
+    {
+      "source": "M",
+      "start": 11634,
+      "end": 11647,
+      "tokens": 276,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 276,
+      "page_lines": [
+        9,
+        22
+      ],
+      "normalized_sha256": "85135b8b270cc62cf2841d4fd966c5a7ec423f375e59e6942255b82607830a73"
+    },
+    {
+      "source": "M",
+      "start": 12393,
+      "end": 12408,
+      "tokens": 301,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 293,
+      "page_lines": [
+        8,
+        23
+      ],
+      "normalized_sha256": "37b838c23435c28644699f7663d7daf37b98e66274756f211bfdd5efcfacd716"
+    },
+    {
+      "source": "M",
+      "start": 12477,
+      "end": 12497,
+      "tokens": 375,
+      "reason": "Compare reasonableness, doctrinal coherence and narrative proof, then objections to defeasibility and finality. Confirm the last chapter’s answer to the opening problem.",
+      "pdf_page": 295,
+      "page_lines": [
+        2,
+        22
+      ],
+      "normalized_sha256": "7e03cf9efbfbb9a50476f7f6c0afc89d6643723c637d7698f705203678974621"
+    },
+    {
+      "source": "M",
+      "start": 6991,
+      "end": 7007,
+      "tokens": 305,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 169,
+      "page_lines": [
+        19,
+        35
+      ],
+      "normalized_sha256": "92a8657c5989ffec869ec54d09577f0a46abfcdaf929918dedc9e5f25590237c"
+    },
+    {
+      "source": "M",
+      "start": 8032,
+      "end": 8050,
+      "tokens": 413,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 193,
+      "page_lines": [
+        23,
+        41
+      ],
+      "normalized_sha256": "751a810c1de49f8b45548ca15f89cb0dc55e3f2632d1116d78785148eadbe6d8"
+    },
+    {
+      "source": "M",
+      "start": 8792,
+      "end": 8809,
+      "tokens": 378,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 210,
+      "page_lines": [
+        25,
+        42
+      ],
+      "normalized_sha256": "d0581af84283e18464c767dce42eed67c572503bd3adf24bc3f053d1d825660e"
+    },
+    {
+      "source": "M",
+      "start": 9278,
+      "end": 9296,
+      "tokens": 382,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 221,
+      "page_lines": [
+        22,
+        40
+      ],
+      "normalized_sha256": "937d3ca3631f27f71116312986fd4f9e3cddf7383afc40c7b0c617eeeda513f0"
+    },
+    {
+      "source": "M",
+      "start": 10148,
+      "end": 10167,
+      "tokens": 386,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 241,
+      "page_lines": [
+        21,
+        40
+      ],
+      "normalized_sha256": "fbda51d8c41a38a736f5866c30f5853b3bb8967cc56ddd938a956982112746d9"
+    },
+    {
+      "source": "M",
+      "start": 6281,
+      "end": 6301,
+      "tokens": 402,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 153,
+      "page_lines": [
+        3,
+        23
+      ],
+      "normalized_sha256": "1fa423064267abc5b62832fb2e9277dfda77793b76f87669f760401fa70e6db8"
+    },
+    {
+      "source": "M",
+      "start": 6324,
+      "end": 6342,
+      "tokens": 347,
+      "reason": "Trace the qualifications on competing readings and the status of the maritime example, including treatment of the inquest and factual coherence.",
+      "pdf_page": 154,
+      "page_lines": [
+        2,
+        20
+      ],
+      "normalized_sha256": "27f4258293522fe6ca6480d4835a9e0a67e0ab6ba1345c955c248c1d75e0534c"
+    },
+    {
+      "source": "M",
+      "start": 6343,
+      "end": 6358,
+      "tokens": 311,
+      "reason": "Check the end of the maxim discussion, how a ratio is identified in practice, defeasibility in individual cases and the exact disagreement in Kleinwort.",
+      "pdf_page": 154,
+      "page_lines": [
+        21,
+        36
+      ],
+      "normalized_sha256": "04e985e866a46b044962102a7a16d9a1aaf6e45b88540892d63088c243e78913"
+    },
+    {
+      "source": "M",
+      "start": 7016,
+      "end": 7033,
+      "tokens": 332,
+      "reason": "Check the end of the maxim discussion, how a ratio is identified in practice, defeasibility in individual cases and the exact disagreement in Kleinwort.",
+      "pdf_page": 170,
+      "page_lines": [
+        2,
+        19
+      ],
+      "normalized_sha256": "f4a95abf5241c301a0df07adacf9595495e716d96f5553561077a995c7b778ca"
+    },
+    {
+      "source": "M",
+      "start": 8010,
+      "end": 8015,
+      "tokens": 102,
+      "reason": "Check the end of the maxim discussion, how a ratio is identified in practice, defeasibility in individual cases and the exact disagreement in Kleinwort.",
+      "pdf_page": 193,
+      "page_lines": [
+        1,
+        6
+      ],
+      "normalized_sha256": "656ecf4c16c1203b640b5e3d5154074fd07a4d1a109f9f8e7663aa053785d053"
+    },
+    {
+      "source": "M",
+      "start": 10931,
+      "end": 10950,
+      "tokens": 358,
+      "reason": "Check the end of the maxim discussion, how a ratio is identified in practice, defeasibility in individual cases and the exact disagreement in Kleinwort.",
+      "pdf_page": 260,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "1ce639f67297704d135481139a02aa4b1394ee15fc621a8745b2d43d51a46aa2"
+    },
+    {
+      "source": "M",
+      "start": 11606,
+      "end": 11624,
+      "tokens": 374,
+      "reason": "Check the end of the maxim discussion, how a ratio is identified in practice, defeasibility in individual cases and the exact disagreement in Kleinwort.",
+      "pdf_page": 275,
+      "page_lines": [
+        27,
+        45
+      ],
+      "normalized_sha256": "ed60e3a66a23e898f4d7fdc889eecb55bc430fefdf9d67e6b1ccbde74b204c87"
+    },
+    {
+      "source": "M",
+      "start": 10951,
+      "end": 10975,
+      "tokens": 499,
+      "reason": "Determine the ship example’s actual proof allocation, compare spouses with public power and check how the separate opinions are used.",
+      "pdf_page": 260,
+      "page_lines": [
+        21,
+        45
+      ],
+      "normalized_sha256": "1214db57d6602debcca51531376e62e45193c5c6665eb6faa88b5e02a4126a2e"
+    },
+    {
+      "source": "M",
+      "start": 10976,
+      "end": 10991,
+      "tokens": 300,
+      "reason": "Determine the ship example’s actual proof allocation, compare spouses with public power and check how the separate opinions are used.",
+      "pdf_page": 261,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "a999d28b55ef9134055c67a4381b4e3cfc215d2b21371d28a27563cd9d247060"
+    },
+    {
+      "source": "M",
+      "start": 7034,
+      "end": 7050,
+      "tokens": 360,
+      "reason": "Determine the ship example’s actual proof allocation, compare spouses with public power and check how the separate opinions are used.",
+      "pdf_page": 170,
+      "page_lines": [
+        20,
+        36
+      ],
+      "normalized_sha256": "c27855cdca2b3af5a9fb7cfe946e5bf6b5c9b6ba91f8464e5a7ac56a837d58ed"
+    },
+    {
+      "source": "P",
+      "start": 77,
+      "end": 146,
+      "tokens": 286,
+      "reason": "Check layout of the argument from deductive tools to defeasible conflicts and legal applications.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        70
+      ],
+      "normalized_sha256": "895c0ff11efc1e490bcb284183d8673d87122b56f5c63a133f3eb74eaec653e1"
+    },
+    {
+      "source": "P",
+      "start": 219,
+      "end": 273,
+      "tokens": 156,
+      "reason": "Check layout of the argument from deductive tools to defeasible conflicts and legal applications.",
+      "pdf_page": 10,
+      "page_lines": [
+        33,
+        87
+      ],
+      "normalized_sha256": "ab03d83efbedf894ccdbf94f9902eb8b22dec3372c6b859bda52057d8a9df0a0"
+    },
+    {
+      "source": "P",
+      "start": 369,
+      "end": 449,
+      "tokens": 249,
+      "reason": "Check layout of the argument from deductive tools to defeasible conflicts and legal applications.",
+      "pdf_page": 11,
+      "page_lines": [
+        1,
+        81
+      ],
+      "normalized_sha256": "8fb1adcec25c61fb4f1d35b1d05690e2ab0d00c444369602ca681ef34717f239"
+    },
+    {
+      "source": "P",
+      "start": 552,
+      "end": 611,
+      "tokens": 194,
+      "reason": "Check layout of the argument from deductive tools to defeasible conflicts and legal applications.",
+      "pdf_page": 12,
+      "page_lines": [
+        10,
+        69
+      ],
+      "normalized_sha256": "3f09a4bd30ea6e3ead094ece00a55666cee437db2b9fcfaafbb2d9f13aac5e53"
+    },
+    {
+      "source": "P",
+      "start": 693,
+      "end": 728,
+      "tokens": 165,
+      "reason": "Check layout of the argument from deductive tools to defeasible conflicts and legal applications.",
+      "pdf_page": 13,
+      "page_lines": [
+        1,
+        36
+      ],
+      "normalized_sha256": "6d85bcfb6a69038c2a9ce7ce645b0f240424e4a266c811edeb524cff212fd3a2"
+    },
+    {
+      "source": "P",
+      "start": 1689,
+      "end": 1699,
+      "tokens": 174,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 28,
+      "page_lines": [
+        8,
+        18
+      ],
+      "normalized_sha256": "2b9517e63dbbfdba56fd8454f314fca2ad5585943d17331468131901d1d959b6"
+    },
+    {
+      "source": "P",
+      "start": 2187,
+      "end": 2202,
+      "tokens": 220,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 40,
+      "page_lines": [
+        12,
+        27
+      ],
+      "normalized_sha256": "c1afa34c1472aa406085bf0a0b9e18ea84919ea22986b84f844642cc5e01784d"
+    },
+    {
+      "source": "P",
+      "start": 3799,
+      "end": 3811,
+      "tokens": 240,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 73,
+      "page_lines": [
+        7,
+        19
+      ],
+      "normalized_sha256": "8cfbe3451f52d58034e97dcb4fa5c4d9de7c64e1a1245bec9085369f2158bf99"
+    },
+    {
+      "source": "P",
+      "start": 5317,
+      "end": 5334,
+      "tokens": 333,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 102,
+      "page_lines": [
+        3,
+        20
+      ],
+      "normalized_sha256": "15832d51a719b6bb5e14007848c3faba04476684b7fa92885f89641a681c0193"
+    },
+    {
+      "source": "P",
+      "start": 7106,
+      "end": 7122,
+      "tokens": 190,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 143,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "a3bd43cc290d96ec7532210cbe2f40672a2c8be68f7fe53c1af5bb2c0b78f068"
+    },
+    {
+      "source": "P",
+      "start": 7880,
+      "end": 7900,
+      "tokens": 353,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 161,
+      "page_lines": [
+        4,
+        24
+      ],
+      "normalized_sha256": "39715f3a22b4d03ec5401b9caeafa095ab508082339892b4f720c08b51616090"
+    },
+    {
+      "source": "P",
+      "start": 9053,
+      "end": 9075,
+      "tokens": 325,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 185,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "690d9f9066dfda00624aeb0d19e2fee37b1a87164c2232cf293c78c325c4fcaf"
+    },
+    {
+      "source": "P",
+      "start": 9157,
+      "end": 9174,
+      "tokens": 309,
+      "reason": "Recover actual small examples of formalization, inconsistency, exceptions and the proponent’s burden rather than an inventory of systems.",
+      "pdf_page": 187,
+      "page_lines": [
+        5,
+        22
+      ],
+      "normalized_sha256": "2907deb43c07c2bf2868a500fe8ced3bc9745bb08b57bb26b2a75891d9f516bf"
+    },
+    {
+      "source": "P",
+      "start": 10581,
+      "end": 10605,
+      "tokens": 338,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 218,
+      "page_lines": [
+        41,
+        65
+      ],
+      "normalized_sha256": "0ad4043e664717dd66d44ce465ccdcfa9a3ced75372b3096538b8237bc99c075"
+    },
+    {
+      "source": "P",
+      "start": 11007,
+      "end": 11024,
+      "tokens": 297,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 223,
+      "page_lines": [
+        24,
+        41
+      ],
+      "normalized_sha256": "57f70d53f4a54a97373dabbed3002827f8bdbfc90bc22353c1dfd95a9be230b7"
+    },
+    {
+      "source": "P",
+      "start": 11352,
+      "end": 11372,
+      "tokens": 164,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 231,
+      "page_lines": [
+        5,
+        25
+      ],
+      "normalized_sha256": "fd5257affe3688004716c817a14d2d57cfb09bbc81addabdfc954533a0c2bed8"
+    },
+    {
+      "source": "P",
+      "start": 11401,
+      "end": 11414,
+      "tokens": 135,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 232,
+      "page_lines": [
+        4,
+        17
+      ],
+      "normalized_sha256": "7fcdec8bbf641569670c7c89b12da5d37a81c7f0f62ea4bab002e38e1ae001a3"
+    },
+    {
+      "source": "P",
+      "start": 12082,
+      "end": 12098,
+      "tokens": 293,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 247,
+      "page_lines": [
+        2,
+        18
+      ],
+      "normalized_sha256": "f1ca3bef1f241b78fdf24f3d230d5b89342283620d4ec2359c6e9690cc4da882"
+    },
+    {
+      "source": "P",
+      "start": 12779,
+      "end": 12798,
+      "tokens": 317,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 263,
+      "page_lines": [
+        12,
+        31
+      ],
+      "normalized_sha256": "97b6f1d11a7cc2e320d841f702e93a6f924cf88b083eceb1191d16b87eda3106"
+    },
+    {
+      "source": "P",
+      "start": 14734,
+      "end": 14751,
+      "tokens": 291,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 301,
+      "page_lines": [
+        3,
+        20
+      ],
+      "normalized_sha256": "4efb1d37ed80473bf6b06d325993e0988af00e1a0fb891611d984dce51e40641"
+    },
+    {
+      "source": "P",
+      "start": 14818,
+      "end": 14832,
+      "tokens": 244,
+      "reason": "Check accrual, cycles in priorities, competing frameworks and applications, and reconstruct the omitted conclusion through page 285.",
+      "pdf_page": 303,
+      "page_lines": [
+        1,
+        15
+      ],
+      "normalized_sha256": "a07e4a7248c2cde85ba4a9b04d77c4ee12c4fe078e0e01a0ca625f00aee04dde"
+    },
+    {
+      "source": "P",
+      "start": 3812,
+      "end": 3830,
+      "tokens": 339,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 73,
+      "page_lines": [
+        20,
+        38
+      ],
+      "normalized_sha256": "4f07383e9051b4c61023597c8da851d544b8d24bbc03d68cbc0dea296c588e2f"
+    },
+    {
+      "source": "P",
+      "start": 7123,
+      "end": 7138,
+      "tokens": 220,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 143,
+      "page_lines": [
+        23,
+        38
+      ],
+      "normalized_sha256": "1f0a124afe767f8b32e6629588ab00cf80450c69c5216d98964be220f1c8a6fc"
+    },
+    {
+      "source": "P",
+      "start": 10454,
+      "end": 10477,
+      "tokens": 418,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 216,
+      "page_lines": [
+        3,
+        26
+      ],
+      "normalized_sha256": "636fc94a20e439dc3cc122de700022c2c1aa2707e8119450b1437fb04786ff1b"
+    },
+    {
+      "source": "P",
+      "start": 10499,
+      "end": 10514,
+      "tokens": 174,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 217,
+      "page_lines": [
+        5,
+        20
+      ],
+      "normalized_sha256": "4f040145da602781c2a4de9b447fd3b289cbd7c8773a3a274eb29dabee79d261"
+    },
+    {
+      "source": "P",
+      "start": 11415,
+      "end": 11437,
+      "tokens": 334,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 232,
+      "page_lines": [
+        18,
+        40
+      ],
+      "normalized_sha256": "9b789409600956ab6ddcbe17191f6b045ade5000fb780533a4810f6c8d88d1c1"
+    },
+    {
+      "source": "P",
+      "start": 11438,
+      "end": 11458,
+      "tokens": 100,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 233,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "9b09e696a3e211818001e57cbb40717b9917a7f4966ce4cfb591d3cc03c6ecfc"
+    },
+    {
+      "source": "P",
+      "start": 13582,
+      "end": 13596,
+      "tokens": 267,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 273,
+      "page_lines": [
+        11,
+        25
+      ],
+      "normalized_sha256": "9653d4859e968f6a5638671863eacd76a27a5309a8ead841aaec558def55815a"
+    },
+    {
+      "source": "P",
+      "start": 14778,
+      "end": 14794,
+      "tokens": 272,
+      "reason": "Verify what the priority objection actually defeats, the treatment of combined reasons, and the limits set on interpreting an exception or extending the logic.",
+      "pdf_page": 302,
+      "page_lines": [
+        5,
+        21
+      ],
+      "normalized_sha256": "80a003d842216797afc624f42d365ed07b2025b288491ed96d96cb181cfe6021"
+    },
+    {
+      "source": "P",
+      "start": 3002,
+      "end": 3026,
+      "tokens": 368,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 55,
+      "page_lines": [
+        8,
+        32
+      ],
+      "normalized_sha256": "11be9f8ebec58d64555780dd06365384d21735ccb33c79561102ccd92c41176c"
+    },
+    {
+      "source": "P",
+      "start": 3045,
+      "end": 3060,
+      "tokens": 105,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 56,
+      "page_lines": [
+        11,
+        26
+      ],
+      "normalized_sha256": "5f9b5fe6fb54cda875af2e24163b66c39804667cbc26ce55ad33dbcdba34cda4"
+    },
+    {
+      "source": "P",
+      "start": 8232,
+      "end": 8248,
+      "tokens": 298,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 168,
+      "page_lines": [
+        2,
+        18
+      ],
+      "normalized_sha256": "ec35b7946c633ea51509d9ba875b0117eafa7f8f27f52799e42b6268c2162d86"
+    },
+    {
+      "source": "P",
+      "start": 8281,
+      "end": 8294,
+      "tokens": 183,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 169,
+      "page_lines": [
+        4,
+        17
+      ],
+      "normalized_sha256": "63ae8f409001084ba7f4042badef5599667bd88209d44b84f3371c245c14b316"
+    },
+    {
+      "source": "P",
+      "start": 10478,
+      "end": 10493,
+      "tokens": 291,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 216,
+      "page_lines": [
+        27,
+        42
+      ],
+      "normalized_sha256": "afd4099232ec593500ebbd562abb91a50cb1108f19d8fb0431b9e9804eebc611"
+    },
+    {
+      "source": "P",
+      "start": 10515,
+      "end": 10535,
+      "tokens": 293,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 217,
+      "page_lines": [
+        21,
+        41
+      ],
+      "normalized_sha256": "67e6c4faec5e4372ad982b8b2d1a2076d2ab4af76582064cb109c82f19b81485"
+    },
+    {
+      "source": "P",
+      "start": 11506,
+      "end": 11531,
+      "tokens": 339,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 234,
+      "page_lines": [
+        1,
+        26
+      ],
+      "normalized_sha256": "fabb834ed1162f5cdb241c2317e6a484d76798da969e8355577aac583a64ba16"
+    },
+    {
+      "source": "P",
+      "start": 14957,
+      "end": 14972,
+      "tokens": 52,
+      "reason": "Trace the specificity counterexample and whether a combined rule alone avoids counting the same grounds twice. Check the scope of the concluding apparatus.",
+      "pdf_page": 305,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "cdc48c57b9b393012210ee39a2e98e749e4ee76a15baaab548c0b86f8e9ffaed"
+    },
+    {
+      "source": "P",
+      "start": 8295,
+      "end": 8318,
+      "tokens": 415,
+      "reason": "Check the direction of defeasible inference and the mechanism excluding components, plus the computational boundary in the comparative chapter.",
+      "pdf_page": 169,
+      "page_lines": [
+        18,
+        41
+      ],
+      "normalized_sha256": "09b9b2f401f631e4d828a0f7fe20d577c5ea869e5391e802e3492ffafdadc371"
+    },
+    {
+      "source": "P",
+      "start": 10542,
+      "end": 10563,
+      "tokens": 114,
+      "reason": "Check the direction of defeasible inference and the mechanism excluding components, plus the computational boundary in the comparative chapter.",
+      "pdf_page": 218,
+      "page_lines": [
+        2,
+        23
+      ],
+      "normalized_sha256": "9a71b8b49890fb4bbe931c96f00b14b4282164e19671ff839c535bb9c141275d"
+    },
+    {
+      "source": "P",
+      "start": 11908,
+      "end": 11925,
+      "tokens": 291,
+      "reason": "Check the direction of defeasible inference and the mechanism excluding components, plus the computational boundary in the comparative chapter.",
+      "pdf_page": 243,
+      "page_lines": [
+        6,
+        23
+      ],
+      "normalized_sha256": "d57b2b24c2406d633056a5598f7bf68351593aea8d12a31b19bd744dd050b7d2"
+    },
+    {
+      "source": "P",
+      "start": 12000,
+      "end": 12015,
+      "tokens": 234,
+      "reason": "Check the direction of defeasible inference and the mechanism excluding components, plus the computational boundary in the comparative chapter.",
+      "pdf_page": 245,
+      "page_lines": [
+        11,
+        26
+      ],
+      "normalized_sha256": "970972862460a3be9dad0f2e7bf8e5691ec895bbc8e009d40a54a33ded70e2fa"
+    },
+    {
+      "source": "P",
+      "start": 10564,
+      "end": 10580,
+      "tokens": 156,
+      "reason": "Confirm the proposed fix for the combined rule and whether other systems treat the same issue as rule exclusion or priority.",
+      "pdf_page": 218,
+      "page_lines": [
+        24,
+        40
+      ],
+      "normalized_sha256": "0beac9ab0bbca3b0e56af3de05454bfe402c199dbf9c8878c0510a53b1bb23e4"
+    },
+    {
+      "source": "P",
+      "start": 7763,
+      "end": 7781,
+      "tokens": 331,
+      "reason": "Confirm the proposed fix for the combined rule and whether other systems treat the same issue as rule exclusion or priority.",
+      "pdf_page": 156,
+      "page_lines": [
+        20,
+        38
+      ],
+      "normalized_sha256": "25da1242b240bd6ffbf22a6027999b2622a7c322a32c23cd6e203a1826bcc759"
+    },
+    {
+      "source": "P",
+      "start": 12481,
+      "end": 12500,
+      "tokens": 314,
+      "reason": "Confirm the proposed fix for the combined rule and whether other systems treat the same issue as rule exclusion or priority.",
+      "pdf_page": 256,
+      "page_lines": [
+        8,
+        27
+      ],
+      "normalized_sha256": "3b72a99be946dc5d89b35a8e2e04a76bca58ca578e78ddb7a1c687e84bdc93a5"
+    },
+    {
+      "source": "P",
+      "start": 12760,
+      "end": 12767,
+      "tokens": 143,
+      "reason": "Confirm the proposed fix for the combined rule and whether other systems treat the same issue as rule exclusion or priority.",
+      "pdf_page": 262,
+      "page_lines": [
+        34,
+        41
+      ],
+      "normalized_sha256": "7767aef5810ef866b28957c1d7e1c1d135b01a1b2bc60ff9c59be15faef5b24d"
+    },
+    {
+      "source": "T",
+      "start": 72,
+      "end": 125,
+      "tokens": 229,
+      "reason": "Distinguish essays from the last separate conclusion and the named subdivisions of the two compressed essays.",
+      "pdf_page": 5,
+      "page_lines": [
+        1,
+        54
+      ],
+      "normalized_sha256": "d6563073da95db7dafd1e62140e2d51ed34e91a7cec058cbfe3f388557871959"
+    },
+    {
+      "source": "T",
+      "start": 126,
+      "end": 172,
+      "tokens": 215,
+      "reason": "Distinguish essays from the last separate conclusion and the named subdivisions of the two compressed essays.",
+      "pdf_page": 6,
+      "page_lines": [
+        1,
+        47
+      ],
+      "normalized_sha256": "dea22f17eb3d81b81387f7eb37bd525b0ce965b1266d72046b353b66160c7bdb"
+    },
+    {
+      "source": "T",
+      "start": 966,
+      "end": 979,
+      "tokens": 249,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 30,
+      "page_lines": [
+        6,
+        19
+      ],
+      "normalized_sha256": "f1ec0f28c9827f468265bb63f518581d402ac39da9dc4837c52c855056ef35bc"
+    },
+    {
+      "source": "T",
+      "start": 1390,
+      "end": 1404,
+      "tokens": 280,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 40,
+      "page_lines": [
+        12,
+        26
+      ],
+      "normalized_sha256": "9023606ac0c41d7cdc75c90333c87d7eb56b76e75bfd1e345a3148dd029a4de8"
+    },
+    {
+      "source": "T",
+      "start": 3010,
+      "end": 3028,
+      "tokens": 343,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 80,
+      "page_lines": [
+        3,
+        21
+      ],
+      "normalized_sha256": "c152b7bcc8272833eed323ef73a51edf11701e62d658bacc70b37e4bb1d57870"
+    },
+    {
+      "source": "T",
+      "start": 3529,
+      "end": 3543,
+      "tokens": 280,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 92,
+      "page_lines": [
+        17,
+        31
+      ],
+      "normalized_sha256": "c1104767273683729c4fda571039b6a90e60941e3225d808541f82f81a137a96"
+    },
+    {
+      "source": "T",
+      "start": 4488,
+      "end": 4503,
+      "tokens": 279,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 116,
+      "page_lines": [
+        3,
+        18
+      ],
+      "normalized_sha256": "f4da9aa3bcd92df29437f8279ee836943e70dd4c891a3d07f218c9d6ac16d1b6"
+    },
+    {
+      "source": "T",
+      "start": 5019,
+      "end": 5036,
+      "tokens": 264,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 129,
+      "page_lines": [
+        2,
+        19
+      ],
+      "normalized_sha256": "12aa6545eee2dcf1f71c8a267df99032b5cee838baa755992a2b95c6e5ce19cb"
+    },
+    {
+      "source": "T",
+      "start": 5436,
+      "end": 5449,
+      "tokens": 224,
+      "reason": "Distinguish the admissibility of proposals, grounds for a probability claim and analytic status of warrant and backing.",
+      "pdf_page": 139,
+      "page_lines": [
+        2,
+        15
+      ],
+      "normalized_sha256": "fe12a6b77163359622620ac21e6d18f633426398ae454166caafc7cb3bb9c655"
+    },
+    {
+      "source": "T",
+      "start": 5450,
+      "end": 5467,
+      "tokens": 318,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 139,
+      "page_lines": [
+        16,
+        33
+      ],
+      "normalized_sha256": "7553a861dc187cc3d96417baccfa8f9dcdcfd829f2aa3c9c51ee9ef66d884448"
+    },
+    {
+      "source": "T",
+      "start": 5479,
+      "end": 5500,
+      "tokens": 388,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 140,
+      "page_lines": [
+        4,
+        25
+      ],
+      "normalized_sha256": "dc6989de11d02379658c6d5a2b0007b6c9c493ec2d1614a1ff685065686b426c"
+    },
+    {
+      "source": "T",
+      "start": 6673,
+      "end": 6692,
+      "tokens": 348,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 169,
+      "page_lines": [
+        7,
+        26
+      ],
+      "normalized_sha256": "60b80972d883235bed036d50e5a634291856d2eb43e1aca2d2138d439aadf3c0"
+    },
+    {
+      "source": "T",
+      "start": 7516,
+      "end": 7532,
+      "tokens": 298,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 189,
+      "page_lines": [
+        11,
+        27
+      ],
+      "normalized_sha256": "efdf68f8459991ffe2971127836d1f2b9ce1433399f459d55fd5386a9f556693"
+    },
+    {
+      "source": "T",
+      "start": 8707,
+      "end": 8722,
+      "tokens": 283,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 218,
+      "page_lines": [
+        8,
+        23
+      ],
+      "normalized_sha256": "401b3e015745dc31068951a81b4ce11cdc64dd199a24a395a28b25eda7306b83"
+    },
+    {
+      "source": "T",
+      "start": 8955,
+      "end": 8969,
+      "tokens": 273,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 224,
+      "page_lines": [
+        13,
+        27
+      ],
+      "normalized_sha256": "e5a392218b2eabdac2ed25c84c858ab07c3e884e648aca15ae0c590cb1166c85"
+    },
+    {
+      "source": "T",
+      "start": 9241,
+      "end": 9260,
+      "tokens": 365,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 231,
+      "page_lines": [
+        8,
+        27
+      ],
+      "normalized_sha256": "992fe7c022e33394fd57be631092d02a185c1b5db2359b5f4fea4147c8e1c592"
+    },
+    {
+      "source": "T",
+      "start": 9700,
+      "end": 9715,
+      "tokens": 275,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 242,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "0fbb2820baab9113ee60042d1e6681cd6b17bcfaa49b631da5520aa851663dea"
+    },
+    {
+      "source": "T",
+      "start": 9961,
+      "end": 9978,
+      "tokens": 288,
+      "reason": "Find both counterexamples to collapsed distinctions, get the case against a universal analytic ideal and its counterarguments, and recover what the concluding program demands.",
+      "pdf_page": 249,
+      "page_lines": [
+        1,
+        18
+      ],
+      "normalized_sha256": "c22e5923e072b20511b187074d3a1846061b3929207cc671bca2260a0f5aba71"
+    },
+    {
+      "source": "T",
+      "start": 5501,
+      "end": 5517,
+      "tokens": 305,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 140,
+      "page_lines": [
+        26,
+        42
+      ],
+      "normalized_sha256": "5fef17a74c3bcd1a67dff76ef7bae71ee0b9c1d0c6c319247d197def524e53bb"
+    },
+    {
+      "source": "T",
+      "start": 5518,
+      "end": 5537,
+      "tokens": 333,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 141,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "285d5a3f4e1b789645b9b3135eee9b8a3e7f239d8e6b51c3dfa4acc7774e25cf"
+    },
+    {
+      "source": "T",
+      "start": 7533,
+      "end": 7550,
+      "tokens": 319,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 189,
+      "page_lines": [
+        28,
+        45
+      ],
+      "normalized_sha256": "e8e3e00fdc7bb01b6669c8baec3bdf19f2466eaaa9c1d3c54bbe17ce2ea62134"
+    },
+    {
+      "source": "T",
+      "start": 9109,
+      "end": 9125,
+      "tokens": 280,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 228,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "edbe05b7916c26c8964e19ed4a3345580e18ffc3f4c43612d6445cc468bdbe94"
+    },
+    {
+      "source": "T",
+      "start": 9323,
+      "end": 9341,
+      "tokens": 93,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 233,
+      "page_lines": [
+        7,
+        25
+      ],
+      "normalized_sha256": "ab7c8c4590469a3036dfef54dad0591f8fd6835f670e24a163590ae84683dab4"
+    },
+    {
+      "source": "T",
+      "start": 9538,
+      "end": 9556,
+      "tokens": 340,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 238,
+      "page_lines": [
+        6,
+        24
+      ],
+      "normalized_sha256": "4917ef8aaabc03f467ab86d7c6282d79a3a2c12d56aaf91662c74a822714a97a"
+    },
+    {
+      "source": "T",
+      "start": 10013,
+      "end": 10033,
+      "tokens": 385,
+      "reason": "Check whether analytic yet tentative status is only conceded in appearance, the treatment of induction and intuition, and what a history of standards can establish.",
+      "pdf_page": 250,
+      "page_lines": [
+        10,
+        30
+      ],
+      "normalized_sha256": "c1d75b70a504553953a51e53131cac8c6a2fbbef031e06e381f68216a5604c25"
+    },
+    {
+      "source": "T",
+      "start": 5538,
+      "end": 5551,
+      "tokens": 247,
+      "reason": "Resolve the cross-classification caveat and check which responses to the demand for entailment Toulmin rejects.",
+      "pdf_page": 141,
+      "page_lines": [
+        21,
+        34
+      ],
+      "normalized_sha256": "33df2827887e507539fac8565a0ad938402a8c5101188e7104d5c02cf84eb379"
+    },
+    {
+      "source": "T",
+      "start": 8748,
+      "end": 8766,
+      "tokens": 340,
+      "reason": "Resolve the cross-classification caveat and check which responses to the demand for entailment Toulmin rejects.",
+      "pdf_page": 219,
+      "page_lines": [
+        10,
+        28
+      ],
+      "normalized_sha256": "2e4dbf9e8861a628572c27b555266b8b8dcced090b5eca48d4091aa2a7c47e93"
+    },
+    {
+      "source": "T",
+      "start": 9030,
+      "end": 9049,
+      "tokens": 328,
+      "reason": "Resolve the cross-classification caveat and check which responses to the demand for entailment Toulmin rejects.",
+      "pdf_page": 226,
+      "page_lines": [
+        4,
+        23
+      ],
+      "normalized_sha256": "1a4178b3eb099d2a28d6c1af42c8987d2852222368d6502998005d36c800993d"
+    },
+    {
+      "source": "T",
+      "start": 9196,
+      "end": 9212,
+      "tokens": 307,
+      "reason": "Resolve the cross-classification caveat and check which responses to the demand for entailment Toulmin rejects.",
+      "pdf_page": 230,
+      "page_lines": [
+        5,
+        21
+      ],
+      "normalized_sha256": "69dc59e9259b893b775910b402289ab1e7480d7c442c6b248dfd2f51830705de"
+    },
+    {
+      "source": "T",
+      "start": 9508,
+      "end": 9526,
+      "tokens": 331,
+      "reason": "Resolve the cross-classification caveat and check which responses to the demand for entailment Toulmin rejects.",
+      "pdf_page": 237,
+      "page_lines": [
+        18,
+        36
+      ],
+      "normalized_sha256": "1fa8ad1a057bed6b6561462f3d0a7ebf577eed0825103e3bb091988fca5d5a09"
+    },
+    {
+      "source": "T",
+      "start": 10046,
+      "end": 10059,
+      "tokens": 264,
+      "reason": "Resolve the cross-classification caveat and check which responses to the demand for entailment Toulmin rejects.",
+      "pdf_page": 251,
+      "page_lines": [
+        1,
+        14
+      ],
+      "normalized_sha256": "df67d9e4d85387d8c839cbd057547535404164bf4673a2654ede4c2a95779c54"
+    },
+    {
+      "source": "T",
+      "start": 5565,
+      "end": 5599,
+      "tokens": 628,
+      "reason": "Determine why adding the assurance of no further evidence, or changing what the qualifier modifies, does not remove the tentative nature of the claim.",
+      "pdf_page": 142,
+      "page_lines": [
+        6,
+        40
+      ],
+      "normalized_sha256": "35bd336e48aedca8b59a910b9a30301182d9088057f551bccce160d2eba1ddc8"
+    },
+    {
+      "source": "T",
+      "start": 5611,
+      "end": 5625,
+      "tokens": 260,
+      "reason": "Determine why adding the assurance of no further evidence, or changing what the qualifier modifies, does not remove the tentative nature of the claim.",
+      "pdf_page": 143,
+      "page_lines": [
+        10,
+        24
+      ],
+      "normalized_sha256": "99a1ad9182c4db1731e949e0ae86437848e5a1098bb5a378e06d5c2560bc9a52"
+    }
+  ]
+}

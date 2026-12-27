@@ -16,6 +16,8 @@ The supplied article has damaged line endings and spurious tables from conversio
 
 **Property.** The word can denote an object or the aggregate of legal relations concerning it. Moving from “this is my property” to “I can prevent this use” skips the relation's content, counterpart, exceptions, and source. Hohfeld criticizes the physical picture behind the corporeal/incorporeal distinction: an interest concerning a physical object is still a legal relation. This analytical criticism does not abolish the doctrinal categories or prove every property interest identical.
 
+**Two interests in the same ground (pp. 23–24).** The holder of a fee simple and the holder of a right of way can both be concerned with the same physical land. Both interests consist of legal relations. The contrast concerns their extent. Calling one interest corporeal because the land can be touched and the other incorporeal because passage cannot be held in the hand changes the subject of comparison halfway through.
+
 **Transfer.** Moving a watch is distinguishable from extinguishing one person's legal positions and creating corresponding positions in another. A transfer may involve changes in claims, privileges, powers, and immunities on different conditions. Physical delivery may be necessary, sufficient, evidential, or irrelevant depending on the rule; the object does not carry a universal legal bundle by itself.
 
 **Trust and forum.** The article begins with rival accounts of equitable interests, including Coke's description of the use at Co. Litt. 272b. A lack of a common-law remedy is not a demonstration that equity creates no legal relations. Identify trustee, beneficiary, third party, forum, and the particular relation rather than deciding the whole dispute with “equity acts in personam.” Hohfeld announces further analysis; this 1913 installment does not supply the complete later treatment of in rem and in personam relations.
@@ -33,6 +35,8 @@ The supplied article has damaged line endings and spurious tables from conversio
 **The document across time.** In Hohfeld's January-contract example, the instrument's creation and delivery in January are operative circumstances. Inspection of the paper in later litigation is evidence of those earlier circumstances. Its present existence does not establish unchanged wording, timely delivery, authority, or legal effectiveness. The same object can have different functions at different times.
 
 **Generic pleaded facts / particular historical facts.** A pleading may allege a transaction in a general form permitted by procedural rules. Real events have particular participants, dates, and conditions. Do not infer that every evidential detail must be pleaded, or that a sufficient pleading proves its operative allegations. Hohfeld's analytical distinction is not a substitute for the forum's pleading rules.
+
+The direction of the inference matters (p. 27). Several different sets of actual events might each satisfy a permissible general allegation. Once one such set is established, its events can themselves do the constitutive work. Describing them as mere evidence of another, supposedly more real transaction behind the allegation confuses a general way of pleading with a second historical event. A fact can be specific and still be operative.
 
 **Which fact changed the relation?** On the assault example (p. 26), an attack can give the person attacked a privilege of self-defense. Compare that change with the pleading example on the same page. A complaint about injury by a dog may omit which particular dog was involved even though only a particular animal could have caused the injury. The first question concerns a change in legal position. The second concerns how precisely the facts behind a claim must be alleged.
 
@@ -73,6 +77,10 @@ A privilege concerns the holder's conduct relative to another person's claim. It
 
 **Permission and protection travel separately.** A permission-giving act may also create contractual claims or powers, but that requires its own basis. Do not make the reverse mistake of assuming that a legal privilege can never accompany protection against interference.
 
+**The misleading suggestion of special favor (pp. 39–40).** A privilege may arise under a rule applicable to anyone in the specified circumstances. The conditions that make a communication privileged in a defamation problem can be absent, or a fact such as malice can defeat a conditional privilege. In the example of testimony, the critical question is which matter the witness has no duty to disclose. Neither illustration requires an individually conferred favor.
+
+A reported use of the word can point elsewhere. In *Humphrey v. Pegues*, quoted in note 49, a perpetual immunity from taxation figures as a valuable privilege. There the inquiry concerns a taxing authority’s capacity to alter a position. Reading the term as a mere liberty of the taxpayer would obscure the issue.
+
 #### Powers and liabilities — pp. 44–55
 
 A power is a position under which legally significant facts within a person's volitional control can produce a change in legal relations. Identify the starting relation, authorized actor, operative act, conditions, resulting relation, and persons subjected to the change. A change occurring by death or another non-volitional event need not be an exercise of power by the person affected.
@@ -94,6 +102,8 @@ An immunity concerns a specified person's lack of legal power over a specified r
 **Phoenix Insurance and Morgan.** The tax-exemption discussions raise two questions: whether the grant creates an immunity from a taxing power, and whether that immunity transfers with the property or franchise. The conceptual classification alone does not resolve alienability. Hohfeld also records contrary treatment where the governing grant attached the benefit to the property. Preserve the terms and beneficiary of the particular exemption.
 
 **Immunity / claim against interference.** A decision-maker may owe a duty not to exercise a power while retaining that power, or may lack the power altogether. These produce different consequences for an attempted act. A claim that an act is void requires a basis for disability or invalid exercise, not merely evidence of breach.
+
+**What an exemption leaves open (p. 58).** In the passage from *Skelton v. Skelton*, Finch distinguishes a tenant’s bare protection from an action at law for waste from an interest in the trees themselves. For the former, restraint by injunction remains a possibility in the quoted reasoning. Insulation from one means of enforcement can leave another available. The passage supplies a precise limit on the inference from the absence of one action to freedom to do the act.
 
 #### Lowest common denominators — pp. 58–59
 

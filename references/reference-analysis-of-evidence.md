@@ -30,6 +30,8 @@ The exercises expose the distance between a plausible account and justified proo
 
 **Testimonial credibility:** **veracity** concerns conformity to the witness's beliefs; **objectivity** concerns forming those beliefs from evidence rather than wishes or expectations; **observational sensitivity** concerns the quality and conditions of perception. A sincere witness may be mistaken. Poor lighting challenges sensitivity, not necessarily honesty. Ancillary evidence about recall, bias, opportunity, conditions, and prior statements must be connected to the appropriate attribute and occasion.
 
+**Two ways to lack first-hand knowledge (p. 66).** P may repeat what Q heard from R. The route of transmission matters for locating the original observer and assessing each relay. Its value as an investigative lead can survive uncertainty about trial use. Or P observed C and D and concluded E. Recovering the observations then exposes a piece of reasoning the decision-maker can assess independently. Searching for another reporter would miss the problem in this second account.
+
 **Tangible evidence:** examine authenticity, continuity of custody or provenance, accuracy and sensitivity of the recording process, and whether a representation has been mistaken for what it represents. Competence to testify and credibility are separate. Hearsay may be useful as an investigative lead even if its trial use would face a legal restriction; preserve that distinction.
 
 ### 3. Principles of Proof — pp. 78–111
@@ -53,6 +55,8 @@ The **Rationalist Tradition** makes factual accuracy, reasoned inference, and ju
 **Catenate inference:** a chain E* → E → F → a material proposition introduces a possible uncertainty at each step. Show the missing link that matters; avoid adding nodes merely to make a diagram look rigorous. Multiple independent sufficient arguments differ from a single conjunction or chain. Their aggregate force cannot be read from the number of arrows.
 
 **Generalizations:** these license the inferential links and are commonly qualified. The authors themselves differ on whether every inference requires a generalization: Anderson and Schum favor “all”; Twining uses the more cautious “certainly most.” The advisor requires consequential inferred transitions to be made assessable without claiming this philosophical disagreement is settled.
+
+**When an explanation can become a rival (p. 99).** The early investigation uses abduction to generate alternatives, including the work of testing the nine-mile walk hypothesis from chapter 1. Evidence obtained while those possibilities are still open can support an affirmative rival. With a substantially fixed trial record, a lawyer can still offer an alternative explanation of an adverse item and expose the weakness of the proposed inference. Its availability as an explanation leaves open whether the facts needed to establish the alternative were ever found.
 
 ### 4. Methods of Analysis — pp. 112–122
 
@@ -80,6 +84,8 @@ The seven-step protocol provides a revisable discipline, not a one-pass algorith
 
 An outline organizes the case by issues and subissues. A chronology orders events. A narrative gives an intelligible account. A theory of the case connects the legal position to a supported factual account; a theme emphasizes a persuasive idea. These artifacts can inform each other without becoming interchangeable.
 
+Time, purpose, material and role fix the standpoint together. Even at the same date an organizer, an evaluator and an advocate have different uses for a chart. With the record fixed, the historian reconstructs implied links as well as reported propositions. Premature ordering can hide possible hypotheses. In preparing a pleading, the lawyer identifies the ultimate facts required under each provisional theory, the evidence already available for each and the specific sources from which further support could reasonably be expected. The disputed issues help decide where the cost of a more elaborate chart will pay off (pp. 115, 130, 151).
+
 **Use:** start with an issue outline, build a chronology only when timing matters, and chart a disputed causal or evidential segment. Revise presentation for pleading, investigation, or trial preparation while preserving the distinction between assumed and proved facts. A theme must not smuggle an allegation into the evidential record.
 
 ### 7. Analyzing the Decided Case: Anatomy of a Cause Célèbre — pp. 159–223
@@ -88,11 +94,15 @@ The Bywaters and Thompson materials permit reconstruction of evidence, alternati
 
 **Operation preserved:** distinguish a statement's content from the inference it supports; place letters and testimony in temporal context; compare alternative readings; identify the additional bridge from fantasy, hostility, or relationship to participation in the charged act. The module does not supply a fresh verdict on the complete historical case or reproduce the extensive exhibits.
 
+The chapter's questions separate three arguments easily run together. Would earlier attempts by poison or glass have to be proved for the murder charge? Would their proof suffice? To which particular proposition about the later attack might they nevertheless be relevant? The defense chart isolates premeditation of that attack. A further exercise constructs accounts of Edith’s character favorable to each side from the same material, then asks whether the letters show a change in the relationship. Dating that change matters to any generalization which presupposes a stable relationship. These are tests proposed or raised by the record, not findings on guilt (pp. 220–222).
+
 ### 8. Evaluating Evidence — pp. 224–245
 
 Evaluation depends on the decision at issue. Investigation, advice, admissibility, determination as a matter of law, verdict, and appellate review have different questions and standards. An advocate deciding whether to investigate a lead need not already possess evidence sufficient for a verdict.
 
 **Whose choice?** A client considering settlement, a lawyer deciding what to investigate, and jurors comparing stories may face the same record. The client's tolerance for risk can change the preferred bargain while the force of the evidence stays constant. A generalization the jurors might accept matters to prediction and persuasion. Its soundness remains a separate inquiry (p. 225).
+
+The simple settlement model compares the gap between the parties’ estimates of probable value with the future costs and fees of both sides combined. A gap within those combined costs can leave room for agreement despite different estimates of liability. This guide to discretion is distinct from the constraint illustrated by the version of Rule 11 reproduced in the book. A contention with evidence already behind it and one specifically identified as likely to gain support after reasonable investigation enter the certification question on different grounds (pp. 233, 235).
 
 **Use:** identify burden bearer, burden type where relevant, issue, stage, and applicable standard. Assess each material proposition and the overall conclusion under that standard. A civil or criminal label alone is insufficient where the actual question concerns admissibility or an interlocutory motion. Do not silently replace a legal standard with a personal confidence percentage.
 
@@ -105,7 +115,7 @@ The book compares four conceptions rather than prescribing a universal scoring s
 - **Conventional probability and Bayes:** distinguish prior belief, likelihood of evidence under hypotheses, and posterior belief. Evidential force involves comparing `P(E | H)` with `P(E | alternative)`, not equating either with `P(H | E)`. Combining evidence requires attention to dependence and the hypothesis actually at issue.
 - **Shafer's evidential support:** lack of support and disbelief are different; the representation permits uncommitted support. Its combination rule and quantities are not interchangeable with Bayesian probabilities.
 - **Baconian probability:** examine evidential coverage and recognized tests the favored hypothesis has survived. A large amount of confirming material can coexist with decisive questions left unanswered. Do not turn the number of unanswered questions into an invented probability.
-- **Wigmore and fuzzy weight:** qualitative judgments of inferential force can be useful when numerical assignment lacks a basis. The chapter discusses fuzzy methods, but ordinary verbal strengths are not a validated aggregate scoring algorithm.
+- **Wigmore and fuzzy weight:** qualitative judgments of inferential force can be useful when numerical assignment lacks a basis. Calling relationships strong or weak still leaves open how to combine them. A formal treatment with fuzzy methods requires further structure.
 
 **Sacco illustration, pp. 251–253:** even evidence that the fatal bullet came from a particular gun leaves the identity of the shooter to be inferred. It also raises authenticity and comparison reliability issues. The relevant likelihood comparison depends on the proposition under examination; a match statistic is not a guilt probability.
 
@@ -114,6 +124,8 @@ The book compares four conceptions rather than prescribing a universal scoring s
 ### 10. Necessary but Dangerous: Generalizations and Stories — pp. 262–288
 
 Generalizations may be case-specific, scientific, matters of general knowledge, experience-based, or synthetic-intuitive beliefs. Identify which sort is doing the work and its degree of qualification. “Common sense” can hide an untested stereotype. The apparent plausibility of a story can derive from prejudices rather than evidence.
+
+A regularly observed risk of sudden downpours in Miami and one person's experience of unfair treatment by police may both be called experience. The move from the latter to general distrust of officers requires an extrapolation whose basis may be very weak. An intuitive synthesis may have no identifiable source at all. Which jurors might hold such beliefs, what material supports them and how broadly that material warrants generalizing are different questions (p. 271).
 
 **Story-testing protocol, condensed from pp. 280–282:** articulate the full story; test internal consistency; locate contrary evidence; identify support for each material part; isolate speculation; check for irrelevant, invented, or inadmissible material; examine emotional language, implicit character judgments, and competing stories. Evaluate the strongest alternative against the same record and standards.
 
@@ -133,6 +145,8 @@ The proponent uses the inconsistency to challenge Cooper's credibility and offer
 
 The culminating exercises apply the methods to preparation and advocacy. A lawyer selects and presents evidence with a purpose while needing a serious account of the opponent's case. The strongest factual theory may still be procedurally unavailable or inadequately supported for trial.
 
+The trial book makes the plan testable. Its preliminary memorandum joins legal theory, factual account and presentation strategy. Preparing outlines for each phase can expose a missing component of the whole. At trial the same book supplies a working reference and a record of what actually happened. Marking an exhibit as identified still leaves admission to check. Notes on an answer given, as distinct from a question planned, determine what material remains available for closing (p. 318).
+
 **Use:** organize investigation around discriminating facts, compare what each witness can actually establish, and prepare for the strongest challenge to decisive links. Keep the client recommendation tied to what can be established and what remains unknown. This module preserves the method, not solutions to every exercise or a complete trial-practice manual.
 
 ## Worked Example
@@ -144,6 +158,8 @@ The case exercise contrasts intentional underreporting with disclosure to and re
 **Opponent's explanation:** receipt in Las Vegas does not establish gambling; gambling does not establish substantial loss; loss does not establish intentional false filing. Alternative uses, winnings, or limited losses challenge different links. The fact of underreporting remains distinct from knowledge and intent.
 
 **Revision:** obtain evidence about the missing transitions and the communications to the accountant. Proof of disclosure and reliance bears on knowledge or intent; it need not dispute the return's contents. A new gambling record can support one link without curing the independent gap concerning what the accountant was told. The source example teaches investigation through the chart, not a supplied verdict.
+
+**The admissibility argument changes with the missing link (pp. 303–304).** In the book’s discussion of Able, expenditure on cocaine could help explain a financial motive. Without reliable quantity and price, the inference of financial pressure loses force while the risk that jurors punish drug use or infer a general disposition to offend persists. The Las Vegas endorsement poses a related problem. Each further step to a need for money admits alternative explanations. A plausible motive theory can thus coexist with a strong objection to presenting the particular item offered to support it. The authors construct a balancing argument, leaving the ruling distinct from the analysis.
 
 ### Constructed evidence chart: an allegedly altered inspection record
 

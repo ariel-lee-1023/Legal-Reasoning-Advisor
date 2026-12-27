@@ -205,7 +205,9 @@ Source modules synthesize the material in original prose, preserving technical n
 
 A report may record a legally significant event without proving that it happened. A court may also give two grounds for a result. A successful objection to one can leave the other intact. The [27 December 2026 source review](fidelity-ledger/source-review-2026-12-27.md) traces both problems through the examples and records how the advisor distinguishes a changed factual premise from a challenge to the inference itself.
 
-The review checked selected passages in the English PDFs of all nine admitted works, including the seven originally supplied as Markdown. It preserves the limits of the Coke volumes and the 1913 Hohfeld article. The [allocation by module](fidelity-ledger/allocation-2026-12-27.md) separates the nine source references from the two procedures developed for this advisor.
+The review checked selected passages in the English PDFs of all nine admitted works, including the seven originally supplied as Markdown. It preserves the limits of the Coke volumes and the 1913 Hohfeld article. The [earlier allocation by module](fidelity-ledger/allocation-2026-12-27.md) separates the nine source references from the two procedures developed for this advisor.
+
+What if the same son inherits a warranty from his mother, but the terms of the original gift change? What if the parties agree that a ship sank, yet dispute who has to prove faulty navigation? The [second review of all nine works](fidelity-ledger/depth-review-2026-12-27.md) follows cases like these through their intermediate steps and records what each chapter contributes. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) measures the revised references.
 
 ### Maintenance and validation
 

@@ -16,6 +16,8 @@ Schemes include deductive, inductive, and defeasible forms. For a defeasible arg
 
 **Linked versus convergent support:** two linked premises work together to support one inference; convergent arguments offer separate support. If removing a premise destroys the relevance of another premise, the support may be linked. If another reason remains independently relevant, represent it as a separate route. Distinguish analytical independence from empirical independence of evidence.
 
+In the chapter’s computer example (p. 16), the assertion about architecture is offered to support the claim about an accumulator. A request for its relevance elicits the general relation between architecture and accumulator. The answer completes the original route to the conclusion. A request for another reason might instead produce a second route. In an actual exchange the response might also defend the generalization. That defense then has a different target from the original hardware claim.
+
 **Critical questions and burdens:** questions can demand support for a premise, test applicability, raise an exception, or introduce an opposing argument. Whether merely asking shifts a burden or whether the challenger must produce support depends on the kind of premise and the dialogue. Do not use a flat rule that every unanswered question refutes an argument.
 
 **Representation:** diagram only the contested portion. Give each premise and inference a short identifier, mark implicit premises, and connect an objection to its actual target. Araucaria illustrates the use of schemes and diagrams; the advisor does not require that software or claim a current integration.
@@ -27,6 +29,8 @@ An analogy starts with a comparison case and its treatment, then proposes simila
 **A deadline and a permitted delay (pp. 73–74).** A student cites a classmate granted another week because a different assignment fell due. The student faces the same clash. Before modifying the Tuesday deadline, ask whether the deadline governed that case, whether the supposed departure was genuine and legitimate, and whether a recognized exception already accounts for it. The last answer could support the request while leaving the existing rule intact. Compare scheme 57 below.
 
 **Operational comparison:** specify the proposition to be transferred; give the source case's treatment; list the shared features bearing on that treatment; identify the best material difference; then seek a comparably relevant case with the opposite result. Explain what principle makes a similarity or difference relevant. For institutional authority and faithful holding extraction, use [Duxbury](precedent-method.md); scheme fit does not establish binding force.
+
+The shop example (p. 56) gives the similarity premise degrees of force. Durability of shoes previously purchased at the same shop gives little guidance if its stock varies widely. Evidence that a proprietor systematically selects for quality could give the shared shop an explanatory role. In the paired example, an apple and a ball share a color, with no comparable reason for transferring the judgment about taste. Absence of a relevant connection and a weakly evidenced connection call for different criticisms.
 
 **Classification:** separate evidence that the object has property F from the rule or usage that licenses classification as G. A definition may itself be stipulated, biased, contextually unsuitable, or authoritatively enacted. The force of these objections differs. A clear governing statutory definition cannot be displaced merely by showing that ordinary speech uses another definition.
 
@@ -52,17 +56,23 @@ Popular opinion, commitment, inconsistency, ethotic argument, circumstantial ad 
 
 **Bias:** establish the alleged bias and explain how it bears on this assertion or method. A funded expert's interest can justify investigating reliability; it does not logically prove the opinion false. Conversely, lack of a proved motive to deceive does not establish competence or evidential adequacy.
 
+In the industrial pollution exchange (p. 156), the speaker’s claim to scientific neutrality meets evidence of a board position in an industry accused of pollution. The bias scheme questions the likelihood that the speaker assessed contrary evidence. A separate sequence in entries 44–45 (pp. 337–338) first establishes two commitments, shows how they conflict and asks whether a clarification could reconcile them. To make this a circumstantial attack on an argument, the inconsistency must also put sincerity in question and credibility must matter to the inference. The conclusion that the substantive claim is false would need another step.
+
 ### 5. Causal Argumentation Schemes — pp. 163–188
 
 Separate **cause to effect**, **effect to cause**, and **correlation to cause**. Each has a different vulnerability. A mechanism may be prevented from producing an effect; an observed effect may have several causes; a correlation may arise from confounding, coincidence, selection, or reverse direction.
 
 **Use:** state the proposed cause and effect, temporal relationship, generalization, evidence for it, and relevant interfering or alternative factors. Identify an observation that would discriminate between the favored explanation and a live alternative. A list of possible causes without a connection to the evidence is not a completed causal analysis.
 
+**Stages of inquiry (pp. 179–180).** The book follows a conjecture that a popular remedy explains a reported improvement. At the opening, the sequence of events can supply a candidate for investigation. A controlled comparison addresses whether there is an effect beyond that sequence. Identifying an active constituent and explaining how it operates would take further investigation. Evidence wanted at one stage may concern a different question from the one answered at the preceding stage. The example offers no finding about a remedy.
+
 ### 6. Schemes and Enthymemes — pp. 189–219
 
 An **enthymeme**, in the usage examined here, has an unstated premise or conclusion. Scheme matching helps generate plausible candidates, but attribution remains constrained by what the speaker said and the dialogue's commitments. Inserting a premise that makes an argument deductively valid can misrepresent a defeasible argument or repair an argument the speaker did not make.
 
 **Procedure:** retain the supplied claim; identify the missing inferential function; propose the least committal plausible premise sufficient for that function; mark it as reconstructed; check textual and contextual fit; then assess its support. If an improved alternative is stronger but unsupported as an attribution, label it a proposed repair. Avoid both hostile straw-man reconstruction and charitable invention of evidence.
+
+The students’ objection on pp. 214–215 concerns fairness to a speaker who might reject an interpolated premise. In the Araucaria example the analyst selects a scheme for identified premises and conclusion. Matching then reveals unfilled positions within that representation. Critical questions and their subquestions can uncover further possible dependencies. Each additional attribution carries its own burden, even if the completed diagram accounts for the inference cleanly.
 
 ### 7. Attack, Opposition, Rebuttal, and Refutation — pp. 220–274
 
@@ -77,6 +87,8 @@ For technical defeat and reinstatement, load [Prakken](reference-prakken-defeasi
 ### 8. The History of Schemes — pp. 275–307
 
 The historical connections extend to topics in Aristotle, Cicero, Boethius, medieval and Renaissance traditions, and modern argumentation theory. The classification proposals address different levels: the type of conclusion, a scheme's support or refutation role, and its place in discourse. These are not one exhaustive mutually exclusive ontology.
+
+Cicero’s classification in table 8.4 (p. 283) separates division into parts from division by genus and species within definition. A historical topic can point to a place to look for material, while a modern critical question examines what licenses the particular move. The two classificatory jobs need not produce a one-to-one correspondence.
 
 **Use:** keep source, function, and logical form separate when comparing taxonomies. The historical genealogy is retained as a limit on claims of novelty and universality; this module does not reproduce the full history of topics or each historical taxonomy.
 
@@ -106,27 +118,35 @@ These are focused tests, not a requirement to ask every question on every case. 
 
 **A distinctive compendium use of precedent (57):** this entry starts with a generally established rule and a legitimate case apparently violating it, then argues for recognizing or modifying an exception. It is not merely the positive similarity-transfer scheme (7). Test whether the rule really applies, whether the apparent counterexample is legitimate, and whether an existing exception already explains it. The broader legal status of that case still needs the institutional analysis in Duxbury.
 
+**Which successive step?** The causal sequence invites scrutiny of the weakest transition between events. The precedent sequence in entry 50 turns on the demand for comparable treatment between successive pairs of cases, starting with an exception. The heap example and entries 51–52 rely on the difficulty of drawing an exact boundary for a vague term. Entry 53 combines different kinds of steps with a further premise about the climate of opinion. What links one event to another, what makes two cases alike and what induces people to accept the next move are separable claims (pp. 115, 340–341).
+
 **Constitutive rules and excuse (54, 58):** an official rulebook's statement of what counts as an institutional act depends on its currency and authority. An excuse can address sanction despite admitting the act; it need not deny the act or establish its legality. Both are different from merely asking whether an established rule's conditions hold.
 
 ### 10. Refining the Classification of Schemes — pp. 347–363
 
 The compendium and the finer treatment of ad hominem reveal overlapping schemes and subschemes. Source-based arguments, applying rules to cases, and practical reasoning are useful families, but an actual paragraph may instantiate several. Assign a scheme to an inferential step, not to the whole document or a person.
 
+The technical tree and the shorter recognition aid have different uses (p. 360). Relations among subordinate schemes must be specified before a simplified classification can hide that detail. In the personal attacks above, one compressed label can hide the additional transition from evidence of inconsistency to a defect in an argument that depends on its source.
+
 ### 11. Formalizing Schemes — pp. 364–392
 
 The discussion covers defeasible modus ponens, representations such as AML and AIF, Carneades, and dialogue systems. Formalization requires more than putting premises in boxes. In particular, ordinary premises, assumptions, and exceptions can have different burdens of support in a dialogue; there is no single effect shared by all critical questions.
 
+**Expert opinion in the worked Carneades encoding (pp. 373–375).** Expertise in a domain, assertion of the proposition and inclusion of the proposition in that domain are ordinary premises. A field question can simply reopen one of these. Credibility as an expert and an evidential basis for the assertion are assumptions that stand until challenged. Untrustworthiness and disagreement with other experts enter as exceptions requiring support. Thus querying the basis of an assertion and supplying evidence that other experts disagree do different work. The distinction between credibility as an assumption and untrustworthiness as an exception matters here because the authors are specifying a particular allocation of burdens.
+
 **Advisor use:** make these roles explicit when they affect an objection. Do not claim that an informal table runs Carneades or reproduces its proof standards. A software implementation would require an explicit semantics and separate verification; the supplied OCR is not a reliable basis for transcribing executable syntax.
 
-### 12. Schemes in Computer Systems — pp. 393–414
+### 12. Schemes in Computer Systems — pp. 393–415
 
 The book surveys diagramming, natural-language analysis, interagent communication, and automated reasoning applications. These exemplify representation and support for argumentation, not evidence that contemporary language models reliably apply the schemes. Using a scheme library is a design intervention whose behavioral effect must be tested.
+
+An ArgDF user can follow an expert argument about Brazilian football and challenge a presumption through the represented scheme. The example illustrates the possibility of sharing a structure that remains open to further contributions. The concluding discussion still calls the work underdeveloped and treats representation as a condition for subsequent work on reasoning (pp. 414–415).
 
 ## Worked Example
 
 ### Source reconstruction: corporate income tax — ch. 6, pp. 199–201
 
-The book analyzes an argument for abolishing corporate income tax because it encourages waste and high prices. It reconstructs the consequences bridge and the evaluation of waste and high prices. The argument is better treated as defeasible than forced into “every measure with any bad consequence must be abolished.”
+The case for abolishing corporate income tax on the ground that it encourages waste and high prices needs two links. The tax must contribute to those consequences, and those consequences must count against the tax. The argument is better treated as defeasible than forced into “every measure with any bad consequence must be abolished.”
 
 **Test:** establish the asserted causal effects; identify benefits or competing consequences; compare feasible alternatives to abolition. A valid criticism may weaken the recommended policy without denying that a particular bad effect exists. These are illustrations of inferential roles, not this advisor's fiscal advice.
 

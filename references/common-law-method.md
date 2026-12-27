@@ -26,6 +26,20 @@ This module distills selected methodological passages across the Reports. Thirte
 
 **Boundary.** The historical rule and its applications cannot be treated as contemporary conveyancing law. Use the report to learn how text, sequence, and legal category interact; obtain applicable modern law for an actual instrument.
 
+### Understanding a deed and pleading performance — Part Two, Manser’s Case, pp. 42–44
+
+An obligation for the better assurance of land reached acts to be done by Manser and his son. The son could not read. His request to take the document to a lawyer presented a different question from a request to have it read to him. On the report’s reasoning, someone unable to read can demand a reading. Even a literate person may need the language interpreted. If requested assistance of that kind is unavailable, refusal to deliver may be justified.
+
+Some judges initially favored time for legal advice too, especially where a party could demand performance at an unpredictable moment. The earlier record in Cook and Wotton cut against that extension. The undertaking here went further still, since the obligor had taken responsibility for what a third person would do. The demand for intelligible language has particular force precisely because consultation about legal effect could not be assumed.
+
+There were independent obstacles on the record. An affirmative plea that enjoyment had been kept free of encumbrances needed to show how. A negative averment that no damage had been suffered stood differently. The pleaded release also failed to identify the lands to which it applied. Even a successful argument for an opportunity to consult counsel would have left those defects.
+
+### Equality measured against the debt — Part Two, The Case of Bankrupts, pp. 45–48
+
+Cook transferred goods to one creditor after bankruptcy and after the commission issued. The statute gave the commissioners’ authorized dispositions effect against claims derived from the debtor after bankruptcy. A proviso about good-faith transactions could exclude the penalty without validating the transfer. Identifying who escapes a sanction therefore leaves the title question open.
+
+Distribution in proportion to the debts gives equality a denominator. A joint assignment to different creditors with unequal separate debts could give the smallest creditor the same interest as the largest. The court accepted that objection in the proposed example. The actual verdict described a joint debt to the plaintiffs. The difference lay in the legal unit of the debt, even with several people on the receiving side.
+
 ### Statutes as remedies for identified defects — Part Three, Heydon's Case, pp. 78–83
 
 **The four considerations** are the common law before the enactment; the mischief and defect it did not address; the remedy Parliament selected; and the reason for that remedy. Preserve all four. Identifying an undesirable outcome is not enough: the enacted remedy and its scope remain part of the inquiry.
@@ -66,6 +80,12 @@ A smaller sum at the stipulated time and place does not supply satisfaction of t
 
 The payment here preceded the due date. The debtor nevertheless lost on the plea. Alleging a payment in general terms followed by the creditor's acceptance in full satisfaction left out the debtor's tender on those terms. The person making the payment determines the terms of tender. The report separately cites an acknowledgment of satisfaction by deed as a bar even without receipt. That is a different basis for the defense.
 
+### Addressee and decision-maker — Part Six, Jentleman’s Case, pp. 157–159
+
+A writ commanding the lord or sheriff to do justice appears to designate the judge. The power to entertain a larger demand under the writ strengthens that reading. Yet the report assigns judgment to the suitors of the court whether the plea arrives by writ or otherwise. The official to whom the writ goes must see that the court sits and account for its profits. Those responsibilities explain the address.
+
+The route of review supplies a test independent of the wording. If a writ of record constituted a new judge, one would expect the status of the proceeding and its method of correction to change. A writ of false judgment remained available in either event, in place of a writ of error. Creating a court and appointing its judges is one power. Substituting a decision-maker in an existing common-law court raises another question.
+
 ### A qualification of the artificial-reason slogan — Part Seven, Calvin's Case, pp. 166–232
 
 **Natural allegiance and legal classification.** Coke's report expressly uses natural-law premises and syllogistic conclusions in determining the status of a person born in Scotland after the crowns were united under one monarch. At pp. 224–225 he connects allegiance, protection, and the classification of a natural-born subject.
@@ -86,9 +106,15 @@ The payment here preceded the due date. The debtor nevertheless lost on the plea
 
 **Editorial caution.** Sheppard's introduction is a guide to issues, not a substitute for the report. For example, the report itself must control any precise statement about the distribution of fines. A headnote's broad description cannot establish which clause authorized imprisonment.
 
+### What the interference took away — Part Nine, William Aldred’s Case, pp. 310–313
+
+The report recalls Wray’s distinction between an attractive prospect and the light and air required to occupy a house. If obstructing wholesome air could support the action, corrupting the air supplied a stronger case. A useful lime kiln offered a comparison. Its utility did not answer the objection that smoke made a neighboring home uninhabitable.
+
+The record matters to the strength of the analogy. The declaration connected the pigsty to odors entering the rooms, danger in remaining there and a loss of use of much of the house. The verdict found the matter alleged. The example about the view marks an outer limit on what the reasoning protects. A general maxim about using one’s property responsibly would not identify that limit by itself.
+
 ### Legal personality and public works — Part Ten
 
-**Sutton's Hospital, pp. 347–378.** Coke discusses the corporation as a body existing in legal consideration and investigates the constitution and effects of the incorporation. The absence of a natural body does not make the legal relations unreal. This connects with Hohfeld's warning against confusing physical and legal quantities. Retained here as a methodological comparison, not as an exhaustive incorporation test.
+**Sutton's Hospital, pp. 347–378.** The corporation has a body in legal contemplation. The inquiry concerns how it was constituted and what follows from incorporation. The absence of a natural body does not make the legal relations unreal. This connects with Hohfeld's warning against confusing physical and legal quantities. Retained here as a methodological comparison, not as an exhaustive incorporation test.
 
 **Case of the Isle of Ely, pp. 378–384.** A commission concerning sewers does not automatically authorize a newly proposed river. The relevant considerations include the wording of the commission, omissions relative to earlier enactments, the enduring grant of authority, and a separate procedure for investigating harm and obtaining permission. Utility and legal competence must both be addressed.
 
@@ -116,9 +142,15 @@ A further ground concerns buyers. A sole seller can set the price. This predicti
 
 **Deliberation before novelty.** Coke requests time to consult other judges before answering a consequential question without examined authority. The useful professional behavior is to identify and investigate the missing premise. For an advisor, this means targeted verification with a provisional conclusion, not ritual refusal or an unnecessary demand for permission.
 
-### Remaining report Parts and selection limits
+### Testing what an apparent precedent decided — Part Thirteen, pp. 501–503, 506–507, 517–520
 
-Parts Two, Six, Nine, and Thirteen are represented in the volume's structure but are not separately reconstructed in depth here. Their detailed bankruptcy, jurisdiction, nuisance, criminal, corporate-office, and tithes doctrines are outside this selected methodological treatment. Other reports within the Parts used above are likewise not silently included. The maintainer's coverage ledger records the retained report units and exclusions; runtime answers should not cite an unexamined report as if it had been distilled.
+In *Prohibitions* the reported objection to a council’s exercise of power included the absence of review. An executor’s supposed lack of a common-law remedy was itself contested. The other executor’s refusal to join did not exhaust the possibilities if summons and severance were available. The argument for another forum depended in part on an account of the remedies in the first.
+
+In *De Modo Decimandi*, a claim for tithes met a plea of an established alternative mode of payment. Bennet’s argument treated the plea as accessory to the underlying cause, and thus within the same jurisdiction. The Archbishop separately questioned whether jurors could impartially try a custom in which they might have a similar interest.
+
+The opposing precedents for returning matters to the ecclesiastical forum seemed especially weighty because consultations followed deliberation. Coke answered by asking what each record required. One joined different claimants with separate interests, another left the payee uncertain, and a third concerned entitlement between church officers without a dispute over the asserted custom. Each could justify a consultation without deciding who should try the contested prescription. The King’s closing observations about the High Commission and the absence of an appeal address a further institutional question.
+
+The selection uses a report or a preface from each of the thirteen Parts. It leaves the other reports, their full procedural histories, and the later volumes outside this account. In particular, a reported objection in the jurisdictional debates needs its speaker and response before it can bear the weight of a holding.
 
 ## Worked Example
 

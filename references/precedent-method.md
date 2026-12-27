@@ -4,7 +4,7 @@
 
 ## Mental Model (read first)
 
-A precedent matters because an earlier decision was made, not solely because its reasoning seems correct today. Its authority can affect a later decision while leaving room for interpretation, distinction, and authorized correction. Duxbury analyzes several explanations of that authority without adopting a theory that explains it all. His philosophical account of defeasibility is not a jurisdiction-specific license to disregard superior courts.
+A precedent matters because an earlier decision was made, not solely because its reasoning seems correct today. Its authority can affect a later decision while leaving room for interpretation, distinction, and authorized correction. Several considerations can contribute to that authority without any one of them explaining the whole. Defeasibility in this philosophical sense leaves the duties of lower courts to the relevant jurisdiction.
 
 Locations below use the book's printed pagination and chapter titles; the converter's estimate of 315 pages is not bibliographic pagination. Duxbury discusses other theorists critically. Attribution to Duxbury means his account or assessment of their views, not unqualified endorsement. The book's cases and judicial arrangements are historical illustrations, not verified contemporary case status.
 
@@ -20,6 +20,8 @@ Locations below use the book's printed pagination and chapter titles; the conver
 
 **Unintended and undiscovered precedents.** A decision may become a precedent without its maker intending it. A precedent can also apply before the present actor knows of it. Intention to set a precedent and advance knowledge are not universal conditions of precedential status. They can matter to reliance and fair notice, which require separate analysis.
 
+**Unreported, undiscovered or merely imagined?** A hypothetical can make the rationale of a decision vivid. Its persuasive force does not give it the additional weight of a decision actually made. Even an excellent reason to think a similar dispute must have arisen somewhere leaves the advocate with the work of locating an actual disposition. The converse matters. A decision can have been impossible for an affected person to find in advance and still be invoked once recovered. Its availability for planning and its force in later adjudication are different questions (pp. 3–5).
+
 **Forward-looking decisions.** Awareness that today's decision may guide future ones can influence judgment. It does not follow that every decision-maker has a general obligation to resolve tomorrow's cases too. Explore the possible reach of a proposed ruling without presenting predicted future uses as part of the existing holding.
 
 **Classical positivism and precedent.** A sanction-backed-command model does not adequately explain the distinctive authority of a prior judicial decision. From the absence of a sanction for every departure, it does not follow that precedent has no legal force. Equally, describing precedent as binding does not explain how it binds.
@@ -31,6 +33,8 @@ Locations below use the book's printed pagination and chapter titles; the conver
 **Common law before stare decisis.** A system reasoning through professional learning and past materials differs from a developed doctrine of binding precedent. Medieval and early modern practices cannot simply be assigned a modern hierarchy of holdings. The existence of case law is not sufficient evidence for the later doctrine.
 
 **Records, reports, abridgements, and citation.** More accessible and identifiable reports make individual decisions easier to use as authority. Changes in reporting, reference practices, and judicial organization help explain doctrinal development; they do not reduce it to a single date or technological cause. A report's availability and reliability are practical conditions for accurate use.
+
+**Why an accurate quotation might mislead (pp. 31–34).** A plea roll might leave uncertain whether a proposition had been argued at all. An early reporter might have preserved an observation precisely because it departed from shared professional learning. Recovering a judge’s words in that setting could give especially poor evidence of a general professional consensus. Even the later turn toward reported cases as the best evidence of law left room for an independent judgment of error. Hale’s attachment to standing by decisions and Vaughan’s insistence on the obligation to avoid repeating a wrong can coexist in that history without implying a settled rule of individual binding force.
 
 **The ambiguous role of classical legal positivism.** Hobbes, Bentham, and Austin seek accounts of judicial authority within broader theories of law. These are attempts to explain or criticize the practice, not a sufficient causal explanation of why it emerged. Distinguish historical formation from philosophical justification.
 
@@ -52,11 +56,15 @@ Do not collapse these. A well-reasoned case can be useful without controlling; a
 
 **Reason for the decision / all the court's reasoning.** Not every explanatory passage forms part of a ratio. Link candidate propositions to the issues, material facts, reasoning, and disposition. Necessity is a diagnostic question, not a universal algorithm for producing one canonical rule.
 
-**The complexity of case law.** Duxbury identifies several difficulties: ratio and dicta blur; some cases yield no identifiable common ratio; others support multiple rationes; judicial treatment may change the understood ratio; the level of generality is contestable; and a court's expression of its principle need not settle its ultimate precedential reach. Preserve competing candidates where they matter. Do not invent indeterminacy when the text and treatment are clear.
+**The complexity of case law.** Ratio and dicta can blur. Some cases yield no identifiable common ratio, while others support several rationes. Later judicial treatment may change the understood ratio. The level of generality is contestable, and a court's expression of its principle need not settle its ultimate precedential reach. Preserve competing candidates where they matter. Do not invent indeterminacy when the text and treatment are clear.
 
 **Independent sufficient grounds.** If either of two grounds supports the result, deleting either alone leaves the other. A mechanical necessity test would classify both as dicta, although a system may treat both as authoritative. Record the grounds and the applicable treatment rule instead of using formal logic to erase them.
 
 **Fragmented decisions.** Agreement in the disposition does not establish agreement on a proposition. Conversely, a judge dissenting from the disposition can agree on a particular issue. Map judges to issue-specific propositions and reasons before aggregating. Whether that agreement yields binding authority depends on the jurisdiction's approach; there is no universal narrowest-opinion shortcut.
+
+**The crossing majorities in Central Asbestos v. Dodd (pp. 71–72).** The claimant prevailed three to two on time. Reid and Morris made discovery of a worthwhile cause of action material. Salmon and Simon instead looked to knowledge of the facts of negligence and placed that knowledge too early for the claimant. Pearson agreed with the latter pair about the legal question but placed the relevant factual discovery late enough for the claimant to win.
+
+The distinction became decisive in *Harper*. Knowledge of the facts came before the relevant period, discovery of the cause of action within it. Counting votes on the legal proposition led the first judge to refuse leave. The Court of Appeal reversed. The legal proposition supported by three judges in *Dodd* had carried two of them to the losing disposition. The two other members of the winning majority could not supply an agreed rule for three. The later court found no discernible common ratio. The tally on each issue was available throughout. What failed was the attempt to treat one tally as the ground of the other.
 
 **Weighty dicta.** Deliberate treatment by an authoritative court can matter greatly even when not needed to dispose of the case. Duxbury's discussion of Hedley Byrne and its reception illustrates the weakness of automatically discarding carefully considered propositions because of the disposition. Persuasive importance and technical ratio status must be kept distinct.
 
@@ -98,6 +106,10 @@ Do not collapse these. A well-reasoned case can be useful without controlling; a
 
 **Limited correction.** Error, injustice, changing conditions, reliance, and costs of transition can bear on reconsideration where the institution permits it. If judges could replace precedent whenever their balance of reasons favored doing so, the constraint would disappear. The quality of an objection and the authority to act on it are independent questions.
 
+**Two cases of disagreeing with a prior construction (pp. 119–122).** Suppose the statute permits readings A through D. In P1 the earlier court took A. A later preference for B could justify deciding an open question that way. As a reason to displace P1 it would license the same maneuver tomorrow for C and again for D. The precedent supplies a rebuttable reason to leave A in place.
+
+In P2 the earlier court took E, outside the permissible set. A court with power to correct the departure now has a presumptive reason to do so, subject to reasons for preserving E despite the error. The aim in both situations can be to constrain arbitrary choice. The central dispute has moved to whether the original reading was available at all. This example assumes the boundaries of the set for purposes of the argument.
+
 **Self-binding and self-liberation.** The House of Lords' earlier self-binding and the 1966 Practice Statement mark changes in institutional practice. The statement's visibility helps explain how it established a durable public commitment to qualified departure. This is historical analysis, not a statement of every court's present rules.
 
 **What power does a practice direction establish?** The acceptance of the 1966 Statement by the House and the profession calls for explanation even on the premise that its announcement was extra-judicial. Cross's appeal to a court's power over its own practice raises a further problem. The Court of Appeal could direct litigation procedure, yet Denning's attempt to secure general freedom from its own decisions failed. Before transferring an explanation between courts, distinguish control of procedure from authority to change the force of precedent (pp. 131–132).
@@ -116,7 +128,9 @@ Do not collapse these. A well-reasoned case can be useful without controlling; a
 | Reliance and expectations | Who actually relied, on what, and with what detriment | Reliance cannot be assumed for every old case or every litigant |
 | Constraint and institutional continuity | How precedent disciplines individual choice | The same practice may protect inertia or conceal unexamined assumptions |
 
-**Pastness as a reason.** Duxbury considers arguments that precedents ought to be followed because they are precedents, including historical continuity. That distinctive feature cannot be fully replaced by saying the earlier reasoning is good. Yet the mere fact of an earlier decision does not automatically justify obedience regardless of source, setting, or consequences.
+The value of a prediction depends on what an actor could do with it. Regular voluntary dealings may be organized in advance on advice about likely legal consequences. A further reason to maintain the rule can arise once people have committed themselves on that basis. In *Ross Smith*, Reid treated such reliance as potentially compelling against departure while doubting that anyone had actually arranged affairs in dependence on the earlier ruling. The strength of the reason in principle does not answer whether it exists in the case (p. 119 n. 25, pp. 160–162).
+
+**Pastness as a reason.** One argument for following a precedent precisely because it is a precedent appeals to historical continuity. That distinctive feature cannot be fully replaced by saying the earlier reasoning is good. Yet the mere fact of an earlier decision does not automatically justify obedience regardless of source, setting, or consequences.
 
 **Formal justice: treat like cases alike.** The principle can support consistent treatment without generating a doctrine of stare decisis. A system may achieve equality without following individual prior decisions. Similarity also depends on a defended account of relevant differences; the slogan cannot choose those differences by itself.
 

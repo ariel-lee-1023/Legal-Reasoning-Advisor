@@ -14,6 +14,8 @@ The familiar layout is only part of this book. Toulmin also investigates how sta
 
 **Phases of an argument.** Consider possible answers, test their admissibility or suitability, and assess the strength of the remaining claim. Do not jump from “not ruled out” to “established.” Different fields supply different criteria for moving between these stages.
 
+A possible answer may deserve consideration long before it deserves acceptance. This distinction describes the role of a reply in an exchange. It leaves the definition of possibility open. The reply to an exclusion can likewise differ. A driver’s inability to lift a ton, a breach of the vocabulary of foxhunting and the impropriety of a father’s conduct all rule something out on very different grounds. The result of going ahead may be failure, ridicule or moral criticism without a fixed sanction (pp. 18, 28).
+
 **Force and criteria.** The force of “cannot” is to rule a possibility out; the criteria establish why it is ruled out in this field. Physical impossibility, mathematical inconsistency, and legal prohibition are not interchangeable. “The seller cannot transfer” might mean factual inability, absence of legal power, or a duty not to transfer. Identify the intended sense before assessing the modal claim; [Hohfeld](hohfeld-toolkit.md) provides the legal relations needed for this application.
 
 **Field-invariant and field-dependent features.** The role of a challenge, a warrant, or a qualification can persist across fields while the acceptable backing and standards differ. A scientific model, an enacted rule, and a statistical generalization may all serve as backing, but one cannot substitute for another merely because their arguments share a shape. Field-dependence is not a license to accept any standard an advocate prefers.
@@ -29,6 +31,8 @@ The familiar layout is only part of this book. Toulmin also investigates how sta
 **Gardening example, pp. 53–55.** A neighbor's advice for failing gentians can be criticized because the treatment failed, because the neighbor lacked relevant expertise, or because the inquiry was deficient—for example, failing to examine relevant soil conditions. These criticisms address different things. The plants' subsequent condition does not by itself establish which initial defect existed.
 
 **Probability and expectation / probability-relations and probabilification.** A formal relationship between propositions or frequencies is not automatically the whole practical meaning of a qualified assertion. Identify what information was available, which population or mechanism supports the estimate, and what conclusion that information warrants. Do not treat “probably” as an ornamental hedge added after an otherwise unconditional claim.
+
+The insurance discussion asks what would be gained by putting a probability relation between evidence about a prospective client and the expectations justified for action. A restatement of what one can reasonably expect leaves the question of rational reliance where it was. A distinct intervening entity would itself require an account of why it should guide action. The actuary’s decisions reveal what use is made of the information in a way that the intensity of an inner feeling of assent cannot (pp. 68, 80).
 
 **Two revisions, p. 169.** Fresh observations can change the forecast while leaving the warrant intact. Accumulated experience can instead discredit the way the original observations were used, even when those observations stand. Record the available grounds at the original date, then locate the revision in the data, the warrant, or both. Only once the event arrives can the forecast's accuracy be checked directly.
 
@@ -69,11 +73,17 @@ The layout does not decide who bears the procedural burden concerning each condi
 
 For Toulmin, an analytic argument's backing already includes the information presented in its conclusion. His example about Jack's sisters and their hair color depends on having checked every sister, including the one now discussed. A substantial argument goes beyond such inclusion.
 
+**Now or when observed?** Suppose the backing reports earlier observations of all the sisters. Even an exhaustive list leaves open a change of color since then. The inference about Anne now relies on persistence and carries at most a presumption in this version. Observations covering the sisters at the very time specified in the conclusion would place Anne’s case inside the backing. The change is in the proposition vouched for, even with the list of persons held fixed (pp. 117, 206).
+
 This distinction is not a synonym for legal/scientific, deductive/inductive, valid/invalid, or certain/probable. A substantial argument can be expressed in a formally valid way if an appropriate warrant is supplied; its substantive justification still requires examination. Analyticity also depends on the information involved, not just the presence of words such as “all.”
 
 #### Crucial distinctions and the perils of simplicity — pp. 125–134
 
 Keep separate: formal validity; warrant-using versus warrant-establishing; analytic versus substantial; the presence of quantifier words; and conclusive versus tentative force. These distinctions may coincide in favored textbook examples without doing so generally. A qualification can be needed because data are incomplete or temporally qualified even when an argument looks formally tidy.
+
+The cross-classification has examples on both sides (pp. 127–130). Within accepted geometrical optics the shadow calculation gives one answer. The apparatus of observation and theory supporting the procedure still makes the inference substantial. The possibility of later revising that theory leaves the present role of the calculation intact.
+
+In the Petersen quasi-syllogism the stipulated generalization about a population implicitly covers the individual, yet allows exceptions. Toulmin calls the argument analytic in this respect and the conclusion tentative. An objector proposes adding that no other relevant information is available or that this is a random member. In the example these describe the state of the information or the applicability of a population warrant. Neither supplies an additional observation about the person’s religious belief. The illustrative population premise does no work outside this argument.
 
 **Failure condition:** adding “If these facts, then exactly my conclusion” guarantees a convenient shape but provides no independent warrant. A reconstruction has helped only if its bridge is open to assessment on grounds beyond the conclusion it was built to produce.
 
@@ -81,13 +91,25 @@ Keep separate: formal validity; warrant-using versus warrant-establishing; analy
 
 Toulmin criticizes the elevation of analytic syllogisms into the universal standard for substantial reasoning. The success of a formal representation in organizing a calculation is a different issue from the fit of that calculation to the problem. A model can be internally impeccable and applied under the wrong conditions.
 
+An intelligible suggestion consistent with the known facts may still lack every reason for inclusion on a serious shortlist. The fanciful nomination of Eisenhower for a tennis team meets the consistency test without earning a place on that list (p. 157).
+
+The regatta (p. 177) isolates a different ambiguity. Stating that two entrants will race in the final gives little information for arranging a timetable. Specifying the winners of two numbered heats tells the organizer which stages must first be completed. Yet neither description names a crew on which to bet. Similarly, an inference may call for no new observation beyond the axioms and still yield a mathematical discovery. Claims about how much the conclusion adds depend on what information is being compared.
+
 **Use in this advisor:** test a formal inference for validity and test its factual and legal applicability separately. Do not reject formal logic in response to Toulmin's criticism, and do not attribute this book's claims about the limits of formal logic to MacCormick or Prakken. Their approaches are combined here at the level of complementary analytical operations, not declared philosophically identical.
 
 ### V. The Origins of Epistemological Theory — pp. 195–232
 
 Toulmin relates philosophical problems about induction, intuition, and knowledge to the overextension of analytic criteria. Judging all empirical arguments “from outside time” can collapse the distinction between a soundly grounded prediction and a guarantee against future surprise.
 
+**Three responses to a supposed gap (pp. 206–207, 212, 214–216).** Suppose knowledge demanded that the data and the warrant’s backing entail the conclusion. One response looks for additional premises that could bridge a difference in kind. A second tries to dissolve the difference, for instance by reconstructing claims about a table out of claims about possible sensations. A third accepts a skeptical result for areas where that transformation fails. Toulmin challenges the common demand. An inquiry can reach the point at which its actual warrants and data settle the relevant question without satisfying that analytic test.
+
+**A prediction and a request for grounds (pp. 218–219, 225–226).** Before an event an eyewitness report of it cannot count among the evidence for a prediction. Demanding it would import the retrospective question into the earlier inquiry. Sharpening human powers of observation would not cure this confusion. Conversely, when a proof reaches familiar operations of elementary arithmetic, another request for grounds can run out of ordinary point. An account of how someone learned arithmetic then answers a biographical question. Treating the reply as the discovery of an inner faculty mistakes the kind of question now being answered.
+
 **Use:** preserve the state of information against which an argument was assessed. If a later fact defeats an inference, identify what changed; do not pretend that the earlier argument contained that fact. Equally, prior reasonableness does not justify keeping a conclusion after its support has failed. The epistemological discussion provides this caution, not an automatic rule for deciding contested legal claims.
+
+### Conclusion — pp. 233–238
+
+A starting point for logic is to collect the arguments in use. Ray tracing in optics, presumptions subject to defeat in legal argument and axiomatic reasoning each give the investigator something different to explain. An innovation in the method of a field can change what counts as a good argument there. The inquiry therefore has a historical dimension. A detached formal scheme by itself supplies no assurance that these are the operations actually performed or accepted in that field (pp. 237–238).
 
 ## Worked Example
 

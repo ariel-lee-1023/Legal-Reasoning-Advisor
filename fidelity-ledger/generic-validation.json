@@ -25,7 +25,7 @@
     "budget_kind": "advisory",
     "references": {
       "reference-analysis-of-evidence.md": {
-        "tokens": 5474,
+        "tokens": 6632,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -35,7 +35,7 @@
         "budget": 8496
       },
       "reference-argumentation-schemes.md": {
-        "tokens": 5517,
+        "tokens": 6799,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -45,7 +45,7 @@
         "budget": 11307
       },
       "reference-coke-institutes.md": {
-        "tokens": 4648,
+        "tokens": 6249,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -55,7 +55,7 @@
         "budget": 8708
       },
       "reference-maccormick-rhetoric.md": {
-        "tokens": 4881,
+        "tokens": 6371,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -65,7 +65,7 @@
         "budget": 8708
       },
       "reference-prakken-defeasible-argument.md": {
-        "tokens": 4815,
+        "tokens": 6580,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -75,7 +75,7 @@
         "budget": 10986
       },
       "reference-toulmin-uses-of-argument.md": {
-        "tokens": 3875,
+        "tokens": 5131,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
