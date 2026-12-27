@@ -8,8 +8,6 @@
   "generic_profile": {
     "errors": [],
     "warnings": [
-      "CHANGELOG.md \u2014 unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
-      "NOTICE.md \u2014 unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
       "references/common-law-method.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/hohfeld-toolkit.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/move-taxonomy.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
@@ -20,53 +18,74 @@
       "skill_root": ".",
       "discovery_entry": ".agents/skills/legal-reasoning-advisor",
       "layout": "published-repo",
-      "master_body_tokens": 4251,
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "master_body_tokens": 4449,
       "master_budget": 4800,
       "master_capabilities": 9,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
       "references": {
         "reference-analysis-of-evidence.md": {
-          "tokens": 5160,
+          "tokens": 5150,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 12,
           "budget": 8496
         },
         "reference-argumentation-schemes.md": {
-          "tokens": 5281,
+          "tokens": 5283,
+          "guideline": 19500,
           "cap": 19500,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "technical",
           "sections": 12,
           "budget": 11307
         },
         "reference-coke-institutes.md": {
-          "tokens": 4323,
+          "tokens": 4319,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 13,
           "budget": 8708
         },
         "reference-maccormick-rhetoric.md": {
-          "tokens": 4622,
+          "tokens": 4612,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 13,
           "budget": 8708
         },
         "reference-prakken-defeasible-argument.md": {
-          "tokens": 4590,
+          "tokens": 4561,
+          "guideline": 19500,
           "cap": 19500,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "technical",
           "sections": 11,
           "budget": 10986
         },
         "reference-toulmin-uses-of-argument.md": {
-          "tokens": 3741,
+          "tokens": 3734,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 5,
@@ -78,77 +97,97 @@
   },
   "compatibility_note": "The generic profile recognizes only reference-* names as books. Its existing-name warnings and book count are retained; the nine-source measurements below are authoritative for this rebuild.",
   "facts": {
-    "master_body_tokens": 4251,
+    "master_body_tokens": 4449,
     "master_budget": 5025,
     "master_capabilities": 9,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
     "references": {
       "hohfeld-toolkit.md": {
         "tokens": 4093,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 3,
         "budget": 5898
       },
       "reference-coke-institutes.md": {
-        "tokens": 4323,
+        "tokens": 4319,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 13,
         "budget": 8708
       },
       "common-law-method.md": {
-        "tokens": 4410,
+        "tokens": 4405,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 13,
         "budget": 8708
       },
       "precedent-method.md": {
-        "tokens": 5066,
+        "tokens": 5048,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 5,
         "budget": 6654
       },
       "reference-maccormick-rhetoric.md": {
-        "tokens": 4622,
+        "tokens": 4612,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 13,
         "budget": 8708
       },
       "reference-toulmin-uses-of-argument.md": {
-        "tokens": 3741,
+        "tokens": 3734,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 5,
         "budget": 6654
       },
       "reference-argumentation-schemes.md": {
-        "tokens": 5281,
+        "tokens": 5283,
+        "guideline": 19500,
         "cap": 19500,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "technical",
         "sections": 12,
         "budget": 11307
       },
       "reference-analysis-of-evidence.md": {
-        "tokens": 5160,
+        "tokens": 5150,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 12,
         "budget": 8496
       },
       "reference-prakken-defeasible-argument.md": {
-        "tokens": 4590,
+        "tokens": 4561,
+        "guideline": 19500,
         "cap": 19500,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "technical",
         "sections": 11,
@@ -165,7 +204,7 @@
         "cap": 6000
       }
     },
-    "relative_links_checked": 40
+    "relative_links_checked": 45
   },
   "instruction_scans": {
     "core": {
@@ -178,18 +217,18 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "f9fd59f1e3c4328400f658f30bfb28b9d77e6438ce9822dbac2faa36cf678563",
-    "references/common-law-method.md": "de502a8b87bfb9cfbfa3777966534a2cf7c2eb90d9a18226abdfad3571459858",
+    "SKILL.md": "53de8bc30a245a34164d4243f5994b46cf43a0bc83d2e80925ed0ddbf4bae7f7",
+    "references/common-law-method.md": "414e56ede6c158b906f209f02991b9986913b80239ad16d38ca7026b2edfa1fa",
     "references/hohfeld-toolkit.md": "e719cfdd4759f73b32aaf8aa079cf0183e4e4c94a07f690c9a981151af58db72",
     "references/move-taxonomy.md": "ee01aaaa9f52eee1ba630b1176bcf9790b4d058e965745b0b35053a3814e88e8",
     "references/precedent-extraction.md": "82df271b029960f453ee07d2b198c88632f110b504083dc481c52963d52beec3",
-    "references/precedent-method.md": "bd3e1eb49dca69930442dc099ecc30a2656d676687f12dec67d6dc70efd690ed",
-    "references/reference-analysis-of-evidence.md": "d52890657c72e5ff5392c880808d93fc661054fdba571212865964a395ecd17f",
-    "references/reference-argumentation-schemes.md": "d681ca7228defcb563d0688627313d7b3c937b9a889df47179141c74b1e3bb91",
-    "references/reference-coke-institutes.md": "fe28f799137ce7dae4a5519d88858125d5c38aa85226f7c47ce1b6a1991314b4",
-    "references/reference-maccormick-rhetoric.md": "53dcf63296ec1308428d2698e214711d4610addb80784bb72d475a4bfa7d1dac",
-    "references/reference-prakken-defeasible-argument.md": "38eaa3db43e73f20b70e6bd1c201e685383f39178205e7d6022fb1b0df30d8cc",
-    "references/reference-toulmin-uses-of-argument.md": "398f27d006d526087e42941871f2c006e891fcc0bf15aae6961912cdfc202e7c"
+    "references/precedent-method.md": "9719b558de5781a7e59988feb300cdd9e77c7838ea958063f48bcabacc64efcc",
+    "references/reference-analysis-of-evidence.md": "fac6d04b2c44b7c12d25c82a57ffdd083529882beda85157314415dbe265de9d",
+    "references/reference-argumentation-schemes.md": "b846ba10cbc84e7eeb704a6dedafc81f766441b19e85198936f613f6baac7a73",
+    "references/reference-coke-institutes.md": "86c1a6a6264c64f3662175ceeb1b02f6428324fa2796feb7373f067379134975",
+    "references/reference-maccormick-rhetoric.md": "c914a09906ea9823c69b9da03d28c5e9c12adb57ac32c3ae3da89ecc4b0e9617",
+    "references/reference-prakken-defeasible-argument.md": "fcd767f3d1ea16164e5a646b50b9ef715fd8ce18f10079179f98225c5cadccd1",
+    "references/reference-toulmin-uses-of-argument.md": "f821f401a927a86f0c4ac6b2bbf61824477b59f40065424750fd92ee9665ffe4"
   },
   "limits": "Structural, routing, budget, manifest, and advisory scan checks; not semantic proof or an independent behavioral benchmark. See expansion-evaluation.md for behavioral test status."
 }
