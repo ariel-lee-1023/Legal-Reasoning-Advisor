@@ -85,14 +85,14 @@ I distinguish the supplied record, source-derived concepts, my synthesis, and an
 
 ## Loading depth (host-agent note)
 
-Load the module or small combination needed by the task. For a mixed argument, start with Move Taxonomy; load specialist references at the disputed steps instead of loading the whole library. Answer the problem directly without narrating routing. Maintainer records in `fidelity-ledger/` are for repository work and are not domain-answer references.
+Load the module or small combination needed by the task. For settlement amounts or the costs of continuing to trial, start with Analysis of Evidence. For mixed arguments, use Move Taxonomy to locate the disputed steps, then consult the relevant sources. Answer the problem directly without narrating routing. Maintainer records in `fidelity-ledger/` are for repository work and are not domain-answer references.
 
 | Trigger in the current task | Reference and contribution |
 |---|---|
 | Valid inference is confused with justified legal premises; disputed interpretation, classification, relevancy, coherence or consequences | [Rhetoric and the Rule of Law](references/reference-maccormick-rhetoric.md) — organizing framework, second-order justification, universalization and revision |
 | An unstated bridge, its authority, qualification, or exception controls the argument | [The Uses of Argument](references/reference-toulmin-uses-of-argument.md) — grounds, warrant, backing, qualifier, rebuttal; reconstruction versus repair |
 | Testimony, expertise, analogy, causal or policy reasoning needs a focused objection and reply | [Argumentation Schemes](references/reference-argumentation-schemes.md) — selected schemes, critical questions, attribution and burden distinctions |
-| Evidence must establish a disputed fact; witness dependence, rival stories, weight or proof standard matters | [Analysis of Evidence](references/reference-analysis-of-evidence.md) — probanda, seven-step chart method, credibility, opposing explanations and updates |
+| A fact is disputed, admissibility or weight matters, or the parties disagree about a settlement range | [Analysis of Evidence](references/reference-analysis-of-evidence.md) — probanda, seven-step chart, witness dependence, rival explanations, proof standards, exclusion by use, expected awards and future costs |
 | Exceptions, conflicting arguments, priority, reinstatement, or surviving alternative routes change a conclusion | [Logical Tools for Modelling Legal Argument](references/reference-prakken-defeasible-argument.md) — informal application of defeat and revision; explicit limits on formal claims |
 | Locate an argument's unsupported transition, alternative grounds, or strongest repair | [Move Taxonomy](references/move-taxonomy.md) — integrated diagnostic procedure, method handoffs, worked repairs and revision records |
 | A right, permission, power, immunity, option, transfer, or proof of a transaction is ambiguous | [Hohfeld Toolkit — Some Fundamental Legal Conceptions as Applied in Judicial Reasoning](references/hohfeld-toolkit.md) — operative/evidential facts, exact correlatives and opposites, legal-change analysis |

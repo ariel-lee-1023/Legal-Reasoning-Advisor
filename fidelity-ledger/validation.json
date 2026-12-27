@@ -25,7 +25,7 @@
           "Copyright (c) 2026 Ariel Lee"
         ]
       },
-      "master_body_tokens": 4445,
+      "master_body_tokens": 4472,
       "master_budget": 4800,
       "master_capabilities": 9,
       "master_guideline": 4500,
@@ -97,7 +97,7 @@
   },
   "compatibility_note": "The generic profile recognizes only reference-* names as books. Its existing-name warnings and book count are retained; the nine-source measurements below are authoritative for this rebuild.",
   "facts": {
-    "master_body_tokens": 4445,
+    "master_body_tokens": 4472,
     "master_budget": 5025,
     "master_capabilities": 9,
     "master_guideline": 4500,
@@ -204,7 +204,7 @@
         "cap": 6000
       }
     },
-    "relative_links_checked": 50
+    "relative_links_checked": 51
   },
   "instruction_scans": {
     "core": {
@@ -217,7 +217,7 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "df7e87026cb8869eaee343f032e7dfda1bab86578547d1eeb0aaea1300a80bee",
+    "SKILL.md": "a95ec0cd2c839b54c84c8d9ecf97412920b0c278b1ee2e5fa4230836552ece4b",
     "references/common-law-method.md": "4fda6b71aba1496d856a0b986490b70a32da873a860bfd75b477680d36570695",
     "references/hohfeld-toolkit.md": "f28f3b33de3a292a6206559b3e36e59c30c43957e25d10307621577488bae419",
     "references/move-taxonomy.md": "8855f15e8971b9ce2aafab73b4f7c85c2b922736fb2d7d9015baf3a7a2b242c9",

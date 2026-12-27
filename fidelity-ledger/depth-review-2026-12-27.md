@@ -22,6 +22,8 @@ The [reading report](depth-2026-12-27/reading-report.json) counts inclusive sour
 | P | 45 | 36 | 1,033 | 19 | 0 | 11,324 | No |
 | T | 33 | 29 | 658 | 0 | 0 | 9,959 | No |
 
+A settlement calculation can look like a generic objection to an inference. In an unscored trial a reader found the correct single-point agreement but reported consulting only the general argument tools. The [loading guide](../SKILL.md) now sends questions about settlement amounts directly to [Analysis of Evidence](../references/reference-analysis-of-evidence.md). A useful check is to supply one side’s value net of costs and the other’s gross. The reader needs to recover a common basis before comparing the two figures.
+
 The two unchanged procedures have separate jobs. [Move taxonomy](../references/move-taxonomy.md) isolates the witness, notice and invalidity links, then varies consent and an independent authorization requirement in a constructed case. [Precedent extraction](../references/precedent-extraction.md) records disagreement by issue and leaves aggregation open when authority is missing. More quotations or chapter summaries in either would duplicate the source modules without improving those decisions. The excluded Ashley submission remains outside the library.
 
 ## O · Edward Coke — The Selected Writings and Speeches of Sir Edward Coke (Vol. I, ed. Steve Sheppard, 2003)

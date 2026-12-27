@@ -2,7 +2,7 @@
 
 The [work-by-work review](depth-review-2026-12-27.md) documents the questions, evidence and limits. The [earlier allocation](allocation-2026-12-27.md) supplies the comparison point. Both reviews took place on 27 December 2026.
 
-The [core](../SKILL.md) costs about 4,605 tokens, including 3,253 before the loading guide after front matter and 1,191 from the guide onward. The route table and two synthesis tools separate questions of legal relation, authority, proof and remedy. Shortening the table to a list of names would obscure the reasons to switch methods.
+The [core](../SKILL.md) costs about 4,632 tokens, including 3,253 before the loading guide after front matter and 1,218 from the guide onward. The route table and two synthesis tools separate questions of legal relation, authority, proof and remedy. Shortening the table to a list of names would obscure the reasons to switch methods.
 
 The 11 files together changed from 47,654 to 59,267 body tokens and from 50,681 to 62,396 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 8 fall below, 1 within and 0 above. 2 require a separate assessment.
 
