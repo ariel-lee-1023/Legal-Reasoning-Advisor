@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "sources": [
+    "common-law-method.md",
+    "hohfeld-toolkit.md",
+    "precedent-method.md",
+    "reference-analysis-of-evidence.md",
+    "reference-argumentation-schemes.md",
+    "reference-coke-institutes.md",
+    "reference-maccormick-rhetoric.md",
+    "reference-prakken-defeasible-argument.md",
+    "reference-toulmin-uses-of-argument.md"
+  ],
+  "guides": [
+    "move-taxonomy.md",
+    "precedent-extraction.md"
+  ],
+  "aliases": {},
+  "support": []
+}

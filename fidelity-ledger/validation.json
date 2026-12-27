@@ -7,13 +7,7 @@
   "warnings": [],
   "generic_profile": {
     "errors": [],
-    "warnings": [
-      "references/common-law-method.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
-      "references/hohfeld-toolkit.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
-      "references/move-taxonomy.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
-      "references/precedent-extraction.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
-      "references/precedent-method.md \u2014 unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md"
-    ],
+    "warnings": [],
     "facts": {
       "skill_root": ".",
       "discovery_entry": ".agents/skills/legal-reasoning-advisor",
@@ -25,12 +19,49 @@
           "Copyright (c) 2026 Ariel Lee"
         ]
       },
+      "guides": {
+        "move-taxonomy.md": 4832,
+        "precedent-extraction.md": 2310
+      },
+      "tables": {},
+      "aliases": {},
+      "support": [],
       "master_body_tokens": 4472,
-      "master_budget": 4800,
+      "master_budget": 5025,
       "master_capabilities": 9,
       "master_guideline": 4500,
       "budget_kind": "advisory",
       "references": {
+        "common-law-method.md": {
+          "tokens": 6152,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 13,
+          "budget": 8708
+        },
+        "hohfeld-toolkit.md": {
+          "tokens": 4802,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 3,
+          "budget": 5898
+        },
+        "precedent-method.md": {
+          "tokens": 6264,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 5,
+          "budget": 6654
+        },
         "reference-analysis-of-evidence.md": {
           "tokens": 6906,
           "guideline": 14000,
@@ -92,10 +123,10 @@
           "budget": 6654
         }
       },
-      "books": 6
+      "books": 9
     }
   },
-  "compatibility_note": "The generic profile recognizes only reference-* names as books. Its existing-name warnings and book count are retained; the nine-source measurements below are authoritative for this rebuild.",
+  "inventory": "Nine source modules and two synthesis guides are checked against both the published inventory and the local contract.",
   "facts": {
     "master_body_tokens": 4472,
     "master_budget": 5025,
@@ -204,7 +235,7 @@
         "cap": 6000
       }
     },
-    "relative_links_checked": 51
+    "relative_links_checked": 52
   },
   "instruction_scans": {
     "core": {

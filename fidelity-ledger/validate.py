@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Validate the established advisor layout using the books-to-skill-refs checks.
 
-The generic validator intentionally remains unmodified. Its filename-based source
-count is supplemented by the nine source modules recorded in the manifest.
+Compare the published inventory against the source manifest, routing and synthesis rules.
 """
 from __future__ import annotations
 
@@ -29,6 +28,7 @@ def main() -> int:
     from bookrefs.tokens import estimate_tokens
 
     report = v.Report()
+    published = v.validate(root, layout='published-repo')
     manifest = json.loads((ledger / 'source-manifest.json').read_text())
     references = [root / s['runtime_reference'] for s in manifest['sources']]
     expected_sources = {
@@ -39,6 +39,10 @@ def main() -> int:
         'reference-prakken-defeasible-argument.md',
     }
     expected_modules = expected_sources | {'move-taxonomy.md', 'precedent-extraction.md'}
+    if set(published.facts.get('references', {})) != expected_sources:
+        report.error('Published sources differ from the nine-source inventory')
+    if set(published.facts.get('guides', {})) != expected_modules - expected_sources:
+        report.error('Published guides differ from the two synthesis modules')
     if manifest['source_count'] != 9 or len(references) != 9:
         report.error('Exactly nine verified sources must be recorded')
     if {p.name for p in references} != expected_sources:
@@ -71,7 +75,11 @@ def main() -> int:
         if report.facts['references'][path.name]['sections'] != source['verified_structure_units']:
             report.error(f'Section count differs from manifest for {path.name}')
     for name in sorted(expected_modules - expected_sources):
-        body = (root / 'references' / name).read_text()
+        path = root / 'references' / name
+        if not path.is_file():
+            report.error(f'Missing synthesis guide: {name}')
+            continue
+        body = path.read_text()
         count = estimate_tokens(body)
         report.facts.setdefault('synthesis_modules', {})[name] = {'tokens': count, 'cap': 6000}
         if count > 6000:
@@ -85,6 +93,9 @@ def main() -> int:
 
     checked_links = 0
     for path in [root / n for n in ('SKILL.md', 'README.md', 'AGENTS.md', 'CHANGELOG.md', 'NOTICE.md')] + all_modules:
+        if not path.is_file():
+            report.error(f'Missing file: {path.name}')
+            continue
         body = re.sub(r'```.*?```', '', path.read_text(), flags=re.S)
         for link in re.findall(r'\[[^\]]*\]\(([^)]+)\)', body):
             link = link.strip('<>').split('#', 1)[0]
@@ -96,7 +107,8 @@ def main() -> int:
                 report.error(f'Broken relative link in {path.name}: {link}')
     report.facts['relative_links_checked'] = checked_links
 
-    digest = (root / 'references/precedent-extraction.md').read_text()
+    digest_path = root / 'references/precedent-extraction.md'
+    digest = digest_path.read_text() if digest_path.is_file() else ''
     examples = re.findall(r'```json\s*\n(.*?)```', digest, re.S)
     if len(examples) != 1:
         report.error('Expected one optional JSON record example')
@@ -107,6 +119,8 @@ def main() -> int:
 
     runtime = [root / 'SKILL.md'] + all_modules
     for path in runtime:
+        if not path.is_file():
+            continue
         body = path.read_text()
         if any(term in body for term in ('asset:sha256:', 'This content downloaded from', '/Users/Extracurriculars/', '/tmp/legal-advisor-')):
             report.error(f'Source artifact or private build path leaked into {path.name}')
@@ -114,7 +128,7 @@ def main() -> int:
         if path.suffix.lower() in {'.pdf', '.epub'} or path.name == 'full_text.txt':
             report.error(f'Raw source artifact at repository root: {path.name}')
 
-    generic = v.validate(root, layout='published-repo')
+    generic = published
     generic_data = {'errors': generic.errors, 'warnings': generic.warnings, 'facts': generic.facts}
     scans = {}
     for label, target in [('core', root / 'SKILL.md'), ('references', root / 'references')]:
@@ -139,10 +153,10 @@ def main() -> int:
         'errors': report.errors + generic.errors,
         'warnings': report.warnings,
         'generic_profile': generic_data,
-        'compatibility_note': 'The generic profile recognizes only reference-* names as books. Its existing-name warnings and book count are retained; the nine-source measurements below are authoritative for this rebuild.',
+        'inventory': 'Nine source modules and two synthesis guides are checked against both the published inventory and the local contract.',
         'facts': report.facts,
         'instruction_scans': scans,
-        'runtime_sha256': {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},
+        'runtime_sha256': {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime if p.is_file()},
         'limits': 'Structural, routing, budget, manifest, and advisory scan checks; not semantic proof or an independent behavioral benchmark. See expansion-evaluation.md for behavioral test status.',
     }
     if args.write:

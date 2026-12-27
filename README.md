@@ -215,7 +215,7 @@ In a [settlement comparison](references/reference-analysis-of-evidence.md), the 
 
 The rebuild uses books-to-skill-refs extraction, targeted reading, source-level budgets, source-boundary discipline, coverage accounting, and instruction scanning. The ledger distinguishes structural checks, same-author editorial assessment, and behavioral testing. **Independent behavioral testing has not been run, so improved reliability is not established.** Twelve two-round development probes and a blinded baseline/candidate exporter are provided; source coverage and an executable test package do not substitute for model responses and independent grades.
 
-From a checkout of Books-to-Skill-Refs, run its published-repository validator against this repository. Existing module names generate documented compatibility warnings. The supplementary checker validates **all nine source modules**, the two synthesis modules' routing, relative links, discovery alias, source manifest, and JSON example:
+From a checkout of Books-to-Skill-Refs, run its published-repository validator against this repository. The [published inventory](fidelity-ledger/published-layout.json) includes the three descriptive source filenames alongside the six prefixed ones. It routes both synthesis guides separately. The supplementary checker validates **all nine source modules**, the two synthesis modules' routing, relative links, discovery alias, source manifest, and JSON example:
 
 ```bash
 python3 fidelity-ledger/validate.py --metatool /path/to/Books-to-Skill-Refs
