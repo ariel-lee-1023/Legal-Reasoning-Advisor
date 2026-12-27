@@ -101,7 +101,7 @@ A compact route record can state: `A1: E1 -> F1; F1 + R1 -> C, unless X1`. Expla
 
 ## Revision record and stopping rule
 
-For a material update, retain the old assessment, identify the new input, name affected premises and inferences, examine attacks on attacks, reassess independent routes and shared vulnerabilities, then state the new conclusion. Distinguish withdrawal of support from proof of the contrary. If unresolved branches share a result, state why those branches exhaust the supplied possibilities and what remains unresolved within them.
+When a conclusion changes, identify what changed first. A correction to a witness's account may affect only the propositions that depend on it. Discovering that the inference from accounts of that kind was unreliable can affect every route using the same inference, including routes with different witnesses. Compare the old assessment with the new one, check whether a defeated objection has returned, and state which independent routes survive. Distinguish withdrawal of support from proof of the contrary. If unresolved branches share a result, state why those branches exhaust the supplied possibilities and what remains unresolved within them.
 
 Stop when the material supported objections have answers or explicit unresolved conditions and the next useful action is clear. A review of a finite supplied record does not establish exhaustive coverage of all possible legal arguments. Where the stipulated premises establish the result, say so; do not add speculative uncertainties that the problem has already settled.
 

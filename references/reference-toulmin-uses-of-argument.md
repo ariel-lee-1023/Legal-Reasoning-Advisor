@@ -24,11 +24,13 @@ The familiar layout is only part of this book. Toulmin also investigates how sta
 
 “Probably,” “I know,” and “I promise” have different uses; mistakes differ from improper assertions. A well-grounded prediction can later prove wrong. An unsupported prediction can turn out right. Evaluating an argument at the time it was made differs from checking the eventual event.
 
+**Forecasting cloud, pp. 47–48.** In one forecast the daytime spread to northwest England is unqualified, while the overnight extension elsewhere is only probable. If the latter fails, a persistent anticyclone could explain why. The qualification alone explains nothing. Even a credible explanation for each miss leaves a further criticism open if the forecaster is wrong too often. A guarded prediction still incurs responsibility across a run of occasions.
+
 **Gardening example, pp. 53–55.** A neighbor's advice for failing gentians can be criticized because the treatment failed, because the neighbor lacked relevant expertise, or because the inquiry was deficient—for example, failing to examine relevant soil conditions. These criticisms address different things. The plants' subsequent condition does not by itself establish which initial defect existed.
 
 **Probability and expectation / probability-relations and probabilification.** A formal relationship between propositions or frequencies is not automatically the whole practical meaning of a qualified assertion. Identify what information was available, which population or mechanism supports the estimate, and what conclusion that information warrants. Do not treat “probably” as an ornamental hedge added after an otherwise unconditional claim.
 
-**Time-sensitive assessment:** record the grounds available at the decision time; separately record the newly learned outcome or evidence; identify whether the update reveals an earlier unjustified inference or changes an initially reasonable assessment. This prevents hindsight from masquerading as reconstruction.
+**Two revisions, p. 169.** Fresh observations can change the forecast while leaving the warrant intact. Accumulated experience can instead discredit the way the original observations were used, even when those observations stand. Record the available grounds at the original date, then locate the revision in the data, the warrant, or both. Only once the event arrives can the forecast's accuracy be checked directly.
 
 **Boundary:** these philosophical analyses do not supply a current forensic probability model or a legal standard of proof. Load the evidence reference for those distinctions and verify the actual governing standard when necessary.
 

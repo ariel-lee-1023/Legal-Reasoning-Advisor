@@ -144,7 +144,7 @@ legal-reasoning-advisor/
 └── .gitignore
 ```
 
-There is one canonical root skill and one canonical set of references. The discovery symlink resolves to the repository root. The books-to-skill-refs rebuild follows this repository's existing architecture and preserves all five original module paths; the Institutes module and five new source modules each have their own reference. The current expansion preserves the four earlier source modules unchanged and gives Coke a focused historical-method role. It deliberately does not rename the existing modules into the metatool's default generated naming scheme.
+The discovery symlink resolves to the canonical project root. Each of the nine admitted works has a separate source module. The move taxonomy and precedent digest connect those materials for particular tasks. The review preserved existing module paths and kept the two Coke volumes separate so that their historical roles remain clear.
 
 A consultation loads the core, then only the module or small combination relevant to the problem. Maintainer records are not included in the task-triggered loading table. Routine advice does not require a full case note, relation table, or bibliography.
 
@@ -181,7 +181,7 @@ Connections show primary contributions, not a required reading order or agreemen
 
 ### Sources and their actual coverage
 
-| Source | Supplied material | Contribution |
+| Source | Original build material | Contribution |
 |---|---|---|
 | Wesley Newcomb Hohfeld, *Some Fundamental Legal Conceptions as Applied in Judicial Reasoning*, 23 Yale Law Journal 16–59 (1913) | Markdown transcription of the 1913 article, with conversion damage | Legal/non-legal and operative/evidential distinctions; eight jural positions; options, transfers, powers, immunities |
 | Sir Edward Coke, *The First Part of the Institutes of the Laws of England; or, A Commentary upon Littleton*, eighteenth edition (1823), Legal Classics Library reprint (1985) | **Volume II**, beginning with Littleton's Book III; 790 PDF pages | Thirteen-chapter methodological coverage: title, conditions, release, confirmation, attornment, discontinuance, remitter, warranty |
@@ -193,13 +193,19 @@ Connections show primary contributions, not a required reading order or agreemen
 | Terence Anderson, David Schum, William Twining, *Analysis of Evidence*, second edition (2005) | Markdown; twelve chapters, selected methods and examples | E*/E, probanda, seven-step chart protocol, credibility, rival stories, evidence combinations and weight |
 | Henry Prakken, *Logical Tools for Modelling Legal Argument* (1997) | OCR-damaged Markdown; eleven chapters, prose-confirmed methods | Defeat, reinstatement, argued priorities, argument/conclusion status, alternative consequence notions and revision |
 
-**Ashley source pending:** the sixth new file is named for *Modeling Legal Argument*, but its title and body contain a different book about probabilistic similarity networks and Pathfinder. Its neighboring PDF has the same mismatch. It is excluded from the nine verified sources. No Ashley/HYPO distillation or implementation is claimed; a correct source is still needed. The proposed separate comparative statutory-interpretation volume is also a future extension, not part of this build.
+**Excluded submission.** One file in the earlier expansion was named for *Modeling Legal Argument*, but its title and body contain a different book about probabilistic similarity networks and Pathfinder. Its neighboring PDF has the same mismatch. It is excluded from the nine verified sources. No Ashley/HYPO distillation or implementation is claimed; a correct source is still needed. The proposed separate comparative statutory-interpretation volume is also a future extension, not part of this build.
 
 The filenames overstate the Coke volumes available. The Institutes file is not both volumes; the Selected Writings file's collection-wide contents list does not mean the later volumes are included. The rebuild records those limits and separates Littleton, Coke, later editorial notes, and Sheppard's introductions.
 
 Source modules synthesize the material in original prose, preserving technical names and verified source locators. The Coke material is selected for reasoning method rather than exhaustive historical doctrine. Hohfeld's later installment is not silently imported. Coverage, exclusions, hashes, extraction quality, and evaluations are recorded in [fidelity-ledger](fidelity-ledger/source-and-coverage-ledger.md).
 
 ## Coverage and validation
+
+### What the source checks changed
+
+A report may record a legally significant event without proving that it happened. A court may also give two grounds for a result. A successful objection to one can leave the other intact. The [27 December 2026 source review](fidelity-ledger/source-review-2026-12-27.md) traces both problems through the examples and records how the advisor distinguishes a changed factual premise from a challenge to the inference itself.
+
+The review checked selected passages in the English PDFs of all nine admitted works, including the seven originally supplied as Markdown. It preserves the limits of the Coke volumes and the 1913 Hohfeld article. The [allocation by module](fidelity-ledger/allocation-2026-12-27.md) separates the nine source references from the two procedures developed for this advisor.
 
 ### Maintenance and validation
 

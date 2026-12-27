@@ -1,0 +1,474 @@
+{
+  "sources": {
+    "H": {
+      "title": "Wesley Newcomb Hohfeld — Some Fundamental Legal Conceptions as Applied in Judicial Reasoning (1913 article, 23 Yale Law Journal 16–59)",
+      "language": "English",
+      "pdf": "Some Fundamental Legal Conceptions as Applied in Judicial Reasoning.pdf",
+      "pdf_sha256": "fc6b12d0eae7523fc5e1f6fa8a070c7c39751f34668be5ffc3105a2418813b83",
+      "pages": 45,
+      "lines": 2089,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    },
+    "I": {
+      "title": "Thomas Littleton and Edward Coke — The First Part of the Institutes of the Law of England (Vol. II, Book III, 18th ed. 1823, reprint 1985)",
+      "language": "English",
+      "pdf": "The First Part of the Institutes of the Law of England (2 Volumes) (Unknown).pdf",
+      "pdf_sha256": "5efa19d5f8e75bed82b4962f04ae826f9cc847a62a7ce9891329aaf36f3829e5",
+      "pages": 790,
+      "lines": 62026,
+      "output_budget": 4000,
+      "identity": "Original input hash matches historical manifest"
+    },
+    "O": {
+      "title": "Edward Coke — The Selected Writings and Speeches of Sir Edward Coke (Vol. I, ed. Steve Sheppard, 2003)",
+      "language": "English",
+      "pdf": "The selected writings and speeches of Sir Edward Coke (Coke, Edward, Sir, 1552-1634, Sheppard etc.).pdf",
+      "pdf_sha256": "4a4d38677bf194d7eb7ba66ae00037db58590c6cf9db8f990ae8157f77ffac1d",
+      "pages": 620,
+      "lines": 24952,
+      "output_budget": 4000,
+      "identity": "Original input hash matches historical manifest"
+    },
+    "D": {
+      "title": "Neil Duxbury — The Nature and Authority of Precedent (2008)",
+      "language": "English",
+      "pdf": "Nature and authority precedent (Neil Duxbury.pdf",
+      "pdf_sha256": "609c5415b94c43333173453cebba554159b796d90e1103bd4c2cf2cdf5dffb76",
+      "pages": 206,
+      "lines": 8648,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    },
+    "M": {
+      "title": "Neil MacCormick — Rhetoric and the Rule of Law (2005)",
+      "language": "English",
+      "pdf": "Rhetoric and the Rule of Law A Theory of Legal Reasoning (Law, State, and Practical Reason) (MacCormick, Sir Neil).pdf",
+      "pdf_sha256": "f65b13725c0d278e97ef49ed0c00a5e865d99522e99ac0f5a81dcd62445d8fd6",
+      "pages": 302,
+      "lines": 13047,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    },
+    "T": {
+      "title": "Stephen E. Toulmin — The Uses of Argument (updated ed. 2003)",
+      "language": "English",
+      "pdf": "Uses of Argument (Stephen Edelston Toulmin).pdf",
+      "pdf_sha256": "59c6fdbc72c17f0426cc1612b3fde3c71404def93501866d87f969749f7f4a3f",
+      "pages": 259,
+      "lines": 10669,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    },
+    "W": {
+      "title": "Douglas Walton, Chris Reed and Fabrizio Macagno — Argumentation Schemes (2008)",
+      "language": "English",
+      "pdf": "Argumentation Schemes (Douglas Walton, Professor Christopher Reed etc.).pdf",
+      "pdf_sha256": "d010348014e8b80fa561b68e5fac732cce0b3905fb0b1d522dd6fd2578a69634",
+      "pages": 453,
+      "lines": 18968,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    },
+    "E": {
+      "title": "Terence Anderson, David Schum and William Twining — Analysis of Evidence (2nd ed. 2005)",
+      "language": "English",
+      "pdf": "Analysis of evidence (Terence Anderson, David Schum etc.).pdf",
+      "pdf_sha256": "9e07d672cb95038fb2ae9434121c91ca11d98dc11de8795981d3457568a8e54b",
+      "pages": 435,
+      "lines": 18679,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    },
+    "P": {
+      "title": "Henry Prakken — Logical Tools for Modelling Legal Argument (1997)",
+      "language": "English",
+      "pdf": "Logical tools for modelling legal argument  a study of defeasible reasoning in law (Prakken, Henry).pdf",
+      "pdf_sha256": "6456cffe502dc568565d7cf9c2814b265fa8c80b73622d2a118a9d813c162a04",
+      "pages": 336,
+      "lines": 17097,
+      "output_budget": 4000,
+      "identity": "Companion PDF to the matching original Markdown hash"
+    }
+  },
+  "reads": [
+    {
+      "source": "H",
+      "start": 485,
+      "end": 520,
+      "tokens": 496,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        11,
+        12
+      ]
+    },
+    {
+      "source": "H",
+      "start": 1424,
+      "end": 1476,
+      "tokens": 669,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        31,
+        32
+      ]
+    },
+    {
+      "source": "H",
+      "start": 1620,
+      "end": 1662,
+      "tokens": 508,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        35,
+        36
+      ]
+    },
+    {
+      "source": "H",
+      "start": 779,
+      "end": 813,
+      "tokens": 501,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        18,
+        19
+      ]
+    },
+    {
+      "source": "H",
+      "start": 1294,
+      "end": 1305,
+      "tokens": 173,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        29,
+        29
+      ]
+    },
+    {
+      "source": "H",
+      "start": 1332,
+      "end": 1350,
+      "tokens": 202,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        29,
+        30
+      ]
+    },
+    {
+      "source": "H",
+      "start": 1477,
+      "end": 1498,
+      "tokens": 290,
+      "reason": "Review argument and qualifications against references/hohfeld-toolkit.md",
+      "pdf": [
+        32,
+        33
+      ]
+    },
+    {
+      "source": "I",
+      "start": 13106,
+      "end": 13153,
+      "tokens": 476,
+      "reason": "Review argument and qualifications against references/reference-coke-institutes.md",
+      "pdf": [
+        170,
+        170
+      ]
+    },
+    {
+      "source": "I",
+      "start": 13555,
+      "end": 13596,
+      "tokens": 419,
+      "reason": "Review argument and qualifications against references/reference-coke-institutes.md",
+      "pdf": [
+        174,
+        175
+      ]
+    },
+    {
+      "source": "I",
+      "start": 18962,
+      "end": 19021,
+      "tokens": 412,
+      "reason": "Review argument and qualifications against references/reference-coke-institutes.md",
+      "pdf": [
+        240,
+        240
+      ]
+    },
+    {
+      "source": "I",
+      "start": 38403,
+      "end": 38431,
+      "tokens": 361,
+      "reason": "Review argument and qualifications against references/reference-coke-institutes.md",
+      "pdf": [
+        483,
+        483
+      ]
+    },
+    {
+      "source": "I",
+      "start": 13597,
+      "end": 13654,
+      "tokens": 642,
+      "reason": "Review argument and qualifications against references/reference-coke-institutes.md",
+      "pdf": [
+        175,
+        175
+      ]
+    },
+    {
+      "source": "I",
+      "start": 13524,
+      "end": 13554,
+      "tokens": 361,
+      "reason": "Review argument and qualifications against references/reference-coke-institutes.md",
+      "pdf": [
+        174,
+        174
+      ]
+    },
+    {
+      "source": "I",
+      "start": 13555,
+      "end": 13590,
+      "tokens": 362,
+      "reason": "verification",
+      "pdf": [
+        174,
+        174
+      ],
+      "question": "Does the original conditional bond require continued readiness, in contrast to the separate defeasance and to repayment collateral to land?",
+      "resolution": "The obligation with an internal payment condition requires readiness and a court tender. The note on excuses is separate. Compare the adjacent defeasance on the next page."
+    },
+    {
+      "source": "O",
+      "start": 9601,
+      "end": 9671,
+      "tokens": 1121,
+      "reason": "Review argument and qualifications against references/common-law-method.md",
+      "pdf": [
+        236,
+        238
+      ]
+    },
+    {
+      "source": "O",
+      "start": 19779,
+      "end": 19839,
+      "tokens": 956,
+      "reason": "Review argument and qualifications against references/common-law-method.md",
+      "pdf": [
+        490,
+        492
+      ]
+    },
+    {
+      "source": "O",
+      "start": 9631,
+      "end": 9657,
+      "tokens": 446,
+      "reason": "verification",
+      "pdf": [
+        237,
+        237
+      ],
+      "question": "What precisely did Pinnel’s debtor omit, and which circumstance could have supplied value?",
+      "resolution": "The plea alleged a general payment and its acceptance, omitting tender in full satisfaction. Time and place can affect value."
+    },
+    {
+      "source": "D",
+      "start": 4960,
+      "end": 5027,
+      "tokens": 1242,
+      "reason": "Review argument and qualifications against references/precedent-method.md",
+      "pdf": [
+        125,
+        127
+      ]
+    },
+    {
+      "source": "D",
+      "start": 5948,
+      "end": 5993,
+      "tokens": 817,
+      "reason": "Review argument and qualifications against references/precedent-method.md",
+      "pdf": [
+        149,
+        150
+      ]
+    },
+    {
+      "source": "D",
+      "start": 7581,
+      "end": 7602,
+      "tokens": 392,
+      "reason": "Review argument and qualifications against references/precedent-method.md",
+      "pdf": [
+        187,
+        188
+      ]
+    },
+    {
+      "source": "M",
+      "start": 1960,
+      "end": 1997,
+      "tokens": 746,
+      "reason": "Review argument and qualifications against references/reference-maccormick-rhetoric.md",
+      "pdf": [
+        53,
+        53
+      ]
+    },
+    {
+      "source": "M",
+      "start": 7428,
+      "end": 7463,
+      "tokens": 733,
+      "reason": "Review argument and qualifications against references/reference-maccormick-rhetoric.md",
+      "pdf": [
+        180,
+        180
+      ]
+    },
+    {
+      "source": "M",
+      "start": 6571,
+      "end": 6595,
+      "tokens": 457,
+      "reason": "Review argument and qualifications against references/reference-maccormick-rhetoric.md",
+      "pdf": [
+        159,
+        160
+      ]
+    },
+    {
+      "source": "T",
+      "start": 2163,
+      "end": 2197,
+      "tokens": 571,
+      "reason": "Review argument and qualifications against references/reference-toulmin-uses-of-argument.md",
+      "pdf": [
+        59,
+        60
+      ]
+    },
+    {
+      "source": "T",
+      "start": 7168,
+      "end": 7204,
+      "tokens": 612,
+      "reason": "Review argument and qualifications against references/reference-toulmin-uses-of-argument.md",
+      "pdf": [
+        181,
+        181
+      ]
+    },
+    {
+      "source": "T",
+      "start": 2198,
+      "end": 2217,
+      "tokens": 364,
+      "reason": "Review argument and qualifications against references/reference-toulmin-uses-of-argument.md",
+      "pdf": [
+        60,
+        60
+      ]
+    },
+    {
+      "source": "W",
+      "start": 3325,
+      "end": 3355,
+      "tokens": 433,
+      "reason": "Review argument and qualifications against references/reference-argumentation-schemes.md",
+      "pdf": [
+        83,
+        83
+      ]
+    },
+    {
+      "source": "W",
+      "start": 9300,
+      "end": 9330,
+      "tokens": 534,
+      "reason": "Review argument and qualifications against references/reference-argumentation-schemes.md",
+      "pdf": [
+        233,
+        233
+      ]
+    },
+    {
+      "source": "W",
+      "start": 3356,
+      "end": 3373,
+      "tokens": 257,
+      "reason": "Review argument and qualifications against references/reference-argumentation-schemes.md",
+      "pdf": [
+        83,
+        84
+      ]
+    },
+    {
+      "source": "E",
+      "start": 11015,
+      "end": 11039,
+      "tokens": 498,
+      "reason": "Review argument and qualifications against references/reference-analysis-of-evidence.md",
+      "pdf": [
+        259,
+        259
+      ]
+    },
+    {
+      "source": "E",
+      "start": 14727,
+      "end": 14764,
+      "tokens": 691,
+      "reason": "Review argument and qualifications against references/reference-analysis-of-evidence.md",
+      "pdf": [
+        346,
+        346
+      ]
+    },
+    {
+      "source": "E",
+      "start": 14765,
+      "end": 14797,
+      "tokens": 588,
+      "reason": "Review argument and qualifications against references/reference-analysis-of-evidence.md",
+      "pdf": [
+        347,
+        347
+      ]
+    },
+    {
+      "source": "P",
+      "start": 7743,
+      "end": 7789,
+      "tokens": 731,
+      "reason": "Review argument and qualifications against references/reference-prakken-defeasible-argument.md",
+      "pdf": [
+        155,
+        157
+      ]
+    },
+    {
+      "source": "P",
+      "start": 13703,
+      "end": 13739,
+      "tokens": 547,
+      "reason": "Review argument and qualifications against references/reference-prakken-defeasible-argument.md",
+      "pdf": [
+        276,
+        276
+      ]
+    }
+  ]
+}

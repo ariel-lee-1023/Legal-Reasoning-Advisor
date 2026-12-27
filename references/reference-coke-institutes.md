@@ -46,6 +46,10 @@ This is a selective methodological distillation of the thirteen chapters of Book
 
 **Affirmative / negative; single / conjunctive / disjunctive.** The form of a condition changes what constitutes performance or breach. Parse who must do what, in what combination, by when, and with what alternatives. A general paraphrase can remove the very element that controls the result.
 
+**Who can perform, and who prevented performance?** In the commentary on §334 the heir can tender at the fixed time although the condition does not name the heir. An interest has descended, the feoffee receives the stipulated performance without prejudice, and the purpose of the condition is satisfied. This reasoning does not excuse late payment. The later editorial note at §335 (note 100) distinguishes failures attributable to the feoffee. Check for obstruction, absence where the feoffee had to be present, or failure to perform the preliminary act on which the other party's performance depended.
+
+**What follows a refusal (§335)?** Hold the timely tender and refusal constant. In Littleton's land example the feoffee loses the claim to the money, which is collateral to the land. On a bond for a hundred pounds conditioned on payment of fifty, a plea of timely tender and refusal must also allege continued readiness and the money must be tendered in court. Move the lesser sum into a separate defeasance and it ceases to be part of the original obligation. The additional plea then falls away (see also editorial note 101). Even with an internal condition, perishable wheat raises a different problem because keeping it imposes a cost. Check what was promised and in which instrument before generalizing from refusal.
+
 **Remedy and actor.** The later editorial note at §325 explains the historically restricted resumption remedy. Keep that note's authorship separate from Coke's divisions. For present use, independently identify who may invoke the actual remedy and whether notice, election, or other acts are required.
 
 ### 6. Discents which toll Entries — §385 onward; Co. Litt. 237a–b
@@ -80,7 +84,7 @@ This is a selective methodological distillation of the thirteen chapters of Book
 
 **Void / voidable.** Coke defines confirmation by reference to an existing estate or right and distinguishes strengthening a voidable estate from attempting to confirm an estate void in law. The broad-sounding maxim about confirmation supplying defects is bounded immediately by this distinction. Never quote a maxim without its local qualifications.
 
-**Existing legal substrate.** Ask what existed before the purported cure, what defect it had, whose act could cure it, and what remains afterward. A later endorsement may stabilize one defective act while being incapable of creating the missing legal basis for another.
+**Enlargement.** Confirmation can also enlarge a particular estate. Specify the holder's interest on each side of the act. A secure title to the same interest and an increase in the interest are different results, even if both are expressed as confirmation.
 
 **Express / legal operation.** The chapter differentiates forms of confirmation and investigates their effects. “Ratification” or “approval” in ordinary language does not establish that a particular curative mechanism applies; modern consequences require the actual jurisdiction's doctrine.
 

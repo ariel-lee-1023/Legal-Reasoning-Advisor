@@ -1,0 +1,74 @@
+{
+  "H": {
+    "unique_lines": 220,
+    "repeated_lines": 0,
+    "input_tokens": 2839,
+    "unresolved": [],
+    "coverage_fraction": 0.10531354715174725,
+    "budget_alert": false
+  },
+  "I": {
+    "unique_lines": 268,
+    "repeated_lines": 36,
+    "input_tokens": 3033,
+    "unresolved": [],
+    "coverage_fraction": 0.0043207687098958504,
+    "budget_alert": false
+  },
+  "O": {
+    "unique_lines": 132,
+    "repeated_lines": 27,
+    "input_tokens": 2523,
+    "unresolved": [],
+    "coverage_fraction": 0.00529015710163514,
+    "budget_alert": false
+  },
+  "D": {
+    "unique_lines": 136,
+    "repeated_lines": 0,
+    "input_tokens": 2451,
+    "unresolved": [],
+    "coverage_fraction": 0.01572617946345976,
+    "budget_alert": false
+  },
+  "M": {
+    "unique_lines": 99,
+    "repeated_lines": 0,
+    "input_tokens": 1936,
+    "unresolved": [],
+    "coverage_fraction": 0.007587951253161646,
+    "budget_alert": false
+  },
+  "T": {
+    "unique_lines": 92,
+    "repeated_lines": 0,
+    "input_tokens": 1547,
+    "unresolved": [],
+    "coverage_fraction": 0.008623113693879464,
+    "budget_alert": false
+  },
+  "W": {
+    "unique_lines": 80,
+    "repeated_lines": 0,
+    "input_tokens": 1224,
+    "unresolved": [],
+    "coverage_fraction": 0.004217629692113032,
+    "budget_alert": false
+  },
+  "E": {
+    "unique_lines": 96,
+    "repeated_lines": 0,
+    "input_tokens": 1777,
+    "unresolved": [],
+    "coverage_fraction": 0.0051394614272712675,
+    "budget_alert": false
+  },
+  "P": {
+    "unique_lines": 84,
+    "repeated_lines": 0,
+    "input_tokens": 1278,
+    "unresolved": [],
+    "coverage_fraction": 0.0049131426566064226,
+    "budget_alert": false
+  }
+}

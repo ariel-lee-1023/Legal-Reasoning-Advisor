@@ -123,3 +123,7 @@ MacCormick organizes the distinction between inferential structure and justified
 This integration is repository design, including the user's proposed division of labor. It does not erase disagreements: Toulmin's criticisms of formal logic are not Prakken's position; analogy has different theoretical roles across authors; MacCormick's pragmatic defeasibility is not identical to a technical defeat relation; probabilistic traditions remain distinct; and multiple consequence semantics are not interchangeable.
 
 The integrated late-notice demonstration came from the user's proposal. It is deliberately labeled a training example and excluded from any claim of unfamiliar-test performance. See [expansion-evaluation.md](expansion-evaluation.md) for test design and the limits of the available evidence.
+
+## Later source review
+
+The [27 December 2026 review](source-review-2026-12-27.md) records further checks of the original texts, additional arguments and their limits. The earlier record above remains tied to its own build.

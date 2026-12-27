@@ -18,14 +18,14 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4449,
+    "master_body_tokens": 4445,
     "master_budget": 4800,
     "master_capabilities": 9,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
       "reference-analysis-of-evidence.md": {
-        "tokens": 5150,
+        "tokens": 5474,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -35,7 +35,7 @@
         "budget": 8496
       },
       "reference-argumentation-schemes.md": {
-        "tokens": 5283,
+        "tokens": 5517,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -45,7 +45,7 @@
         "budget": 11307
       },
       "reference-coke-institutes.md": {
-        "tokens": 4319,
+        "tokens": 4648,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -55,7 +55,7 @@
         "budget": 8708
       },
       "reference-maccormick-rhetoric.md": {
-        "tokens": 4612,
+        "tokens": 4881,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -65,7 +65,7 @@
         "budget": 8708
       },
       "reference-prakken-defeasible-argument.md": {
-        "tokens": 4561,
+        "tokens": 4815,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -75,7 +75,7 @@
         "budget": 10986
       },
       "reference-toulmin-uses-of-argument.md": {
-        "tokens": 3734,
+        "tokens": 3875,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

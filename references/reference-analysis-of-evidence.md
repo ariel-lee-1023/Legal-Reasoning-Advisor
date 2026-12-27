@@ -92,6 +92,8 @@ The Bywaters and Thompson materials permit reconstruction of evidence, alternati
 
 Evaluation depends on the decision at issue. Investigation, advice, admissibility, determination as a matter of law, verdict, and appellate review have different questions and standards. An advocate deciding whether to investigate a lead need not already possess evidence sufficient for a verdict.
 
+**Whose choice?** A client considering settlement, a lawyer deciding what to investigate, and jurors comparing stories may face the same record. The client's tolerance for risk can change the preferred bargain while the force of the evidence stays constant. A generalization the jurors might accept matters to prediction and persuasion. Its soundness remains a separate inquiry (p. 225).
+
 **Use:** identify burden bearer, burden type where relevant, issue, stage, and applicable standard. Assess each material proposition and the overall conclusion under that standard. A civil or criminal label alone is insufficient where the actual question concerns admissibility or an interlocutory motion. Do not silently replace a legal standard with a personal confidence percentage.
 
 **Result distinction:** “the burden was not met” does not necessarily mean “the contrary event occurred.” Conversely, a factual inference can be strong without resolving whether an item is legally admissible or a remedy available.
@@ -122,6 +124,10 @@ Generalizations may be case-specific, scientific, matters of general knowledge, 
 Logical relevance and evidential reasoning interact with legal admissibility rules but are not identical to them. Identify the purpose for which an item is offered and its chain to a material issue; only then analyze the applicable exclusion, exception, foundation, or balancing rule.
 
 **Use:** the same statement may be offered to prove its content, notice, the speaker's state of mind, or another proposition. These are different uses with different inferential and legal questions. Label them rather than broadly declaring “hearsay” or “admissible.” Verify current primary rules when answering a practical legal question.
+
+**The Dawes memorandum (pp. 312–313).** The exercise asks what a memorandum reporting an interview with Cooper can establish. First, did Cooper make the reported statements? That use depends on the accuracy of Dawes's account. Next, were papers from inactive files lost, and was Able an inactive client? Even if both assertions were true, a further inference would be needed to put Able's particular letter among the missing papers.
+
+The proponent uses the inconsistency to challenge Cooper's credibility and offers separate grounds for using Dawes's record, including the circumstances of its preparation while the interview was fresh. A foundation for the record cannot settle the proper use of the embedded assertions. Weigh the value of the inconsistency against the risk that listeners will take the loss as proved despite a limiting instruction. These are competing arguments in a textbook exercise.
 
 ### 12. The Trial Lawyer's Standpoint — pp. 315–378
 

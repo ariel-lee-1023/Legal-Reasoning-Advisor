@@ -124,3 +124,7 @@ All other reports and prefaces are omitted from detailed distillation. The conte
 ## Limits of acceptance
 
 Budgets and scans do not establish jurisprudential fidelity. The editorial cases in `evaluation.md` test whether the written commitments address the observed failure modes, with actual sample responses recorded. They are not independent model experiments. The generic validator recognizes only the new `reference-*` file as a book; its seven naming/packaging warnings are expected under this pre-existing architecture. `validate.py` supplements it by checking all four canonical source modules without renaming or duplicating them. Both results are preserved, not silently filtered.
+
+## Later source review
+
+The [27 December 2026 review](source-review-2026-12-27.md) records further checks of the original texts, additional arguments and their limits. The earlier record above remains tied to its own build.

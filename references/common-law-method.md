@@ -60,6 +60,12 @@ This module distills selected methodological passages across the Reports. Thirte
 
 **Distribution under the commission.** The report rejects charging only the adjacent land when other land also benefits from protection and faces flooding. Textual scope, benefit, and practical consequences work together. Equality is argued through the legal scheme and relevant interests, not imported as an unqualified demand for identical contributions in every modern public-work dispute.
 
+### The terms of performance and the terms of the plea — Part Five, Pinnel's Case, pp. 144–145
+
+A smaller sum at the stipulated time and place does not supply satisfaction of the larger debt merely because the creditor accepts it as such. Earlier payment may benefit the creditor. In the report's example, the creditor requests payment at York in place of Westminster. The expense of paying at York can make a smaller sum sufficient there. State what was offered in satisfaction and on what terms it was accepted.
+
+The payment here preceded the due date. The debtor nevertheless lost on the plea. Alleging a payment in general terms followed by the creditor's acceptance in full satisfaction left out the debtor's tender on those terms. The person making the payment determines the terms of tender. The report separately cites an acknowledgment of satisfaction by deed as a bar even without receipt. That is a different basis for the defense.
+
 ### A qualification of the artificial-reason slogan — Part Seven, Calvin's Case, pp. 166–232
 
 **Natural allegiance and legal classification.** Coke's report expressly uses natural-law premises and syllogistic conclusions in determining the status of a person born in Scotland after the crowns were united under one monarch. At pp. 224–225 he connects allegiance, protection, and the classification of a natural-born subject.
@@ -88,6 +94,12 @@ This module distills selected methodological passages across the Reports. Thirte
 
 **Repair / novel undertaking.** A desirable project can exceed a grant aimed at repairing existing works. Describe the act at the level where the statutory distinction operates; “water management” is too broad if it erases a limitation between repair and new construction. This does not establish a modern rule forbidding innovation: it exposes the missing authority for the particular act.
 
+### Analogy across forms of restraint — Part Eleven, The Case of Monopolies, pp. 398–400
+
+The exclusive grant to make playing cards comes under challenge on common-law and statutory grounds. Within the common-law argument, compare the Merchant Taylors' ordinance in Davenant and Hurdis. A member who sent cloth outside the company had to offer half to a member in the trade. That restriction left some choice. Its effect on the liberty to choose a clothworker supplied the analogy to monopoly despite the difference in form and degree.
+
+A further ground concerns buyers. A sole seller can set the price. This prediction about the effects of exclusive dealing plays a different part from the earlier decision about the limits of a charter. Keep the supporting authority, the inference about consequences and the independent statutory objection distinct.
+
 ### Adjudicative office and learned judgment — Part Twelve, Prohibitions del Roy, pp. 478–481
 
 **Artificial reason and judgment of law.** Coke reports resisting the argument that the king's natural intelligence entitles him to decide legal causes personally. The answer combines learned judgment with the allocation of adjudication to courts and the availability of legal remedies. Expertise alone is not the whole issue: office, procedure, and legal control matter.
@@ -106,7 +118,7 @@ This module distills selected methodological passages across the Reports. Thirte
 
 ### Remaining report Parts and selection limits
 
-Parts Two, Six, Nine, Eleven, and Thirteen are represented in the volume's structure but are not separately reconstructed in depth here. Their detailed bankruptcy, jurisdiction, nuisance, criminal, corporate-office, and tithes doctrines are outside this selected methodological treatment. Other reports within the Parts used above are likewise not silently included. The maintainer's coverage ledger records the retained report units and exclusions; runtime answers should not cite an unexamined report as if it had been distilled.
+Parts Two, Six, Nine, and Thirteen are represented in the volume's structure but are not separately reconstructed in depth here. Their detailed bankruptcy, jurisdiction, nuisance, criminal, corporate-office, and tithes doctrines are outside this selected methodological treatment. Other reports within the Parts used above are likewise not silently included. The maintainer's coverage ledger records the retained report units and exclusions; runtime answers should not cite an unexamined report as if it had been distilled.
 
 ## Worked Example
 

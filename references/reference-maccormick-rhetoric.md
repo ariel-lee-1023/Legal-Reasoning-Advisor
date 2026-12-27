@@ -36,6 +36,8 @@ The basic shape is: when the operative conditions hold, a normative consequence 
 
 **Dignity Funerals illustration, ch. 3, pp. 32–33:** Whether dismissal caused the relevant wage loss differs from what compensation would be just and equitable. A favorable causal finding opens a discretionary question; it does not calculate the award. This is the source of the two-stage diagnosis, not a present employment-law rule.
 
+**Microsoft, p. 38.** A formally sound inference can survive criticism of how the case was conducted. The quoted appellate disposition vacates the remedies judgment and orders reassignment on remand. The appearance of partiality mattered even without evidence of actual bias. The appellate intervention can itself be reconstructed as a conditional applied to a finding about the proceedings. The validity of that inference says nothing by itself about the merits of the original remedy.
+
 ### 4. Defending Deductivism — pp. 49–77
 
 MacCormick answers objections about gaps, norms and truth values, institutional facts, classification, proof procedures, evaluations, and normative predicates. Deductive organization does not assume that law is gapless, that rules select themselves, or that disputed classification is a mere observation.
@@ -85,13 +87,15 @@ Distinguish objective purpose attributed to a text from a particular lawmaker's 
 
 ### 8. Using Precedents — pp. 143–162
 
-A **ratio decidendi** connects the disposition to a ruling on a disputed legal issue. Reconstructing reasons charitably is useful, but an analyst's most rational argument may differ from the court's actual argument. Label that difference.
+A **ratio decidendi** connects the disposition to a ruling on a disputed legal issue. Whether the ruling governed the earlier decision and whether it binds this later court are separate questions. A system can give the same ruling persuasive weight at one level and binding force below (p. 145). Reconstructing reasons charitably is useful, but an analyst's most rational argument may differ from the court's actual argument. Label that difference.
 
 **Use:** identify the claim, issue, operative facts, candidate ruling, reasoning for the ruling, and outcome. Compare an actual reconstruction with a proposed improvement. For binding force, fragmented opinions, independent grounds, and authorized departure, load [Duxbury](precedent-method.md). MacCormick's account of justification and Duxbury's inquiry into authority answer related but different questions; neither eliminates the institutional inquiry.
 
 ### 9. Being Reasonable — pp. 163–188
 
 Reasonableness is indexed to its subject, legally relevant factors, values, and the role of the decision-maker. Identifying the factors is itself often a legal interpretive question. Evaluating their significance in a particular case may require judgment that cannot be reduced to a definition.
+
+**What changes with the object of judgment?** Reasonable care concerns precautions under the circumstances. Foreseeability asks which consequences could have been anticipated at the time of acting. Reasonable doubt concerns the sufficiency of proof. A reason for taking a precaution does not by itself settle the reach of liability or the standard for finding a fact (p. 165).
 
 **Use:** specify what is to be reasonable—conduct, an official decision, reliance, doubt—and for whom, with what information at what time. Identify which factors the governing standard permits or requires. Then assess the balance with reasons. Do not transfer an appellate restraint standard to the initial merits decision, or treat “reasonable” as a license to apply personal preferences.
 

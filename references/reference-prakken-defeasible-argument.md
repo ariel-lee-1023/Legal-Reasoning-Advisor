@@ -49,6 +49,8 @@ Do not choose a formalism by vocabulary alone. The survey's implementations and 
 
 Prakken compares default logic, circumscription, Poole's framework, and logic-programming approaches, including negation as failure and classical negation. How a rule and exception are represented affects directionality, contraposition, and reinstatement. An encoding is a substantive modeling choice.
 
+**Where did the conflict go?** Exception clauses can settle a clash in advance or prevent both rules from applying together. When that encoding produces a unique outcome by specificity, a rival priority standard cannot reverse the choice within the same representation. That may be adequate for administering a settled exception. An adversarial dispute may instead require both arguments to remain available while their relative force is contested (pp. 138–139).
+
 **Rebutting defeater:** supports an opposing consequence. **Undercutting defeater:** blocks the application of an inference without necessarily supporting its opposite. A broken timestamp mechanism can undercut an inference from a timestamp to an event time; it does not establish a contrary event time.
 
 **Soft and hard exceptions:** in the book's terminology, an exception may itself be subject to exceptions or may be treated as not so defeasible. This is separate from the rebutting/undercutting distinction. Do not label an exception “hard” merely because its rhetorical presentation sounds decisive.
@@ -107,6 +109,8 @@ The book compares approaches associated with Bondarenko–Dung–Kowalski–Toni
 ### 10. Using the Argumentation System — pp. 245–274
 
 The applications discuss representing exceptions, implementation concerns, Toulmin's layout, existing AI-and-law systems, and a layered account of legal argumentation. Mapping Toulmin to a formal account requires specifying semantics; a warrant is not automatically a strict rule and a rebuttal condition is not automatically an established defeater.
+
+**Two readings of a precedent (p. 258).** One interpretation of an earlier ruling leaves a later decision unopposed. Another makes both applicable with conflicting consequences. The party relying on the later decision benefits from the first interpretation. Its opponent has reason to argue for the conflict if an independent priority argument could favor the earlier ruling. State the priority argument that would become possible and justify the reading on its own merits. A party's strategic interest cannot establish the correct interpretation.
 
 **Four layers, §10.5:**
 

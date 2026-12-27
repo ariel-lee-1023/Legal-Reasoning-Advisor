@@ -80,11 +80,11 @@ Do not collapse these. A well-reasoned case can be useful without controlling; a
 
 #### Pre-emptive precedent? — pp. 99–110
 
-**First-order / second-order reasons.** A reason favoring a result differs from an authoritative reason restricting consideration of other reasons. Hart's peremptory reasons and Raz's exclusionary reasons explain why judicial disagreement on the merits need not authorize departure [as examined in this source].
+**First-order / second-order reasons.** A reason favoring a result differs from an authoritative reason restricting consideration of other reasons. Hart's peremptory reasons and Raz's exclusionary reasons explain why judicial disagreement on the merits need not authorize departure.
 
 **Revisability limits the model.** Distinguishing and overruling make precedent less like a fixed verbal directive than a fully exclusionary account suggests. But criticising that account does not remove institutional constraints. The relevant inquiry remains what this court can do with this authority under the applicable practice.
 
-**Dealing with adverse authority.** A court may need to confront a relevant prior decision even when it does not follow it. Identify and explain the route taken. “Duxbury says precedents are rebuttable” is not itself a legally sufficient route to departure.
+**Dealing with adverse authority (pp. 107–109).** A superior court's decision on the same facts may impose an obligation to address it even where its reason can be defeated. State the competing reason, the route to departure and the authority for this court to take it. The fact that a better reason can be imagined settles only the first question.
 
 ### 4. Distinguishing, overruling and the problem of self-reference — pp. 111–149
 
@@ -99,6 +99,8 @@ Do not collapse these. A well-reasoned case can be useful without controlling; a
 **Limited correction.** Error, injustice, changing conditions, reliance, and costs of transition can bear on reconsideration where the institution permits it. If judges could replace precedent whenever their balance of reasons favored doing so, the constraint would disappear. The quality of an objection and the authority to act on it are independent questions.
 
 **Self-binding and self-liberation.** The House of Lords' earlier self-binding and the 1966 Practice Statement mark changes in institutional practice. The statement's visibility helps explain how it established a durable public commitment to qualified departure. This is historical analysis, not a statement of every court's present rules.
+
+**What power does a practice direction establish?** The acceptance of the 1966 Statement by the House and the profession calls for explanation even on the premise that its announcement was extra-judicial. Cross's appeal to a court's power over its own practice raises a further problem. The Court of Appeal could direct litigation procedure, yet Denning's attempt to secure general freedom from its own decisions failed. Before transferring an explanation between courts, distinguish control of procedure from authority to change the force of precedent (pp. 131–132).
 
 **Constitutional propriety / logical self-reference.** Whether a court has authority to alter its practice is not settled by treating that change as an ordinary precedent which contradicts its own binding rule. Duxbury criticizes attempts to invalidate the Practice Statement through a liar-paradox analogy. Institutional authority and adoption matter; logical ingenuity alone cannot supply a doctrine of invalidity.
 

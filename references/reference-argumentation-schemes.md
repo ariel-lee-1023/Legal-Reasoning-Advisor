@@ -24,6 +24,8 @@ Schemes include deductive, inductive, and defeasible forms. For a defeasible arg
 
 An analogy starts with a comparison case and its treatment, then proposes similar treatment for the present case. The similarity premise itself needs justification. The book's drug-sniffing-dog discussion shows why analogy can depend on a disputed classification and proposed policy rationale, rather than a simple count of shared facts.
 
+**A deadline and a permitted delay (pp. 73–74).** A student cites a classmate granted another week because a different assignment fell due. The student faces the same clash. Before modifying the Tuesday deadline, ask whether the deadline governed that case, whether the supposed departure was genuine and legitimate, and whether a recognized exception already accounts for it. The last answer could support the request while leaving the existing rule intact. Compare scheme 57 below.
+
 **Operational comparison:** specify the proposition to be transferred; give the source case's treatment; list the shared features bearing on that treatment; identify the best material difference; then seek a comparably relevant case with the opposite result. Explain what principle makes a similarity or difference relevant. For institutional authority and faithful holding extraction, use [Duxbury](precedent-method.md); scheme fit does not establish binding force.
 
 **Classification:** separate evidence that the object has property F from the rule or usage that licenses classification as G. A definition may itself be stipulated, biased, contextually unsuitable, or authoritatively enacted. The force of these objections differs. A clear governing statutory definition cannot be displaced merely by showing that ordinary speech uses another definition.
@@ -65,6 +67,8 @@ An **enthymeme**, in the usage examined here, has an unstated premise or conclus
 ### 7. Attack, Opposition, Rebuttal, and Refutation — pp. 220–274
 
 Distinguish challenging an argument from successfully defeating it. Contradictory conclusions, contrary conclusions, criticism of a source, and criticism of an inferential step are different relations. Internal criticism can expose a conflict within the proponent's commitments; external criticism can contest those commitments with additional grounds.
+
+**Proof without contradiction (p. 223).** Even true premises and a valid inference can beg the question if the premise offered as support already presupposes the disputed point. A different objection leaves the prosecution's individual steps unchallenged but contests whether their combined force meets its burden. For circularity, locate the missing independent support. For insufficiency, identify the standard the existing argument fails to reach.
 
 **Objection record, advisor adaptation:** record target; kind of challenge; supporting reason or evidence; who must answer; the best available answer; resulting effect. Use outcomes such as “premise still unsupported,” “exception established for this route,” or “question answered; support retained.” “Question asked” is not an outcome assessment.
 
