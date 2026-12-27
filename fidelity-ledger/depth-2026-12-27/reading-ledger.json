@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "purpose": "Second source comparison, independent of the earlier selection of reading spans.",
+  "purpose": "Second source comparison, including a final check of decision conditions. The earlier selection of reading spans is recorded separately.",
   "coordinates": "One-based PDF pages and inclusive line numbers in the extracted original. Source lines run continuously from page 1. Page lines restart at 1. Raw offsets, where present, are page-local Unicode positions, zero-based with exclusive end.",
   "cleaning": "Count the returned passages after NFKC normalization, whitespace cleanup, PDF and blank-line denoising and removal of recurring JSTOR download notices. SHA-256 of the normalized passage uses UTF-8. Count selected passages separately from title searches and preview lines used for navigation. Partial display of long outputs can make these input estimates conservative.",
   "budget_basis": "4,000 estimated output tokens per admitted source carried forward for continuity with the earlier pass. The alert compares expenditure with four times this historical allowance.",
@@ -3526,6 +3526,141 @@
         24
       ],
       "normalized_sha256": "99a1ad9182c4db1731e949e0ae86437848e5a1098bb5a378e06d5c2560bc9a52"
+    },
+    {
+      "source": "D",
+      "start": 7258,
+      "end": 7269,
+      "tokens": 219,
+      "reason": "Test the argument from estoppel against the example of a prisoner planning home leave.",
+      "pdf_page": 180,
+      "page_lines": [
+        13,
+        24
+      ],
+      "normalized_sha256": "7c57a6068da5f0fe57759e518825f22fab8df72596ceb56c81bd064f2d25a0c6",
+      "question": "What support can reliance supply if the practice it is supposed to justify is already assumed?",
+      "resolution": "Reliance can weigh in favor of continuing a practice. It presupposes a basis for expecting consistency and leaves the reasonableness of reliance and the public interest open."
+    },
+    {
+      "source": "D",
+      "start": 7297,
+      "end": 7321,
+      "tokens": 419,
+      "reason": "Test the argument from estoppel against the example of a prisoner planning home leave.",
+      "pdf_page": 181,
+      "page_lines": [
+        1,
+        25
+      ],
+      "normalized_sha256": "56f37d823f34a30c18ada7da18725df754542e6d029a93b924c7d8190085aa16",
+      "question": "What support can reliance supply if the practice it is supposed to justify is already assumed?",
+      "resolution": "Reliance can weigh in favor of continuing a practice. It presupposes a basis for expecting consistency and leaves the reasonableness of reliance and the public interest open."
+    },
+    {
+      "source": "E",
+      "start": 11383,
+      "end": 11404,
+      "tokens": 389,
+      "reason": "Check the terms in the settlement inequality against both value definitions and the exercise on future costs.",
+      "pdf_page": 266,
+      "page_lines": [
+        25,
+        46
+      ],
+      "normalized_sha256": "136b8e5928de6ec3e75acd07b051a698d22b5c93a54c7c2f8f2ca1846d87ae8f",
+      "question": "Does the formula subtract two cost-adjusted figures before comparing the difference with combined expenses?",
+      "resolution": "The difference uses expected awards before costs. The alternative is to compare the two adjusted figures directly. Fees already paid stay outside the comparison."
+    },
+    {
+      "source": "E",
+      "start": 11407,
+      "end": 11426,
+      "tokens": 324,
+      "reason": "Check the terms in the settlement inequality against both value definitions and the exercise on future costs.",
+      "pdf_page": 267,
+      "page_lines": [
+        3,
+        22
+      ],
+      "normalized_sha256": "3ff07c5a61a5ceaac55d376558ea08daba179adf5ca1f0cbe6a0120677821c22",
+      "question": "Does the formula subtract two cost-adjusted figures before comparing the difference with combined expenses?",
+      "resolution": "The difference uses expected awards before costs. The alternative is to compare the two adjusted figures directly. Fees already paid stay outside the comparison."
+    },
+    {
+      "source": "E",
+      "start": 11444,
+      "end": 11448,
+      "tokens": 99,
+      "reason": "Check the terms in the settlement inequality against both value definitions and the exercise on future costs.",
+      "pdf_page": 267,
+      "page_lines": [
+        40,
+        44
+      ],
+      "normalized_sha256": "d084e0666ecb17eaa97d7f6985a78da0f964b85f4a7ffe9c7b3d68a2bff39eca",
+      "question": "Does the formula subtract two cost-adjusted figures before comparing the difference with combined expenses?",
+      "resolution": "The difference uses expected awards before costs. The alternative is to compare the two adjusted figures directly. Fees already paid stay outside the comparison."
+    },
+    {
+      "source": "E",
+      "start": 11451,
+      "end": 11460,
+      "tokens": 167,
+      "reason": "Check the terms in the settlement inequality against both value definitions and the exercise on future costs.",
+      "pdf_page": 268,
+      "page_lines": [
+        3,
+        12
+      ],
+      "normalized_sha256": "eaeec3cd6d24fb24a72de0e124d663b488f74da05984a17884f6a24173e58bed",
+      "question": "Does the formula subtract two cost-adjusted figures before comparing the difference with combined expenses?",
+      "resolution": "The difference uses expected awards before costs. The alternative is to compare the two adjusted figures directly. Fees already paid stay outside the comparison."
+    },
+    {
+      "source": "E",
+      "start": 14419,
+      "end": 14428,
+      "tokens": 197,
+      "reason": "Trace the objection and response before testing prejudice under Figure 11.2.",
+      "pdf_page": 338,
+      "page_lines": [
+        31,
+        40
+      ],
+      "normalized_sha256": "08e9b64122506afbe83273af904b7832d9e879f4043c5d7d2d2f42327cfd3167",
+      "question": "Could higher probative value outweigh an otherwise conclusive exclusion for that use?",
+      "resolution": "The protocol reserves balancing for a use for which mandatory exclusion remains unsettled or inapplicable. The example distinguishes substantive use from impeachment of a testifying accused."
+    },
+    {
+      "source": "E",
+      "start": 14432,
+      "end": 14444,
+      "tokens": 239,
+      "reason": "Trace the objection and response before testing prejudice under Figure 11.2.",
+      "pdf_page": 339,
+      "page_lines": [
+        3,
+        15
+      ],
+      "normalized_sha256": "0fc73c7d98ebd1a034188db2e43e7f49e31da3e4bb22cccd25c8f39bc48797f3",
+      "question": "Could higher probative value outweigh an otherwise conclusive exclusion for that use?",
+      "resolution": "The protocol reserves balancing for a use for which mandatory exclusion remains unsettled or inapplicable. The example distinguishes substantive use from impeachment of a testifying accused."
+    },
+    {
+      "source": "E",
+      "start": 14476,
+      "end": 14496,
+      "tokens": 359,
+      "reason": "Trace the objection and response before testing prejudice under Figure 11.2.",
+      "pdf_page": 340,
+      "page_lines": [
+        3,
+        23
+      ],
+      "normalized_sha256": "27c469a0fac3e28124a8f37fa9ca43a4fb66f6097caac2b1d4e51453baef6502",
+      "question": "Could higher probative value outweigh an otherwise conclusive exclusion for that use?",
+      "resolution": "The protocol reserves balancing for a use for which mandatory exclusion remains unsettled or inapplicable. The example distinguishes substantive use from impeachment of a testifying accused."
     }
   ]
 }

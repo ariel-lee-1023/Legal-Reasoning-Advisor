@@ -102,7 +102,11 @@ Evaluation depends on the decision at issue. Investigation, advice, admissibilit
 
 **Whose choice?** A client considering settlement, a lawyer deciding what to investigate, and jurors comparing stories may face the same record. The client's tolerance for risk can change the preferred bargain while the force of the evidence stays constant. A generalization the jurors might accept matters to prediction and persuasion. Its soundness remains a separate inquiry (p. 225).
 
-The simple settlement model compares the gap between the parties’ estimates of probable value with the future costs and fees of both sides combined. A gap within those combined costs can leave room for agreement despite different estimates of liability. This guide to discretion is distinct from the constraint illustrated by the version of Rule 11 reproduced in the book. A contention with evidence already behind it and one specifically identified as likely to gain support after reasonable investigation enter the certification question on different grounds (pp. 233, 235).
+**Count future costs once.** In the simple settlement model, each side estimates the probability of liability times the likely award if liable. The displayed inequality subtracts the defendant’s estimate from the plaintiff’s before costs. A settlement range exists when that difference is no greater than the two sides’ remaining costs and fees combined. Equality leaves one figure acceptable to both under the model. Expenses already paid drop out (pp. 232–234).
+
+For an illustration, suppose the plaintiff estimates 100 and the defendant 70, with 10 in future expenses on each side. The gap of 30 exceeds the 20 saved by settling. Equivalently, the plaintiff’s net recovery of 90 exceeds the defendant’s total expected outlay of 80. Comparing that remaining gap of 10 with the same 20 again would create an illusory overlap.
+
+The calculation guides discretion. The version of Rule 11 reproduced in the book illustrates a constraint. A contention with evidence already behind it and one specifically identified as likely to gain support after reasonable investigation enter the certification question on different grounds (p. 235).
 
 **Use:** identify burden bearer, burden type where relevant, issue, stage, and applicable standard. Assess each material proposition and the overall conclusion under that standard. A civil or criminal label alone is insufficient where the actual question concerns admissibility or an interlocutory motion. Do not silently replace a legal standard with a personal confidence percentage.
 
@@ -136,6 +140,8 @@ A regularly observed risk of sudden downpours in Miami and one person's experien
 Logical relevance and evidential reasoning interact with legal admissibility rules but are not identical to them. Identify the purpose for which an item is offered and its chain to a material issue; only then analyze the applicable exclusion, exception, foundation, or balancing rule.
 
 **Use:** the same statement may be offered to prove its content, notice, the speaker's state of mind, or another proposition. These are different uses with different inferential and legal questions. Label them rather than broadly declaring “hearsay” or “admissible.” Verify current primary rules when answering a practical legal question.
+
+**When balancing stops.** In the book’s search example, first establish how the evidence was obtained and test the objection against any exceptions for the proposed use. Once a rule conclusively bars that use, even indispensable evidence stays out. Offering the item to impeach an accused who testifies raises a separate question under the exception described there. Unless exclusion is clear, weigh legitimate probative value against improper prejudice under the applicable standard and consider limits on use (pp. 304–306, Fig. 11.2).
 
 **The Dawes memorandum (pp. 312–313).** The exercise asks what a memorandum reporting an interview with Cooper can establish. First, did Cooper make the reported statements? That use depends on the accuracy of Dawes's account. Next, were papers from inactive files lost, and was Able an inactive client? Even if both assertions were true, a further inference would be needed to put Able's particular letter among the missing papers.
 

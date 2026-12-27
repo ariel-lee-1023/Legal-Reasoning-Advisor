@@ -16,19 +16,19 @@
     "budget_alert": false
   },
   "D": {
-    "unique_lines": 443,
+    "unique_lines": 480,
     "repeated_lines": 0,
-    "input_tokens": 6848,
+    "input_tokens": 7486,
     "unresolved": [],
-    "coverage_fraction": 0.051225716928769656,
+    "coverage_fraction": 0.05550416281221091,
     "budget_alert": false
   },
   "E": {
-    "unique_lines": 774,
-    "repeated_lines": 0,
-    "input_tokens": 8694,
+    "unique_lines": 865,
+    "repeated_lines": 10,
+    "input_tokens": 10468,
     "unresolved": [],
-    "coverage_fraction": 0.04143690775737459,
+    "coverage_fraction": 0.04630868890197548,
     "budget_alert": false
   },
   "W": {

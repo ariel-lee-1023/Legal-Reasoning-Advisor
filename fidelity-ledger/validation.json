@@ -32,7 +32,7 @@
       "budget_kind": "advisory",
       "references": {
         "reference-analysis-of-evidence.md": {
-          "tokens": 6632,
+          "tokens": 6906,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -134,7 +134,7 @@
         "budget": 8708
       },
       "precedent-method.md": {
-        "tokens": 6126,
+        "tokens": 6264,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -174,7 +174,7 @@
         "budget": 11307
       },
       "reference-analysis-of-evidence.md": {
-        "tokens": 6632,
+        "tokens": 6906,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -222,8 +222,8 @@
     "references/hohfeld-toolkit.md": "f28f3b33de3a292a6206559b3e36e59c30c43957e25d10307621577488bae419",
     "references/move-taxonomy.md": "8855f15e8971b9ce2aafab73b4f7c85c2b922736fb2d7d9015baf3a7a2b242c9",
     "references/precedent-extraction.md": "002af0b9c535f70ebdfd81adad4dd65a5256cfecc1397c6ab58010a4f8abd18d",
-    "references/precedent-method.md": "5731b6a6005d5267c9410708ffb3a97b08189fe7747887cf3452f5b5c0655b23",
-    "references/reference-analysis-of-evidence.md": "556471611d51cc7be4b48eff4b37b579bcc13d06f6e7cf36368de7eaa2980f2a",
+    "references/precedent-method.md": "6a42a386a90c11aa6d23530382c94fa7bd8414f13cfdd85464ea5d05b2f5e636",
+    "references/reference-analysis-of-evidence.md": "70c6fa14efa8a0aee086a3d5f8fcb7c5c346ab5acfd128680de4fdf27a11b33f",
     "references/reference-argumentation-schemes.md": "10dfd78f5ce4af9782c45616963d53857e3464c2b8d2ec7fcaaad75756e13144",
     "references/reference-coke-institutes.md": "85eca587dd654fe014321a33ede2c582348a5a2eb92a4ffccab5f51c119a2418",
     "references/reference-maccormick-rhetoric.md": "1cf4e8663eff4506602cd04423f4bb4adaa8da21c787c2ef9e8c9d184d790654",

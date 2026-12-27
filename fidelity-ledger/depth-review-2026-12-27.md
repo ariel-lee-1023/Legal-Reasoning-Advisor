@@ -14,8 +14,8 @@ The [reading report](depth-2026-12-27/reading-report.json) counts inclusive sour
 |---|---:|---:|---:|---:|---:|---:|---|
 | O | 29 | 26 | 857 | 0 | 21 | 11,094 | No |
 | H | 16 | 15 | 411 | 0 | 0 | 5,555 | No |
-| D | 22 | 19 | 443 | 0 | 0 | 6,848 | No |
-| E | 29 | 26 | 774 | 0 | 0 | 8,694 | No |
+| D | 24 | 21 | 480 | 0 | 0 | 7,486 | No |
+| E | 36 | 30 | 865 | 0 | 10 | 10,468 | No |
 | W | 29 | 26 | 716 | 0 | 0 | 8,147 | No |
 | I | 28 | 21 | 813 | 0 | 0 | 8,424 | No |
 | M | 32 | 23 | 549 | 0 | 0 | 10,671 | No |
@@ -64,11 +64,11 @@ The two unchanged procedures have separate jobs. [Move taxonomy](../references/m
 
 **Reason for review.** The file warned against vote counting without showing how a majority on timing could cut through the majority for the result. Its generic error test lacked a criterion for distinguishing correction from substitution.
 
-**Added.** Dodd and Harper track separate legal and factual alignments. Two statutory constructions show how the same concern for constraint can support opposite presumptions. Early reports and Ross Smith distinguish the availability of a record from evidence of consensus or actual reliance.
+**Added.** Dodd and Harper track separate legal and factual alignments. Two statutory constructions show how the same concern for constraint can support opposite presumptions. Early reports and Ross Smith distinguish the availability of a record from evidence of consensus or actual reliance. A prisoner planning home leave can appeal to an established practice. That expectation already depends on the practice and cannot explain its origin.
 
-**Boundary question.** What rule can the later court extract when the decisive third judge agrees on the legal issue with both dissenters?
+**Boundary question.** What rule can the later court extract when the decisive third judge agrees on the legal issue with both dissenters? How far does genuine reliance take the argument if the public would gain from correcting the rule?
 
-**Primary checks.** Contents PDF8–9. Pp. 3–5, 31–32, 34 (PDF20–22, 48–49, 51) on actual cases and early records. Pp. 71–72, 119–122, 160–162, 182–183 (PDF88–89, 136–139, 177–179, 199–200) on Dodd, departure and the concluding rebuttable presumption.
+**Primary checks.** Contents PDF8–9. Pp. 3–5, 31–32, 34 (PDF20–22, 48–49, 51) on actual cases and early records. Pp. 71–72, 119–122, 160–162, 182–183 (PDF88–89, 136–139, 177–179, 199–200) on Dodd, departure and the concluding rebuttable presumption. Pp. 163–164 (PDF180–181) contrast continuing a practice with justifying its adoption and consider prospective change.
 
 **Limit.** The discussion preserves the historical appellate treatment. No transferable voting rule or conclusion about present binding force follows.
 
@@ -80,13 +80,13 @@ The two unchanged procedures have separate jobs. [Move taxonomy](../references/m
 
 **Reason for review.** The chart was useful, but a hearsay chain and a witness’s own inference could receive the same treatment. Able ended with more investigation, without the consequences for an admissibility objection.
 
-**Added.** The source and inference questions diverge, as do the stages at which an explanation can gain independent evidence. Thompson separates necessity, sufficiency and relevance. Able connects missing price evidence to prejudice. Trial preparation distinguishes planned and admitted exhibits.
+**Added.** The source and inference questions diverge, as do the stages at which an explanation can gain independent evidence. Thompson separates necessity, sufficiency and relevance. Able connects missing price evidence to prejudice. Trial preparation distinguishes planned and admitted exhibits. The two versions of the settlement calculation count remaining expenses only once. The search example shows why a mandatory exclusion can end the inquiry for one use while leaving another open.
 
-**Boundary question.** If testimony about expenditure bears on motive but lacks quantity or price, what has diminished, and which risk to the decision remains?
+**Boundary question.** If testimony about expenditure bears on motive but lacks quantity or price, what has diminished, and which risk to the decision remains? Would greater probative value help if the exclusion were conclusive for this use? Which settlement figures already include the cost of continuing?
 
-**Primary checks.** Contents PDF11, 13–18. Pp. 2, 66, 99, 115, 130, 151 (PDF36, 100, 133, 149, 164, 185) on investigations and roles. Pp. 170, 219–222, 233, 235, 260–261, 271, 303–304, 318 (PDF204, 253–256, 267, 269, 294–295, 305, 337–338, 352) on the trial file, decision standards, uncertainty, motive and record.
+**Primary checks.** Contents PDF11, 13–18. Pp. 2, 66, 99, 115, 130, 151 (PDF36, 100, 133, 149, 164, 185) on investigations and roles. Pp. 170, 219–222, 233, 235, 260–261, 271, 303–304, 318 (PDF204, 253–256, 267, 269, 294–295, 305, 337–338, 352) on the trial file, decision standards, uncertainty, motive and record. Pp. 232–234 (PDF266–268) define each side’s value, display the inequality and separate incurred expenses from future ones. Pp. 304–306 (PDF338–340), especially Figure 11.2, give the exclusion and impeachment examples and the order of argument.
 
-**Limit.** The chapter exercises include open disputes. No fresh historical verdict, uniform scoring method or claim about present admission rules is supplied.
+**Limit.** The chapter exercises include open disputes. No fresh historical verdict, uniform scoring method or claim about present admission rules is supplied. The figures 100, 70 and 10 per side are an editorial illustration of the displayed inequality.
 
 ## W · Douglas Walton, Chris Reed and Fabrizio Macagno — Argumentation Schemes (2008)
 

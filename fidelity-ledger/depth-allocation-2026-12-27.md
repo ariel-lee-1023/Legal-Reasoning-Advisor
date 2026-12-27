@@ -4,7 +4,7 @@ The [work-by-work review](depth-review-2026-12-27.md) documents the questions, e
 
 The [core](../SKILL.md) costs about 4,605 tokens, including 3,253 before the loading guide after front matter and 1,191 from the guide onward. The route table and two synthesis tools separate questions of legal relation, authority, proof and remedy. Shortening the table to a list of names would obscure the reasons to switch methods.
 
-The 11 files together changed from 47,654 to 58,856 body tokens and from 50,681 to 61,984 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 8 fall below, 1 within and 0 above. 2 require a separate assessment.
+The 11 files together changed from 47,654 to 59,267 body tokens and from 50,681 to 62,396 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 8 fall below, 1 within and 0 above. 2 require a separate assessment.
 
 ## Two different comparisons
 
@@ -18,8 +18,8 @@ The Books-to-Skill-Refs comparison uses the table of contents. The estimate adds
 | [hohfeld-toolkit](../references/hohfeld-toolkit.md) | 3 | 3,300–4,650 | 4,032 → 4,563 | 4,271 → 4,802 | 5,308–6,488 | below |
 | [move-taxonomy](../references/move-taxonomy.md) | — | 3,550–5,050 | 4,637 → 4,637 | 4,832 → 4,832 | — | separate |
 | [precedent-extraction](../references/precedent-extraction.md) | — | 1,550–2,650 | 2,210 → 2,210 | 2,310 → 2,310 | — | separate |
-| [precedent-method](../references/precedent-method.md) | 5 | 4,050–5,500 | 4,980 → 5,901 | 5,205 → 6,126 | 5,989–7,320 | within |
-| [analysis-of-evidence](../references/reference-analysis-of-evidence.md) | 12 | 4,450–5,700 | 5,133 → 6,291 | 5,474 → 6,632 | 7,647–9,346 | below |
+| [precedent-method](../references/precedent-method.md) | 5 | 4,050–5,500 | 4,980 → 6,039 | 5,205 → 6,264 | 5,989–7,320 | within |
+| [analysis-of-evidence](../references/reference-analysis-of-evidence.md) | 12 | 4,450–5,700 | 5,133 → 6,564 | 5,474 → 6,906 | 7,647–9,346 | below |
 | [argumentation-schemes](../references/reference-argumentation-schemes.md) | 12 | 4,550–5,700 | 5,197 → 6,478 | 5,517 → 6,799 | 10,176–12,438 | below |
 | [coke-institutes](../references/reference-coke-institutes.md) | 13 | 3,700–5,100 | 4,323 → 5,924 | 4,648 → 6,249 | 7,837–9,579 | below |
 | [maccormick-rhetoric](../references/reference-maccormick-rhetoric.md) | 13 | 4,000–5,350 | 4,608 → 6,098 | 4,881 → 6,371 | 7,837–9,579 | below |
@@ -58,13 +58,13 @@ The compact and structured records need identical status distinctions, extractio
 
 Study depth, text. Body above the earlier range. Duxbury has five main chapters, recovered from contents and headings. The index is excluded.
 
-Dodd and Harper track separate legal and factual alignments. Two statutory constructions show how the same concern for constraint can support opposite presumptions. Early reports and Ross Smith distinguish the availability of a record from evidence of consensus or actual reliance. The discussion preserves the historical appellate treatment. No transferable voting rule or conclusion about present binding force follows.
+Dodd and Harper track separate legal and factual alignments. Two statutory constructions show how the same concern for constraint can support opposite presumptions. Early reports and Ross Smith distinguish the availability of a record from evidence of consensus or actual reliance. A prisoner planning home leave can appeal to an established practice. That expectation already depends on the practice and cannot explain its origin. The discussion preserves the historical appellate treatment. No transferable voting rule or conclusion about present binding force follows.
 
 ### analysis-of-evidence
 
 Study depth, text. Body above the earlier range. The second edition has twelve numbered chapters. Its charts and exercises belong to the corresponding chapters.
 
-The source and inference questions diverge, as do the stages at which an explanation can gain independent evidence. Thompson separates necessity, sufficiency and relevance. Able connects missing price evidence to prejudice. Trial preparation distinguishes planned and admitted exhibits. The chapter exercises include open disputes. No fresh historical verdict, uniform scoring method or claim about present admission rules is supplied.
+The source and inference questions diverge, as do the stages at which an explanation can gain independent evidence. Thompson separates necessity, sufficiency and relevance. Able connects missing price evidence to prejudice. Trial preparation distinguishes planned and admitted exhibits. The two versions of the settlement calculation count remaining expenses only once. The search example shows why a mandatory exclusion can end the inquiry for one use while leaving another open. The chapter exercises include open disputes. No fresh historical verdict, uniform scoring method or claim about present admission rules is supplied. The figures 100, 70 and 10 per side are an editorial illustration of the displayed inequality.
 
 ### argumentation-schemes
 

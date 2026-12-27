@@ -209,6 +209,8 @@ The review checked selected passages in the English PDFs of all nine admitted wo
 
 What if the same son inherits a warranty from his mother, but the terms of the original gift change? What if the parties agree that a ship sank, yet dispute who has to prove faulty navigation? The [second review of all nine works](fidelity-ledger/depth-review-2026-12-27.md) follows cases like these through their intermediate steps and records what each chapter contributes. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) measures the revised references.
 
+In a [settlement comparison](references/reference-analysis-of-evidence.md), the two sides expect awards of 100 and 70. Each would spend another 10 litigating. Counting those expenses once gives a floor of 90 and a ceiling of 80. Counting them twice creates the illusion of a mutually acceptable deal.
+
 ### Maintenance and validation
 
 The rebuild uses books-to-skill-refs extraction, targeted reading, source-level budgets, source-boundary discipline, coverage accounting, and instruction scanning. The ledger distinguishes structural checks, same-author editorial assessment, and behavioral testing. **Independent behavioral testing has not been run, so improved reliability is not established.** Twelve two-round development probes and a blinded baseline/candidate exporter are provided; source coverage and an executable test package do not substitute for model responses and independent grades.
